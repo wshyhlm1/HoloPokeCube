@@ -1,0 +1,39 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><title>HoloCube 05 · 纸样核对</title>
+<style>@page{size:A4 portrait;margin:0}*{box-sizing:border-box}body{margin:0;background:#e6eeec;font-family:"Microsoft YaHei",sans-serif;color:#1b273c}article{width:210mm;height:296mm;padding:12mm 16mm;margin:auto;background:white}h1{font-size:20pt;margin:0 0 2mm}p{font-size:10pt;line-height:1.7;margin:1mm 0}h2{color:#ad2937;font-size:13pt;margin:3mm 0 1mm}svg{width:178mm;display:block}svg text{font-size:3.3px;fill:#1c4d53;stroke:none}.cut{fill:none;stroke:#173d4b;stroke-width:.22}.guide{stroke:#178575;stroke-width:.18;stroke-dasharray:1.1 .65;fill:none}footer{font-size:9pt;color:#536269;border-top:1px solid #a8c3c0;margin-top:3mm;padding-top:3mm}@media print{body{background:white}article{margin:0}}</style><article>
+<h1>棱镜桌宠　/　精灵球 A05 试配纸样</h1>
+<p>A4 纵向打印，选「实际大小」或 100%，关闭适应页面和页眉页脚。先用直尺核对下方标尺。</p>
+<svg viewBox="0 0 178 13"><path class="cut" d="M1 5H101 M1 2v6 M26 3v4 M51 2v6 M76 3v4 M101 2v6"/><text x="106" y="6">100 mm 校准线</text></svg>
+<h2>01　比较两个光窗</h2>
+<p>先在桌上沿实线裁下两个框，挖去中间的实线区域，宽窗保留四个斜角。将纸框轻放在点亮的屏幕上，排针朝下。虚线表示电路板轮廓，前后可微移约 0.7 mm。</p>
+<svg viewBox="0 0 178 69">
+<g transform="translate(43 33)"><text text-anchor="middle" y="-27">标准窗　29 mm · 四边承托</text><rect class="cut" x="-23" y="-25" width="46" height="50"/><rect class="guide" x="-16.2" y="-23" width="32.4" height="44"/>
+<rect x="-14.5" y="-14.5" width="29" height="29" class="cut"/>
+<path class="guide" d="M-22 0h5M22 0h-5 M0 -22v5"/><text y="19.5" text-anchor="middle">排针侧</text>
+<text y="31.5" text-anchor="middle">若四边均完整，优先用标准窗</text></g><g transform="translate(133 33)"><text text-anchor="middle" y="-27">宽窗　30.2 mm · 角部承托</text><rect class="cut" x="-23" y="-25" width="46" height="50"/><rect class="guide" x="-16.2" y="-23" width="32.4" height="44"/>
+<path class="cut" d="M-12.9 -15.1H12.9L15.1 -12.9V12.9L12.9 15.1H-12.9L-15.1 12.9V-12.9Z"/>
+<path class="guide" d="M-22 0h5M22 0h-5 M0 -22v5"/><text y="19.5" text-anchor="middle">排针侧</text>
+<text y="31.5" text-anchor="middle">观察四角是否遮住文字或图标</text></g></svg>
+<h2>02　从背面检查接口</h2>
+<p>面向 Type-C 插口，白板底面对齐横虚线。板身对齐两条短竖线。长竖线为外壳中线，红线为白板中线。接口在白板上偏左，装入外壳后居中。</p>
+<svg viewBox="0 0 178 42"><g transform="translate(3 6)">
+<rect width="70" height="27" class="cut"/><rect x="26" y="2.9" width="18" height="10.8" rx="1.9" class="cut"/>
+<path class="guide" d="M0 22.5H70 M35 0V27 M0 8.3H70 M18.77 14v10 M53.77 14v10"/>
+<path d="M36.27 14v12" stroke="#ba3540" stroke-width=".36"/>
+<text x="1" y="20.7">板底</text><text x="1" y="31.5">外壳底面</text></g>
+<text x="80" y="9">后口 18 × 10.8 mm，孔心距板底暂按 14.2 mm。</text>
+<text x="80" y="18">板身按 35 mm 检查，卡口另留空间。</text>
+<text x="80" y="27">从背面看，板身中心向右偏 1.27 mm。</text>
+<text x="80" y="36">线头深度和落板路径用 board_USB 小样验证。</text></svg>
+<h2>03　面包板与卡口</h2>
+<p>拔掉电源，将白板底面朝下，USB 朝纸面下方。对齐虚线，检查相邻两处凸耳能否避开导轨。</p>
+<svg viewBox="0 0 178 64"><g transform="translate(37 30)">
+<rect class="guide" x="-17.5" y="-23" width="35" height="46"/>
+<path d="M-3.5 -23v-3h7v3z M-3.5 23v3h7v-3z M17.5 -3.5h3v7h-3z M-17.5 -3.5h-3v7h3z" fill="#ffdfbe" stroke="#bb591e" stroke-width=".22"/>
+<path d="M-8.47 23v3.7h14.4v-3 M-17.95 -19.5v11h-1.6v-11z M17.95 -19.5v11h1.6v-11z M-17.95 19.5v-11h-1.6v11z M17.95 19.5v-11h1.6v11z M-15 -23.3h8v-1.2h-8z M15 -23.3h-8v-1.2h8z" class="cut"/>
+<text y="1" text-anchor="middle">35 × 46</text><text x="-1.27" y="31.5" text-anchor="middle">Type-C</text></g>
+<text x="80" y="11">板宽约 36 mm 的读数包含侧面凸耳。</text>
+<text x="80" y="21">橙框为四处避让范围，宽 7 mm，突出 3 mm。</text>
+<text x="80" y="31">实线为导轨、前挡块及后口内槽。</text>
+<text x="80" y="44">板身实际宽度 ______ mm，长度 ______ mm</text>
+<text x="80" y="54">点亮后画面宽 ______ mm，高 ______ mm</text></svg>
+<footer>HOLOCUBE　/　A 05　　纸样只检查平面位置。试装时保持屏幕与棱镜分离，避免玻璃直接压屏。</footer></article></html>

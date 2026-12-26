@@ -1,0 +1,1325 @@
+Pet=Pikachu act=3 auto=1 cue=0 evo=0 form=0 imu=70 retries=14 heap=149496 time=18282
+Accel 0.67 -0.77 0.28 checks=1 rejected=0
+[I2C] reads=1283 wire=2 bad=12 norm=0
+[IMU] cycles=1267 failed=0 overflow=0 gaps=0
+[NAME] 0
+MIC PULSE -60.4 dBFS, floor -68.8 dBFS
+[VIEW] current=6 saved=6
+[TANK] active=0 ready=1 held=0 up=0.69,-0.78,0.27
+[ 19010][E][Wire.cpp:499] requestFrom(): i2cWriteReadNonStop returned Error -1
+Pet=Pikachu act=0 auto=1 cue=0 evo=0 form=0 imu=70 retries=16 heap=149496 time=19035
+Accel 0.66 -0.79 0.27 checks=1 rejected=0
+[I2C] reads=1342 wire=3 bad=14 norm=0
+[IMU] cycles=1323 failed=0 overflow=0 gaps=0
+[NAME] 0
+MIC PULSE -65.1 dBFS, floor -69.3 dBFS
+Pet=Pikachu act=0 auto=1 cue=0 evo=0 form=0 imu=70 retries=17 heap=149496 time=19769
+Accel 0.70 -0.78 0.22 checks=1 rejected=0
+[I2C] reads=1399 wire=3 bad=14 norm=0
+[IMU] cycles=1380 failed=0 overflow=0 gaps=0
+[NAME] 0
+MIC LEVEL -62.8 dBFS, floor -68.8 dBFS
+[TRACE] 1
+[F] 0 146147 82425 46283 1859 134
+[F] 0 146811 82491 46288 1874 137
+Pet=Pikachu act=0 auto=1 cue=0 evo=0 form=0 imu=70 retries=17 heap=149496 time=20503
+Accel 0.67 -0.77 0.25 checks=1 rejected=0
+[I2C] reads=1455 wire=3 bad=14 norm=0
+[IMU] cycles=1436 failed=0 overflow=0 gaps=0
+[NAME] 0
+MIC LEVEL -64.4 dBFS, floor -69.3 dBFS
+[F] 0 148075 82425 46287 1889 129
+[SCENE] Pikachu disguise=0
+[F] 0 152149 82540 46282 1904 139
+[F] 0 147650 83214 46288 1919 130
+[F] 0 147861 84096 46302 1933 135
+[F] 0 147305 82425 46283 1948 139
+Pet=Pikachu act=0 auto=0 cue=0 evo=0 form=0 imu=70 retries=17 heap=149496 time=21247
+Accel 0.67 -0.77 0.23 checks=1 rejected=0
+[I2C] reads=1513 wire=3 bad=14 norm=0
+[IMU] cycles=1493 failed=0 overflow=0 gaps=0
+[NAME] 0
+MIC PULSE -57.8 dBFS, floor -69.2 dBFS
+[ 21611][E][Wire.cpp:499] requestFrom(): i2cWriteReadNonStop ret[F] 0 147787 82252 46283 1963 131
+urned Error -1
+[F] 0 154408 89725 46283 1978 143
+[F] 0 146681 82418 46288 1993 137
+[F] 0 147065 82498 46288 2008 141
+[F] 0 147090 82561 46282 2023 132
+Pet=Pikachu act=0 auto=0 cue=0 evo=0 form=0 imu=70 retries=18 heap=149496 time=21989
+Accel 0.66 -0.76 0.25 checks=1 rejected=0
+[I2C] reads=1571 wire=4 bad=15 norm=0
+[IMU] cycles=1549 failed=0 overflow=0 gaps=0
+[NAME] 0
+MIC LEVEL -67.6 dBFS, floor -69.5 dBFS
+[F] 0 146918 82330 46292 2037 131
+[INPUT] gesture=4 pet=Pikachu
+[F] 0 151592 86896 46283 2052 140
+[F] 0 160278 95303 46288 2067 144
+[F] 0 160747 95066 46283 2083 144
+[F] 0 161766 95846 46283 2099 149
+Pet=Pikachu act=4 auto=0 cue=4 evo=1 form=1 imu=70 retries=20 heap=149496 time=22757
+Accel 0.68 -0.78 0.25 checks=1 rejected=0
+[I2C] reads=1631 wire=4 bad=16 norm=0
+[IMU] cycles=1609 failed=0 overflow=0 gaps=0
+[NAME] 11
+MIC PULSE -64.6 dBFS, floor -69.7 dBFS
+[F] 0 167473 95554 46282 2116 148
+[F] 0 162939 97169 46283 2132 154
+[F] 0 156548 89893 46282 2149 143
+[F] 0 153765 89470 46289 2164 140
+[F] 0 151623 86188 46282 2180 144
+Pet=Pikachu act=4 auto=0 cue=0 evo=1 form=1 imu=70 retries=21 heap=149496 time=23559
+Accel 0.66 -0.79 0.26 checks=1 rejected=0
+[I2C] reads=1693 wire=4 bad=17 norm=0
+[IMU] cycles=1670 failed=0 overflow=0 gaps=0
+[NAME] 11
+MIC LEVEL -68.2 dBFS, floor -69.4 dBFS
+[F] 0 152247 86316 46289 2195 139
+[ 23936][E][Wire.cpp:499] requestFrom(): i2cWriteReadNonStop returned Error -1
+[F] 0 158693 94071 46283 2210 143
+[F] 0 152462 86590 46352 2226 143
+[F] 0 151093 86660 46282 2241 139
+[F] 0 151144 86703 46283 2256 134
+Pet=Pikachu act=4 auto=0 cue=0 evo=1 form=1 imu=70 retries=22 heap=149496 time=24325
+Accel 0.66 -0.76 0.25 checks=1 rejected=0
+[I2C] reads=1751 wire=5 bad=17 norm=0
+[IMU] cycles=1726 failed=0 overflow=0 gaps=0
+[NAME] 11
+MIC LEVEL -71.5 dBFS, floor -69.7 dBFS
+[F] 0 148786 84072 46283 2271 178
+[F] 0 147670 84033 46283 2286 326
+[F] 0 147776 83801 46283 2301 474
+[SCENE] Slowpoke disguise=0
+[F] 1 143409 74117 46288 2316 617
+[F] 1 137928 75035 46289 2330 755
+Pet=Slowpoke act=0 auto=0 cue=0 evo=0 form=1 imu=70 retries=22 heap=149496 time=25062
+Accel 0.69 -0.76 0.25 checks=1 rejected=0
+[I2C] reads=1751 wire=5 bad=17 norm=0
+[IMU] cycles=1726 failed=0 overflow=0 gaps=0
+[NAME] 1
+MIC LEVEL -67.4 dBFS, floor -69.9 dBFS
+[F] 1 139620 75649 46283 2344 895
+[ 25441][E][Wire.cpp:499] requestFrom(): i2cWriteReadNonStop returned Error 263
+[ 25450][E][Wire.cpp:499] requestFrom(): i2cWriteReadNonStop returned Error -1
+[F] 1 138905 74197 47643 2358 1034
+[F] 1 139380 76572 46283 2372 124
+[F] 1 140633 76928 46282 2386 135
+[F] 1 140845 76724 46282 2400 128
+Pet=Slowpoke act=0 auto=0 cue=0 evo=0 form=1 imu=70 retries=25 heap=149496 time=25760
+Accel 0.67 -0.77 0.24 checks=1 rejected=0
+[I2C] reads=1786 wire=7 bad=18 norm=0
+[IMU] cycles=1758 failed=0 overflow=0 gaps=1
+[NAME] 1
+MIC PULSE -69.5 dBFS, floor -69.8 dBFS
+[F] 1 141016 76658 46282 2414 126
+[F] 1 140006 76745 46283 2428 136
+[F] 1 139995 76707 46283 2442 133
+[F] 1 140012 76744 46286 2456 130
+[INPUT] gesture=4 pet=Slowpoke
+[F] 1 143489 80055 46282 2470 130
+Pet=Slowpoke act=9 auto=0 cue=4 evo=1 form=0 imu=70 retries=25 heap=149496 time=26461
+Accel 0.69 -0.77 0.24 checks=1 rejected=0
+[I2C] reads=1840 wire=7 bad=18 norm=0
+[IMU] cycles=1813 failed=0 overflow=0 gaps=1
+[NAME] 1
+MIC LEVEL -66.9 dBFS, floor -69.8 dBFS
+[F] 1 152010 87135 46282 2484 138
+[F] 1 152576 86889 46283 2500 136
+[F] 1 152261 86958 46282 2515 145
+[F] 1 159554 88648 46283 2531 136
+[F] 1 153227 88811 46282 2546 146
+Pet=Slowpoke act=9 auto=0 cue=4 evo=1 form=0 imu=70 retries=25 heap=149496 time=27222
+Accel 0.68 -0.76 0.26 checks=1 rejected=0
+[I2C] reads=1899 wire=7 bad=18 norm=0
+[IMU] cycles=1872 failed=0 overflow=0 gaps=1
+[NAME] 12
+MIC LEVEL -67.1 dBFS, floor -69.9 dBFS
+[F] 1 154185 88926 46282 2561 143
+[ 27521][E][Wire.cpp:499] requestFrom(): i2cWriteReadNonStop returned Error -1
+[F] 1 156184 82020 46301 2578 135
+[F] 1 144892 81115 46283 2592 132
+[F] 1 143636 78845 46283 2607 133
+[F] 1 142122 78874 46283 2621 132
+Pet=Slowpoke act=9 auto=0 cue=0 evo=1 form=0 imu=70 retries=27 heap=149496 time=27973
+Accel 0.70 -0.76 0.28 checks=1 rejected=0
+[I2C] reads=1957 wire=8 bad=19 norm=0
+[IMU] cycles=1928 failed=0 overflow=0 gaps=1
+[NAME] 12
+MIC LEVEL -67.9 dBFS, floor -70.2 dBFS
+[F] 1 143128 78856 46283 2635 131
+[F] 1 143837 78935 46283 2650 133
+[F] 1 143099 78928 46283 2664 133
+[F] 1 143009 78954 46283 2678 133
+[F] 1 143845 78904 46283 2693 134
+Pet=Slowpoke act=9 auto=0 cue=0 evo=1 form=0 imu=70 retries=27 heap=149496 time=28689
+Accel 0.68 -0.77 0.25 checks=1 rejected=0
+[I2C] reads=2012 wire=8 bad=19 norm=0
+[IMU] cycles=1983 failed=0 overflow=0 gaps=1
+[NAME] 12
+MIC LEVEL -72.0 dBFS, floor -70.3 dBFS
+[ 28861][E][Wire.cpp:499] requestFrom(): i2cWriteReadNonStop returned Error -1
+[F] 1 150673 86345 46282 2707 140
+[SCENE] Ditto disguise=0
+[F] 2 148878 84253 46288 2722 137
+[F] 2 155757 85289 46283 2738 137
+[F] 2 150673 85878 46283 2753 145
+[F] 2 148522 84361 46288 2768 137
+Pet=Ditto act=0 auto=0 cue=0 evo=0 form=0 imu=70 retries=28 heap=149496 time=29438
+Accel 0.69 -0.76 0.23 checks=1 rejected=0
+[I2C] reads=2070 wire=9 bad=19 norm=0
+[IMU] cycles=2040 failed=0 overflow=0 gaps=1
+[NAME] 2
+MIC LEVEL -61.9 dBFS, floor -69.9 dBFS
+[F] 2 150026 84276 46288 2783 131
+[F] 2 148080 84376 46288 2797 136
+[F] 2 149104 84465 46287 2812 142
+[F] 2 148841 84408 46287 2827 135
+[F] 2 149462 84746 46283 2842 142
+Pet=Ditto act=0 auto=0 cue=0 evo=0 form=0 imu=70 retries=28 heap=149496 time=30184
+Accel 0.68 -0.78 0.24 checks=1 rejected=0
+[I2C] reads=2128 wire=9 bad=20 norm=0
+[IMU] cycles=2097 failed=0 overflow=0 gaps=1
+[NAME] 2
+MIC PULSE -60.2 dBFS, floor -68.7 dBFS
+[F] 2 149823 84702 46299 2857 143
+[INPUT] gesture=4 pet=Ditto
+[F] 2 154094 89591 46282 2872 142
+[F] 2 160570 96267 46287 2887 146
+[ 30839][E][Wire.cpp:499] requestFrom(): i2cWriteReadNonStop returned Error -1
+[F] 2 170466 103744 46394 2904 160
+[F] 2 170933 104884 46301 2921 161
+Pet=Ditto act=14 auto=0 cue=4 evo=1 form=1 imu=70 retries=31 heap=149496 time=30969
+Accel 0.69 -0.76 0.25 checks=1 rejected=0
+[I2C] reads=2191 wire=10 bad=21 norm=0
+[IMU] cycles=2158 failed=0 overflow=0 gaps=1
+[NAME] 13
+MIC PULSE -66.1 dBFS, floor -68.3 dBFS
+[F] 2 176203 104169 46282 2938 155
+[F] 2 172214 104349 46282 2956 153
+[F] 2 163989 97286 46302 2973 148
+[F] 2 163311 97540 46288 2989 150
+Pet=Ditto act=14 auto=0 cue=4 evo=1 form=1 imu=70 retries=33 heap=149496 time=31652
+Accel 0.69 -0.76 0.26 checks=1 rejected=0
+[I2C] reads=2244 wire=10 bad=23 norm=0
+[IMU] cycles=2209 failed=0 overflow=0 gaps=1
+[NAME] 13
+MIC LEVEL -63.5 dBFS, floor -68.4 dBFS
+[F] 2 161534 94972 46282 3005 143
+[F] 2 162034 95244 46283 3022 149
+[F] 2 161243 95256 46282 3038 154
+[F] 2 160520 94846 46283 3054 146
+[F] 2 160260 95172 46283 3070 150
+Pet=Ditto act=14 auto=0 cue=0 evo=1 form=1 imu=70 retries=33 heap=149496 time=32460
+Accel 0.68 -0.77 0.24 checks=1 rejected=0
+[I2C] reads=2306 wire=10 bad=23 norm=0
+[IMU] cycles=2271 failed=0 overflow=0 gaps=1
+[NAME] 13
+MIC LEVEL -64.3 dBFS, floor -68.4 dBFS
+[F] 2 161796 94813 46282 3086 143
+[F] 2 161356 95277 46306 3102 148
+[F] 2 161023 95095 46301 3118 148
+[SCENE] Lapras disguise=0
+[F] 3 165467 99393 46282 3134 153
+[F] 3 171768 100695 46287 3151 155
+Pet=Lapras act=0 auto=0 cue=0 evo=0 form=1 imu=70 retries=35 heap=149496 time=33276
+Accel 0.66 -0.78 0.24 checks=1 rejected=0
+[I2C] reads=2371 wire=10 bad=25 norm=0
+[IMU] cycles=2334 failed=0 overflow=0 gaps=1
+[NAME] 3
+MIC PULSE -52.4 dBFS, floor -67.7 dBFS
+[F] 3 168691 101172 46282 3168 154
+[F] 3 166560 99832 46282 3185 153
+[F] 3 165910 99696 46282 3202 150
+[F] 3 165258 99855 46282 3218 159
+Pet=Lapras act=0 auto=0 cue=0 evo=0 form=1 imu=70 retries=35 heap=149496 time=33944
+Accel 0.68 -0.76 0.25 checks=1 rejected=0
+[I2C] reads=2422 wire=10 bad=25 norm=0
+[IMU] cycles=2385 failed=0 overflow=0 gaps=1
+[NAME] 3
+MIC LEVEL -67.3 dBFS, floor -67.2 dBFS
+[F] 3 166954 99789 46282 3235 156
+[F] 3 165149 99969 46283 3251 152
+[F] 3 166750 99815 46389 3268 151
+[INPUT] gesture=4 pet=Lapras
+[F] 3 168160 101824 46283 3285 150
+Pet=Lapras act=18 auto=0 cue=4 evo=1 form=0 imu=70 retries=35 heap=149496 time=34608
+Accel 0.70 -0.76 0.24 checks=1 rejected=0
+[I2C] reads=2473 wire=10 bad=25 norm=0
+[IMU] cycles=2436 failed=0 overflow=0 gaps=1
+[NAME] 3
+MIC LEVEL -68.6 dBFS, floor -68.7 dBFS
+[F] 3 174821 108672 46282 3301 156
+[F] 3 175923 108873 46283 3319 163
+[F] 3 187053 119698 46282 3337 168
+[F] 3 192767 119686 46288 3356 178
+Pet=Lapras act=18 auto=0 cue=4 evo=1 form=0 imu=70 retries=35 heap=149496 time=35321
+Accel 0.67 -0.75 0.26 checks=1 rejected=0
+[I2C] reads=2530 wire=10 bad=25 norm=0
+[IMU] cycles=2492 failed=0 overflow=0 gaps=1
+[NAME] 14
+MIC LEVEL -65.9 dBFS, floor -69.3 dBFS
+[F] 3 188686 119425 46283 3375 172
+[F] 3 181263 112635 46289 3394 166
+[F] 3 177019 109627 46289 3412 161
+[F] 3 176357 109779 46283 3429 168
+Pet=Lapras act=18 auto=0 cue=0 evo=1 form=0 imu=70 retries=36 heap=149496 time=36055
+Accel 0.65 -0.79 0.21 checks=1 rejected=0
+[I2C] reads=2586 wire=10 bad=26 norm=0
+[IMU] cycles=2548 failed=0 overflow=0 gaps=1
+[NAME] 14
+MIC LEVEL -63.4 dBFS, floor -68.8 dBFS
+[F] 3 178868 109757 46282 3447 165
+[F] 3 176755 109508 46344 3465 160
+[F] 3 177381 109857 46282 3483 168
+[F] 3 175883 109757 46282 3500 162
+Pet=Lapras act=18 auto=0 cue=0 evo=1 form=0 imu=70 retries=36 heap=149496 time=36763
+Accel 0.69 -0.79 0.26 checks=1 rejected=0
+[I2C] reads=2640 wire=10 bad=26 norm=0
+[IMU] cycles=2602 failed=0 overflow=0 gaps=1
+[NAME] 14
+MIC LEVEL -65.2 dBFS, floor -69.2 dBFS
+[F] 3 177784 109615 46288 3518 158
+[SCENE] Psyduck disguise=0
+[F] 4 141398 73746 46282 3536 130
+[F] 4 137058 74588 46447 3549 125
+[F] 4 145481 75475 46287 3564 127
+[F] 4 137509 73753 46302 3578 122
+Pet=Psyduck act=0 auto=0 cue=0 evo=0 form=0 imu=70 retries=36 heap=149496 time=37539
+Accel 0.67 -0.79 0.26 checks=1 rejected=0
+[I2C] reads=2697 wire=10 bad=26 norm=0
+[IMU] cycles=2659 failed=0 overflow=0 gaps=1
+[NAME] 4
+MIC LEVEL -66.1 dBFS, floor -69.1 dBFS
+[F] 4 137304 73952 46288 3591 128
+[F] 4 137657 73806 46283 3605 124
+[F] 4 137984 73764 46283 3619 132
+[F] 4 137244 73996 46282 3633 126
+[F] 4 136780 73785 46282 3646 133
+Pet=Psyduck act=0 auto=0 cue=0 evo=0 form=0 imu=70 retries=36 heap=149496 time=38226
+Accel 0.69 -0.76 0.26 checks=1 rejected=0
+[I2C] reads=2750 wire=10 bad=26 norm=0
+[IMU] cycles=2712 failed=0 overflow=0 gaps=1
+[NAME] 4
+MIC LEVEL -66.3 dBFS, floor -67.8 dBFS
+[F] 4 138297 73978 46282 3660 127
+[F] 4 137910 73958 46368 3674 123
+[INPUT] gesture=4 pet=Psyduck
+[F] 4 144527 80423 46282 3688 133
+[F] 4 151208 87713 46283 3702 141
+[F] 4 151617 87388 46289 3717 136
+Pet=Psyduck act=22 auto=0 cue=4 evo=1 form=1 imu=70 retries=37 heap=149496 time=38936
+Accel 0.69 -0.81 0.25 checks=1 rejected=0
+[I2C] reads=2806 wire=10 bad=27 norm=0
+[IMU] cycles=2767 failed=0 overflow=0 gaps=1
+[NAME] 4
+MIC LEVEL -67.7 dBFS, floor -69.0 dBFS
+[F] 4 153794 87189 46285 3733 134
+[F] 4 157809 92968 46283 3748 148
+[F] 4 163651 92820 46282 3764 144
+[F] 4 151447 86126 46283 3780 138
+[F] 4 150677 85674 46283 3795 134
+Pet=Psyduck act=22 auto=0 cue=4 evo=1 form=1 imu=70 retries=37 heap=149496 time=39715
+Accel 0.67 -0.77 0.23 checks=1 rejected=0
+[I2C] reads=2866 wire=10 bad=27 norm=0
+[IMU] cycles=2827 failed=0 overflow=0 gaps=1
+[NAME] 15
+MIC PULSE -70.8 dBFS, floor -68.6 dBFS
+[F] 4 150592 85298 46287 3810 140
+[F] 4 147387 82722 46283 3825 133
+[F] 4 147117 82973 46283 3840 137
+[F] 4 147991 82976 46282 3855 142
+[F] 4 147895 82806 46283 3870 134
+Pet=Psyduck act=22 auto=0 cue=0 evo=1 form=1 imu=70 retries=37 heap=149496 time=40458
+Accel 0.68 -0.76 0.23 checks=1 rejected=0
+[I2C] reads=2923 wire=10 bad=27 norm=0
+[IMU] cycles=2884 failed=0 overflow=0 gaps=1
+[NAME] 15
+MIC LEVEL -68.4 dBFS, floor -68.5 dBFS
+[F] 4 147506 83106 46282 3884 137
+[F] 4 147600 82823 46282 3899 130
+[F] 4 148085 83025 46302 3914 135
+[F] 4 148019 82946 46282 3929 140
+[SCENE] Gengar disguise=0
+[F] 5 144647 79449 46282 3944 129
+Pet=Gengar act=0 auto=0 cue=0 evo=0 form=1 imu=70 retries=37 heap=149496 time=41198
+Accel 0.69 -0.76 0.26 checks=1 rejected=0
+[I2C] reads=2980 wire=10 bad=27 norm=0
+[IMU] cycles=2940 failed=0 overflow=0 gaps=1
+[NAME] 5
+MIC LEVEL -60.1 dBFS, floor -68.9 dBFS
+[ 41465][E][Wire.cpp:499] requestFrom(): i2cWriteReadNonStop returned Error -1
+[F] 5 149283 80358 50754 3958 135
+[F] 5 149975 80985 46282 3973 133
+[F] 5 144783 79474 46533 3988 135
+[F] 5 142926 79541 46282 4002 130
+[F] 5 143965 79618 46282 4017 130
+Pet=Gengar act=0 auto=0 cue=0 evo=0 form=1 imu=70 retries=39 heap=149496 time=41928
+Accel 0.71 -0.77 0.26 checks=1 rejected=0
+[I2C] reads=3037 wire=11 bad=28 norm=0
+[IMU] cycles=2996 failed=0 overflow=0 gaps=1
+[NAME] 5
+MIC PULSE -73.9 dBFS, floor -68.6 dBFS
+[F] 5 144330 79731 46282 4031 131
+[F] 5 144510 79476 46288 4046 128
+[F] 5 143159 79493 46282 4060 128
+[F] 5 143037 79509 46282 4074 129
+[INPUT] gesture=4 pet=Gengar
+[F] 5 143607 79079 46288 4089 129
+Pet=Gengar act=24 auto=0 cue=4 evo=1 form=2 imu=70 retries=40 heap=149496 time=42647
+Accel 0.69 -0.76 0.26 checks=1 rejected=0
+[I2C] reads=3093 wire=11 bad=29 norm=0
+[IMU] cycles=3050 failed=0 overflow=0 gaps=1
+[NAME] 5
+MIC LEVEL -64.3 dBFS, floor -68.4 dBFS
+[F] 5 150694 85747 46283 4103 136
+[F] 5 150791 85739 46282 4118 145
+[F] 5 158947 94541 46304 4133 147
+[F] 5 166842 101435 46282 4149 157
+[F] 5 168400 102025 46282 4166 158
+Pet=Gengar act=24 auto=0 cue=4 evo=1 form=2 imu=70 retries=40 heap=149496 time=43420
+Accel 0.66 -0.73 0.22 checks=1 rejected=0
+[I2C] reads=3154 wire=11 bad=29 norm=0
+[IMU] cycles=3112 failed=0 overflow=0 gaps=1
+[NAME] 16
+MIC LEVEL -71.2 dBFS, floor -68.8 dBFS
+[F] 5 167681 95582 46342 4183 143
+[F] 5 161321 95921 46283 4199 148
+[F] 5 160187 93063 46282 4216 140
+[F] 5 158676 92837 46282 4232 143
+Pet=Gengar act=24 auto=0 cue=0 evo=1 form=2 imu=70 retries=40 heap=149496 time=44077
+Accel 0.69 -0.77 0.24 checks=1 rejected=0
+[I2C] reads=3204 wire=11 bad=29 norm=0
+[IMU] cycles=3162 failed=0 overflow=0 gaps=1
+[NAME] 16
+MIC LEVEL -65.4 dBFS, floor -68.9 dBFS
+[F] 5 159786 92545 46286 4248 145
+[F] 5 156568 92147 46283 4263 147
+[F] 5 157602 91727 46283 4279 149
+[F] 5 156230 90968 46283 4295 149
+[F] 5 156229 90192 46283 4311 149
+Pet=Gengar act=24 auto=0 cue=0 evo=1 form=2 imu=70 retries=40 heap=149496 time=44866
+Accel 0.65 -0.79 0.26 checks=1 rejected=0
+[I2C] reads=3264 wire=11 bad=29 norm=0
+[IMU] cycles=3222 failed=0 overflow=0 gaps=1
+[NAME] 16
+MIC LEVEL -66.5 dBFS, floor -69.4 dBFS
+[F] 5 155155 89330 46309 4326 147
+[SCENE] Eevee disguise=0
+[F] 6 158015 92172 46288 4342 150
+[F] 6 157947 93312 46283 4357 152
+[F] 6 159395 93668 46283 4373 143
+[F] 6 163406 92232 46283 4390 150
+Pet=Eevee act=0 auto=0 cue=0 evo=0 form=2 imu=70 retries=40 heap=149496 time=45658
+Accel 0.67 -0.80 0.25 checks=1 rejected=0
+[I2C] reads=3325 wire=11 bad=29 norm=0
+[IMU] cycles=3283 failed=0 overflow=0 gaps=1
+[NAME] 6
+MIC LEVEL -70.4 dBFS, floor -69.4 dBFS
+[F] 6 159190 92256 46282 4406 140
+[F] 6 156991 92276 46282 4421 141
+[F] 6 157982 92356 46286 4437 156
+[F] 6 158001 92222 46289 4453 140
+[F] 6 157891 92268 46283 4469 142
+Pet=Eevee act=0 auto=0 cue=0 evo=0 form=2 imu=70 retries=41 heap=149496 time=46448
+Accel 0.67 -0.77 0.25 checks=1 rejected=0
+[I2C] reads=3387 wire=11 bad=30 norm=0
+[IMU] cycles=3343 failed=0 overflow=0 gaps=1
+[NAME] 6
+MIC LEVEL -70.2 dBFS, floor -69.8 dBFS
+[F] 6 159118 92305 46282 4485 145
+[INPUT] gesture=4 pet=Eevee
+[F] 6 167632 102775 46282 4500 157
+[F] 6 177650 110576 46368 4517 160
+[F] 6 178310 110984 46282 4535 170
+Pet=Eevee act=30 auto=0 cue=4 evo=1 form=1 imu=70 retries=42 heap=149496 time=47112
+Accel 0.69 -0.76 0.24 checks=1 rejected=0
+[I2C] reads=3440 wire=11 bad=32 norm=0
+[IMU] cycles=3395 failed=0 overflow=0 gaps=1
+[NAME] 6
+MIC LEVEL -64.6 dBFS, floor -69.6 dBFS
+[F] 6 183465 115439 46288 4553 166
+[F] 6 182510 114815 46283 4571 162
+[F] 6 187824 115088 46283 4590 168
+[F] 6 175187 108084 46302 4608 161
+Pet=Eevee act=30 auto=0 cue=4 evo=1 form=1 imu=70 retries=44 heap=149496 time=47844
+Accel 0.68 -0.77 0.27 checks=1 rejected=0
+[I2C] reads=3497 wire=11 bad=33 norm=0
+[IMU] cycles=3451 failed=0 overflow=0 gaps=1
+[NAME] 22
+MIC LEVEL -65.8 dBFS, floor -69.8 dBFS
+[F] 6 175312 107056 46283 4626 154
+[F] 6 171629 104770 46282 4643 152
+[F] 6 171703 104650 46282 4661 154
+[F] 6 170882 104511 46307 4678 156
+Pet=Eevee act=30 auto=0 cue=0 evo=1 form=1 imu=70 retries=45 heap=149496 time=48537
+Accel 0.69 -0.75 0.23 checks=1 rejected=0
+[I2C] reads=3551 wire=11 bad=34 norm=0
+[IMU] cycles=3504 failed=0 overflow=0 gaps=1
+[NAME] 22
+MIC LEVEL -71.4 dBFS, floor -69.5 dBFS
+[F] 6 172112 104531 46293 4695 158
+[F] 6 171079 104712 46283 4712 161
+[F] 6 170977 104572 46302 4729 163
+[SCENE] Squirtle disguise=0
+[F] 7 144986 78373 46282 4746 126
+Pet=Squirtle act=0 auto=0 cue=0 evo=0 form=1 imu=70 retries=45 heap=149496 time=49222
+Accel 0.66 -0.76 0.26 checks=1 rejected=0
+[I2C] reads=3602 wire=11 bad=34 norm=0
+[IMU] cycles=3554 failed=0 overflow=0 gaps=1
+[NAME] 7
+MIC LEVEL -65.3 dBFS, floor -69.6 dBFS
+[F] 7 145284 79819 46282 4761 129
+[F] 7 143723 80499 46282 4775 129
+[F] 7 148673 79249 46306 4790 135
+[F] 7 143142 79326 46288 4804 135
+[F] 7 143760 79081 46282 4819 136
+Pet=Squirtle act=0 auto=0 cue=0 evo=0 form=1 imu=70 retries=45 heap=149496 time=49947
+Accel 0.69 -0.77 0.22 checks=1 rejected=0
+[I2C] reads=3657 wire=11 bad=34 norm=0
+[IMU] cycles=3610 failed=0 overflow=0 gaps=1
+[NAME] 7
+MIC LEVEL -71.0 dBFS, floor -69.6 dBFS
+[F] 7 144492 79518 46303 4833 136
+[F] 7 142949 79528 46305 4847 137
+[F] 7 144030 79665 46283 4862 138
+[F] 7 142969 79416 46290 4876 133
+[F] 7 142923 79422 46292 4890 133
+Pet=Squirtle act=0 auto=0 cue=0 evo=0 form=1 imu=70 retries=46 heap=149496 time=50664
+Accel 0.67 -0.75 0.23 checks=1 rejected=0
+[I2C] reads=3713 wire=11 bad=35 norm=0
+[IMU] cycles=3665 failed=0 overflow=0 gaps=1
+[NAME] 7
+MIC LEVEL -63.2 dBFS, floor -69.7 dBFS
+[INPUT] gesture=4 pet=Squirtle
+[F] 7 161750 95877 46288 4905 151
+[F] 7 168552 102749 46283 4921 152
+[F] 7 168889 102689 46282 4938 160
+[F] 7 178396 112061 46282 4955 168
+[F] 7 179250 111445 46287 4973 161
+Pet=Squirtle act=34 auto=0 cue=4 evo=1 form=2 imu=70 retries=48 heap=149496 time=51488
+Accel 0.65 -0.77 0.27 checks=1 rejected=0
+[I2C] reads=3780 wire=11 bad=37 norm=0
+[IMU] cycles=3730 failed=0 overflow=0 gaps=1
+[NAME] 18
+MIC LEVEL -65.0 dBFS, floor -69.0 dBFS
+[F] 7 185240 111879 46287 4991 164
+[F] 7 172093 104752 46282 5009 155
+[F] 7 170354 104101 46283 5026 156
+[F] 7 168619 101800 46282 5043 156
+Pet=Squirtle act=34 auto=0 cue=0 evo=1 form=2 imu=70 retries=48 heap=149496 time=52194
+Accel 0.66 -0.77 0.25 checks=1 rejected=0
+[I2C] reads=3834 wire=11 bad=37 norm=0
+[IMU] cycles=3784 failed=0 overflow=0 gaps=1
+[NAME] 18
+MIC LEVEL -74.0 dBFS, floor -69.4 dBFS
+[F] 7 169158 101840 46282 5060 155
+[F] 7 167784 101749 46282 5077 154
+[F] 7 167953 101681 46282 5094 153
+[F] 7 168146 101810 46282 5111 153
+Pet=Squirtle act=34 auto=0 cue=0 evo=1 form=2 imu=70 retries=48 heap=149496 time=52867
+Accel 0.66 -0.78 0.24 checks=1 rejected=0
+[I2C] reads=3886 wire=11 bad=37 norm=0
+[IMU] cycles=3835 failed=0 overflow=0 gaps=1
+[NAME] 18
+MIC LEVEL -65.0 dBFS, floor -69.3 dBFS
+[F] 7 169035 101805 46282 5128 153
+[F] 7 167307 101804 46451 5144 151
+[SCENE] Jigglypuff disguise=0
+[F] 8 150854 83736 46283 5161 133
+[ 53615][E][Wire.cpp:499] requestFrom(): i2cWriteReadNonStop returned Error -1
+[F] 8 149014 84889 46285 5176 139
+Pet=Jigglypuff act=0 auto=0 cue=0 evo=0 form=2 imu=70 retries=48 heap=149496 time=53520
+Accel 0.67 -0.81 0.27 checks=1 rejected=0
+[I2C] reads=3935 wire=12 bad=37 norm=0
+[IMU] cycles=3884 failed=0 overflow=0 gaps=1
+[NAME] 8
+MIC LEVEL -60.0 dBFS, floor -69.4 dBFS
+[F] 8 156601 85341 46344 5192 142
+[F] 8 148423 83881 46283 5207 136
+[F] 8 148263 83976 46282 5221 141
+[F] 8 148428 83631 46283 5236 133
+[F] 8 148412 84041 46282 5251 139
+Pet=Jigglypuff act=0 auto=0 cue=0 evo=0 form=2 imu=70 retries=49 heap=149496 time=54271
+Accel 0.68 -0.77 0.26 checks=1 rejected=0
+[I2C] reads=3993 wire=12 bad=38 norm=0
+[IMU] cycles=3941 failed=0 overflow=0 gaps=1
+[NAME] 8
+MIC LEVEL -66.8 dBFS, floor -69.6 dBFS
+[F] 8 150082 83898 46284 5266 140
+[F] 8 148475 83588 46289 5281 133
+[F] 8 148431 84016 46286 5296 139
+[INPUT] gesture=4 pet=Jigglypuff
+[F] 8 152746 87488 46283 5311 136
+[F] 8 159105 94777 46283 5326 152
+Pet=Jigglypuff act=38 auto=0 cue=4 evo=1 form=1 imu=70 retries=50 heap=149496 time=55020
+Accel 0.68 -0.79 0.25 checks=1 rejected=0
+[I2C] reads=4051 wire=12 bad=38 norm=0
+[IMU] cycles=3999 failed=0 overflow=0 gaps=1
+[NAME] 8
+MIC LEVEL -68.1 dBFS, floor -68.8 dBFS
+[F] 8 161080 94887 46282 5342 144
+[F] 8 164019 97919 46282 5358 151
+[F] 8 164699 97675 46303 5375 148
+[F] 8 163627 98174 46282 5391 154
+Pet=Jigglypuff act=38 auto=0 cue=4 evo=1 form=1 imu=70 retries=50 heap=149496 time=55670
+Accel 0.67 -0.76 0.23 checks=1 rejected=0
+[I2C] reads=4102 wire=12 bad=38 norm=0
+[IMU] cycles=4049 failed=0 overflow=0 gaps=1
+[NAME] 19
+MIC LEVEL -65.0 dBFS, floor -69.1 dBFS
+[F] 8 165184 92424 46290 5408 150
+[F] 8 158832 93211 46283 5424 141
+[F] 8 156615 90906 46283 5440 141
+[F] 8 155356 90316 46287 5455 149
+[F] 8 156153 90399 46288 5471 149
+Pet=Jigglypuff act=38 auto=0 cue=0 evo=1 form=1 imu=70 retries=51 heap=149496 time=56469
+Accel 0.68 -0.78 0.23 checks=1 rejected=0
+[I2C] reads=4164 wire=12 bad=40 norm=0
+[IMU] cycles=4110 failed=0 overflow=0 gaps=1
+[NAME] 19
+MIC LEVEL -69.9 dBFS, floor -68.9 dBFS
+[F] 8 157321 90660 46283 5487 145
+[F] 8 155257 90994 46282 5502 145
+[F] 8 157170 91232 46283 5518 146
+[F] 8 157317 91522 46288 5534 150
+[F] 8 155853 91388 46288 5549 150
+Pet=Jigglypuff act=38 auto=0 cue=0 evo=1 form=1 imu=70 retries=54 heap=149496 time=57251
+Accel 0.64 -0.77 0.24 checks=1 rejected=0
+[I2C] reads=4225 wire=12 bad=42 norm=0
+[IMU] cycles=4169 failed=0 overflow=0 gaps=1
+[NAME] 19
+MIC LEVEL -71.6 dBFS, floor -69.3 dBFS
+[SCENE] Snorlax disguise=0
+[F] 9 151409 84357 46383 5565 133
+[F] 9 149603 85321 46288 5580 134
+[F] 9 150301 85686 46282 5595 137
+[F] 9 153327 84001 46283 5610 134
+[F] 9 149305 84281 46315 5625 140
+Pet=Snorlax act=0 auto=0 cue=0 evo=0 form=1 imu=70 retries=56 heap=149496 time=58012
+Accel 0.69 -0.74 0.23 checks=1 rejected=0
+[I2C] reads=4285 wire=12 bad=44 norm=0
+[IMU] cycles=4226 failed=0 overflow=0 gaps=1
+[NAME] 9
+MIC LEVEL -68.5 dBFS, floor -69.3 dBFS
+[F] 9 149744 83977 46283 5640 134
+[F] 9 149256 84274 46312 5655 140
+[F] 9 148714 83999 46283 5670 133
+[F] 9 149283 84262 46283 5685 139
+[F] 9 148856 84029 46287 5700 132
+Pet=Snorlax act=0 auto=0 cue=0 evo=0 form=1 imu=70 retries=56 heap=149496 time=58759
+Accel 0.68 -0.75 0.24 checks=1 rejected=0
+[I2C] reads=4342 wire=12 bad=44 norm=0
+[IMU] cycles=4284 failed=0 overflow=0 gaps=1
+[NAME] 9
+MIC LEVEL -69.0 dBFS, floor -69.2 dBFS
+[INPUT] gesture=4 pet=Snorlax
+[F] 9 154990 88782 46282 5715 143
+[F] 9 160602 95687 46282 5730 149
+[F] 9 161517 95993 46411 5746 153
+[F] 9 166300 99702 46282 5763 152
+[F] 9 164947 99374 46341 5779 156
+Pet=Snorlax act=42 auto=0 cue=4 evo=1 form=2 imu=70 retries=58 heap=149496 time=59552
+Accel 0.64 -0.77 0.26 checks=2 rejected=0
+[I2C] reads=4407 wire=12 bad=46 norm=0
+[IMU] cycles=4345 failed=0 overflow=0 gaps=1
+[NAME] 20
+MIC LEVEL -67.8 dBFS, floor -69.7 dBFS
+[ 59838][E][Wire.cpp:499] requestFrom(): i2cWriteReadNonStop returned Error -1
+[F] 9 173676 99305 53140 5796 160
+[F] 9 164472 91605 46527 5814 148
+[F] 9 156348 91913 46301 5829 148
+[F] 9 154771 88753 46283 5845 147
+Pet=Snorlax act=42 auto=0 cue=0 evo=1 form=2 imu=70 retries=59 heap=149496 time=60211
+Accel 0.69 -0.79 0.26 checks=2 rejected=0
+[I2C] reads=4457 wire=13 bad=46 norm=0
+[IMU] cycles=4394 failed=0 overflow=0 gaps=1
+[NAME] 20
+MIC LEVEL -63.6 dBFS, floor -69.4 dBFS
+[F] 9 155459 89112 46282 5861 145
+[F] 9 153937 89103 46282 5876 139
+[F] 9 155085 89182 46287 5892 138
+[F] 9 153824 88956 46283 5907 136
+[F] 9 153755 88742 46283 5922 147
+Pet=Snorlax act=42 auto=0 cue=0 evo=1 form=2 imu=70 retries=60 heap=149496 time=60984
+Accel 0.66 -0.79 0.24 checks=2 rejected=0
+[I2C] reads=4517 wire=13 bad=47 norm=0
+[IMU] cycles=4453 failed=0 overflow=0 gaps=1
+[NAME] 20
+MIC LEVEL -59.4 dBFS, floor -68.4 dBFS
+[F] 9 155256 88962 46283 5938 145
+[F] 9 153967 88997 46282 5953 139
+[SCENE] Totodile disguise=0
+[F] 10 149141 82987 46283 5969 132
+[F] 10 148272 83469 46289 5984 137
+[F] 10 147009 83387 46292 5998 141
+Pet=Totodile act=0 auto=0 cue=0 evo=0 form=2 imu=70 retries=61 heap=149496 time=61743
+Accel 0.66 -0.75 0.23 checks=2 rejected=0
+[I2C] reads=4576 wire=13 bad=48 norm=0
+[IMU] cycles=4510 failed=0 overflow=0 gaps=1
+[NAME] 10
+MIC LEVEL -63.5 dBFS, floor -68.4 dBFS
+[F] 10 155097 83453 46282 6014 139
+[F] 10 147934 83384 46288 6029 132
+[F] 10 147352 83721 46283 6043 137
+[F] 10 147696 83439 46282 6058 141
+[F] 10 147789 83238 46288 6073 133
+Pet=Totodile act=0 auto=0 cue=0 evo=0 form=2 imu=70 retries=61 heap=149496 time=62489
+Accel 0.67 -0.77 0.23 checks=2 rejected=0
+[I2C] reads=4633 wire=13 bad=48 norm=0
+[IMU] cycles=4568 failed=0 overflow=0 gaps=1
+[NAME] 10
+MIC LEVEL -65.9 dBFS, floor -67.8 dBFS
+[F] 10 149189 83411 46283 6088 138
+[F] 10 147744 83177 46286 6103 131
+[INPUT] gesture=4 pet=Totodile
+[F] 10 153691 89710 46283 6117 142
+[F] 10 164340 98325 46282 6133 150
+[F] 10 164219 98418 46282 6149 145
+Pet=Totodile act=46 auto=0 cue=4 evo=1 form=0 imu=70 retries=61 heap=149496 time=63253
+Accel 0.67 -0.78 0.27 checks=2 rejected=0
+[I2C] reads=4695 wire=13 bad=48 norm=0
+[IMU] cycles=4627 failed=0 overflow=0 gaps=1
+[NAME] 10
+MIC PULSE -63.6 dBFS, floor -68.9 dBFS
+[F] 10 165256 97935 46282 6166 149
+[F] 10 168897 103589 46283 6182 162
+[F] 10 170316 104031 46282 6199 163
+[F] 10 175954 103218 46283 6217 157
+Pet=Totodile act=46 auto=0 cue=4 evo=1 form=0 imu=70 retries=61 heap=149496 time=63928
+Accel 0.68 -0.79 0.25 checks=3 rejected=0
+[I2C] reads=4747 wire=13 bad=49 norm=0
+[IMU] cycles=4679 failed=0 overflow=0 gaps=1
+[NAME] 21
+MIC LEVEL -66.6 dBFS, floor -68.9 dBFS
+[F] 10 162385 95350 46282 6234 145
+[F] 10 158417 92744 46302 6250 148
+[F] 10 158119 92668 46475 6266 151
+[F] 10 157748 92376 46496 6282 139
+[F] 10 157278 92882 46283 6297 149
+Pet=Totodile act=46 auto=0 cue=0 evo=1 form=0 imu=70 retries=65 heap=149496 time=64732
+Accel 0.68 -0.77 0.23 checks=3 rejected=0
+[I2C] reads=4810 wire=13 bad=52 norm=0
+[IMU] cycles=4739 failed=0 overflow=0 gaps=1
+[NAME] 21
+MIC LEVEL -69.2 dBFS, floor -69.7 dBFS
+[F] 10 159168 92906 46282 6313 151
+[ 65162][E][Wire.cpp:499] requestFrom(): i2cWriteReadNonStop returned Error -1
+[F] 10 165113 92793 52627 6329 148
+[ 65302][E][Wire.cpp:499] requestFrom(): i2cWriteReadNonStop returned Error -1
+[F] 10 166786 100056 46282 6346 150
+[F] 10 157673 92673 46282 6362 142
+[SCENE] Pikachu disguise=0
+[SCENE] Pikachu disguise=0
+[TANK] active=1 pet=Pikachu
+[F] 15 94287 28586 46283 6378 81
+Pet=Aquarium act=0 auto=0 cue=0 evo=0 form=0 imu=70 retries=67 heap=149496 time=65539
+Accel 0.69 -0.78 0.22 checks=3 rejected=0
+[I2C] reads=4868 wire=15 bad=52 norm=0
+[IMU] cycles=4795 failed=0 overflow=0 gaps=1
+[REEF] 4
+MIC LEVEL -70.2 dBFS, floor -69.8 dBFS
+[F] 15 88578 28813 46344 6387 77
+[F] 15 87834 29000 46282 6396 88
+[F] 15 87128 29171 46288 6404 84
+[F] 15 87925 28912 46288 6413 81
+[F] 15 94080 29278 46288 6423 84
+[F] 15 87018 28910 46287 6431 80
+[F] 15 87920 28907 46288 6440 77
+[F] 15 87914 29000 46283 6449 87
+Pet=Aquarium act=0 auto=0 cue=0 evo=0 form=0 imu=70 retries=67 heap=149496 time=66248
+Accel 0.69 -0.75 0.23 checks=3 rejected=0
+[I2C] reads=4923 wire=15 bad=53 norm=0
+[IMU] cycles=4849 failed=0 overflow=0 gaps=1
+[REEF] 4
+MIC LEVEL -69.1 dBFS, floor -69.9 dBFS
+[F] 15 89214 28932 46282 6458 79
+[F] 15 86868 27903 46290 6467 76
+[F] 15 86063 28202 46289 6475 84
+[F] 15 87168 28163 46283 6484 80
+[F] 15 86961 28110 46282 6493 76
+[F] 15 86005 28350 46283 6501 84
+[F] 15 86914 28035 46290 6510 80
+[F] 15 87091 28072 46282 6519 76
+Pet=Aquarium act=0 auto=0 cue=0 evo=0 form=0 imu=70 retries=68 heap=149496 time=66945
+Accel 0.66 -0.76 0.25 checks=3 rejected=0
+[I2C] reads=4977 wire=15 bad=53 norm=0
+[IMU] cycles=4902 failed=0 overflow=0 gaps=1
+[REEF] 4
+MIC LEVEL -63.5 dBFS, floor -69.9 dBFS
+[F] 15 87325 28264 46452 6527 86
+[F] 15 87978 28547 46301 6536 83
+[F] 15 87906 28316 46282 6545 80
+[F] 15 86972 28277 46296 6554 76
+[F] 15 86099 28589 46283 6562 84
+[INPUT] gesture=1 pet=Pikachu
+[F] 15 93712 34931 46282 6571 86
+[F] 15 94088 35344 46282 6580 90
+[F] 15 96335 36759 46283 6590 95
+Pet=Aquarium act=0 auto=0 cue=1 evo=0 form=0 imu=70 retries=68 heap=149496 time=67657
+Accel 0.65 -0.74 0.23 checks=3 rejected=0
+[I2C] reads=5033 wire=15 bad=54 norm=0
+[IMU] cycles=4957 failed=0 overflow=0 gaps=1
+[REEF] 4
+MIC LEVEL -60.5 dBFS, floor -68.5 dBFS
+[F] 15 97466 35989 46288 6600 83
+[F] 15 97091 38074 46282 6609 89
+[F] 15 97554 37850 46283 6619 96
+[F] 15 102616 37532 46283 6629 95
+[F] 15 96628 36952 46288 6639 87
+[F] 15 96683 36855 46283 6649 93
+[F] 15 95201 35677 46288 6658 84
+Pet=Aquarium act=0 auto=0 cue=1 evo=0 form=0 imu=70 retries=69 heap=149496 time=68341
+Accel 0.68 -0.76 0.25 checks=3 rejected=0
+[I2C] reads=5085 wire=15 bad=54 norm=0
+[IMU] cycles=5010 failed=0 overflow=0 gaps=1
+[REEF] 4
+MIC LEVEL -59.6 dBFS, floor -68.6 dBFS
+[F] 15 96848 35861 46282 6668 89
+[F] 15 93111 33800 46283 6677 92
+[F] 15 93984 33742 46282 6687 82
+[F] 15 92604 33312 46283 6696 84
+[F] 15 90041 31368 46303 6705 83
+[F] 15 89349 30711 46287 6714 81
+[F] 15 89979 30661 46287 6723 80
+Pet=Aquarium act=0 auto=0 cue=0 evo=0 form=0 imu=70 retries=69 heap=149496 time=68992
+Accel 0.64 -0.76 0.23 checks=3 rejected=0
+[I2C] reads=5135 wire=15 bad=54 norm=0
+[IMU] cycles=5060 failed=0 overflow=0 gaps=1
+[REEF] 4
+MIC PULSE -63.7 dBFS, floor -69.1 dBFS
+[F] 15 91577 30247 46283 6733 80
+[ 69286][E][Wire.cpp:499] requestFrom(): i2cWriteReadNonStop ret[F] 15 87947 30099 46282 6741 78
+urned Error -1
+[F] 15 96263 37637 46282 6750 96
+[F] 15 90560 30320 46288 6760 86
+[F] 15 88741 29931 46283 6769 84
+[F] 15 88537 29314 46283 6778 82
+[F] 15 89076 30373 46283 6787 80
+[F] 15 88562 30999 46287 6795 90
+Pet=Aquarium act=0 auto=0 cue=0 evo=0 form=0 imu=70 retries=70 heap=149496 time=69713
+Accel 0.66 -0.76 0.27 checks=3 rejected=0
+[I2C] reads=5191 wire=16 bad=54 norm=0
+[IMU] cycles=5115 failed=0 overflow=0 gaps=1
+[REEF] 4
+MIC PULSE -65.0 dBFS, floor -68.9 dBFS
+[F] 15 93535 32444 46283 6805 79
+[F] 15 92645 33113 46283 6814 81
+[F] 15 92393 33518 46304 6823 83
+[INPUT] gesture=4 pet=Pikachu
+[F] 15 105324 39991 46283 6833 97
+[F] 15 97547 37504 46283 6843 91
+[F] 15 98498 37888 46289 6853 85
+[F] 15 97874 38938 46288 6862 92
+Pet=Aquarium act=0 auto=0 cue=4 evo=1 form=0 imu=70 retries=70 heap=149496 time=70383
+Accel 0.69 -0.76 0.25 checks=3 rejected=0
+[I2C] reads=5243 wire=16 bad=54 norm=0
+[IMU] cycles=5167 failed=0 overflow=0 gaps=1
+[REEF] 4
+MIC LEVEL -64.6 dBFS, floor -69.4 dBFS
+[F] 15 101701 39473 46283 6873 89
+[F] 15 98413 38938 46292 6882 97
+[F] 15 99420 39397 46283 6892 93
+[F] 15 99235 39574 46282 6902 88
+[F] 15 99479 39098 46288 6912 91
+[ 71029][E][Wire.cpp:499] requestFrom(): i2cWriteReadNonStop returned Error -1
+[F] 15 96231 36312 46289 6922 84
+[F] 15 96533 37097 46283 6932 93
+Pet=Aquarium act=0 auto=0 cue=4 evo=1 form=0 imu=70 retries=72 heap=149496 time=71076
+Accel 0.68 -0.79 0.25 checks=3 rejected=0
+[I2C] reads=5297 wire=17 bad=55 norm=0
+[IMU] cycles=5219 failed=0 overflow=0 gaps=1
+[REEF] 4
+MIC LEVEL -70.2 dBFS, floor -69.0 dBFS
+[ 71259][E][Wire.cpp:499] requestFrom(): i2cWriteReadNonStop returned Error -1
+[F] 15 106923 38623 53314 6942 95
+[ 71345][E][Wire.cpp:499] requestFrom(): i2cWriteReadNonStop returned Error -1
+[F] 15 99876 38548 47607 6952 96
+[F] 15 96286 36179 46288 6962 92
+[F] 15 96170 36097 46288 6972 84
+[F] 15 95508 36610 46293 6981 89
+[F] 15 96594 36366 46283 6991 94
+[F] 15 96495 36721 46282 7001 87
+Pet=Aquarium act=0 auto=0 cue=0 evo=1 form=0 imu=70 retries=74 heap=149496 time=71764
+Accel 0.67 -0.76 0.26 checks=3 rejected=0
+[I2C] reads=5350 wire=19 bad=55 norm=0
+[IMU] cycles=5270 failed=0 overflow=0 gaps=1
+[REEF] 4
+MIC LEVEL -70.0 dBFS, floor -69.3 dBFS
+[F] 15 96164 36092 46283 7010 92
+[F] 15 95636 35497 46287 7020 84
+[F] 15 96130 36598 46283 7029 89
+[F] 15 102580 36342 46283 7040 87
+[F] 15 94617 35949 46308 7049 91
+[F] 15 95786 35629 46283 7059 83
+[F] 15 94725 35440 46283 7068 95
+Pet=Aquarium act=0 auto=0 cue=0 evo=1 form=0 imu=70 retries=75 heap=149496 time=72441
+Accel 0.69 -0.77 0.27 checks=3 rejected=0
+[I2C] reads=5403 wire=19 bad=56 norm=0
+[IMU] cycles=5322 failed=0 overflow=0 gaps=1
+[REEF] 4
+MIC LEVEL -66.8 dBFS, floor -69.4 dBFS
+[F] 16 156026 95186 46287 7078 146
+[F] 16 160122 94909 46283 7094 151
+[F] 16 159098 93921 46292 7110 141
+[F] 16 158607 92613 46340 7126 143
+[F] 16 157802 92478 46288 7142 145
+Pet=Aquarium act=0 auto=0 cue=0 evo=1 form=0 imu=70 retries=75 heap=149496 time=73175
+Accel 0.69 -0.77 0.26 checks=3 rejected=0
+[I2C] reads=5464 wire=19 bad=56 norm=0
+[IMU] cycles=5383 failed=0 overflow=0 gaps=1
+[REEF] 5
+MIC LEVEL -66.8 dBFS, floor -69.2 dBFS
+[F] 16 158897 92249 46282 7158 147
+[F] 16 156194 91376 46360 7173 143
+[INPUT] gesture=1 pet=Pikachu
+[F] 16 163952 98344 46289 7189 151
+[ 73899][E][Wire.cpp:499] requestFrom(): i2cWriteReadNonStop returned Error -1
+[F] 16 172420 106788 46283 7205 155
+[F] 16 168711 101770 46287 7223 158
+Pet=Aquarium act=0 auto=0 cue=1 evo=1 form=0 imu=70 retries=77 heap=149496 time=73986
+Accel 0.67 -0.77 0.25 checks=3 rejected=0
+[I2C] reads=5528 wire=20 bad=57 norm=0
+[IMU] cycles=5445 failed=0 overflow=0 gaps=1
+[REEF] 5
+MIC LEVEL -68.4 dBFS, floor -69.2 dBFS
+[F] 16 168181 100708 46283 7240 157
+[ 74382][E][Wire.cpp:499] requestFrom(): i2cWriteReadNonStop returned Error -1
+[F] 16 177637 106265 46287 7257 153
+[F] 16 164039 97431 46348 7274 147
+[F] 16 165471 98936 46333 7291 157
+Pet=Aquarium act=0 auto=0 cue=1 evo=1 form=0 imu=70 retries=79 heap=149496 time=74664
+Accel 0.68 -0.78 0.26 checks=3 rejected=0
+[I2C] reads=5581 wire=21 bad=58 norm=0
+[IMU] cycles=5496 failed=0 overflow=0 gaps=1
+[REEF] 5
+MIC LEVEL -68.4 dBFS, floor -69.7 dBFS
+[F] 16 165280 99099 46282 7307 152
+[F] 16 161531 94808 46282 7324 146
+[F] 16 160431 95192 46282 7340 150
+[F] 16 161524 95619 46282 7356 143
+Pet=Aquarium act=0 auto=0 cue=0 evo=1 form=0 imu=70 retries=79 heap=149496 time=75317
+Accel 0.69 -0.75 0.25 checks=3 rejected=0
+[I2C] reads=5631 wire=21 bad=58 norm=0
+[IMU] cycles=5546 failed=0 overflow=0 gaps=1
+[REEF] 5
+MIC LEVEL -64.7 dBFS, floor -69.9 dBFS
+[ 75501][E][Wire.cpp:499] requestFrom(): i2cWriteReadNonStop returned Error -1
+[F] 16 168941 102605 46282 7372 154
+[F] 16 159798 93605 46288 7389 145
+[F] 16 159167 93618 46284 7405 148
+[ 76113][E][Wire.cpp:499] requestFrom(): i2cWriteReadNonStop ret[F] 16 158738 93277 46283 7421 151
+urned Error -1
+[F] 16 166093 92958 46349 7437 147
+Pet=Aquarium act=0 auto=0 cue=0 evo=1 form=0 imu=70 retries=83 heap=149496 time=76132
+Accel 0.67 -0.79 0.25 checks=3 rejected=0
+[I2C] reads=5695 wire=23 bad=60 norm=0
+[IMU] cycles=5606 failed=0 overflow=0 gaps=1
+[REEF] 5
+MIC PULSE -61.8 dBFS, floor -69.5 dBFS
+[INPUT] gesture=4 pet=Pikachu
+[F] 16 163968 96930 46292 7453 154
+[F] 16 169790 98174 46283 7470 156
+[F] 16 165593 98849 46282 7487 153
+[F] 16 165380 100086 46282 7503 149
+Pet=Aquarium act=0 auto=0 cue=4 evo=1 form=0 imu=70 retries=83 heap=149496 time=76790
+Accel 0.68 -0.77 0.23 checks=3 rejected=0
+[I2C] reads=5747 wire=23 bad=61 norm=0
+[IMU] cycles=5657 failed=0 overflow=0 gaps=1
+[REEF] 5
+MIC PULSE -66.9 dBFS, floor -68.6 dBFS
+[F] 16 168787 100962 46283 7520 156
+[F] 16 168783 101775 46282 7537 152
+[F] 16 165308 99023 46304 7554 148
+[F] 16 166264 100182 46322 7570 158
+Pet=Aquarium act=0 auto=0 cue=4 evo=1 form=0 imu=70 retries=85 heap=149496 time=77459
+Accel 0.68 -0.76 0.25 checks=3 rejected=0
+[I2C] reads=5800 wire=23 bad=63 norm=0
+[IMU] cycles=5707 failed=0 overflow=0 gaps=1
+[REEF] 5
+MIC LEVEL -63.9 dBFS, floor -68.7 dBFS
+[F] 16 164290 96631 46286 7587 147
+[F] 16 162266 96788 46283 7603 155
+[F] 16 162096 96951 46302 7619 148
+[F] 16 164316 97295 46291 7636 156
+Pet=Aquarium act=0 auto=0 cue=0 evo=1 form=0 imu=70 retries=86 heap=149496 time=78114
+Accel 0.67 -0.74 0.21 checks=3 rejected=0
+[I2C] reads=5851 wire=23 bad=65 norm=0
+[IMU] cycles=5757 failed=0 overflow=0 gaps=1
+[REEF] 5
+MIC LEVEL -66.4 dBFS, floor -69.4 dBFS
+[F] 16 163543 96641 46282 7652 153
+[F] 16 161408 96232 46283 7668 146
+[F] 16 168221 96505 46287 7685 145
+[F] 11 169846 104302 46282 7701 159
+Pet=Aquarium act=0 auto=0 cue=0 evo=1 form=0 imu=70 retries=88 heap=149496 time=78770
+Accel 0.69 -0.79 0.26 checks=3 rejected=0
+[I2C] reads=5902 wire=23 bad=65 norm=0
+[IMU] cycles=5808 failed=0 overflow=0 gaps=1
+[REEF] 0
+MIC PULSE -62.8 dBFS, floor -69.3 dBFS
+[F] 11 172541 103796 46282 7719 162
+[F] 11 168219 102152 46282 7736 157
+[F] 11 166874 100930 46282 7752 155
+[F] 11 166281 99327 46282 7769 152
+Pet=Aquarium act=0 auto=0 cue=0 evo=1 form=0 imu=70 retries=89 heap=149496 time=79449
+Accel 0.68 -0.78 0.25 checks=3 rejected=0
+[I2C] reads=5955 wire=23 bad=67 norm=0
+[IMU] cycles=5859 failed=0 overflow=0 gaps=1
+[REEF] 0
+MIC LEVEL -67.6 dBFS, floor -69.2 dBFS
+[F] 11 165260 97361 46288 7786 155
+[INPUT] gesture=1 pet=Pikachu
+[F] 11 165495 99693 46300 7802 148
+[F] 11 167154 100097 46282 7819 158
+[F] 11 168654 101777 46282 7836 159
+Pet=Aquarium act=0 auto=0 cue=1 evo=1 form=0 imu=70 retries=91 heap=149496 time=80113
+Accel 0.67 -0.77 0.26 checks=3 rejected=0
+[I2C] reads=6007 wire=23 bad=68 norm=0
+[IMU] cycles=5910 failed=0 overflow=0 gaps=1
+[REEF] 0
+MIC LEVEL -73.3 dBFS, floor -69.7 dBFS
+[F] 11 168494 102155 46287 7852 157
+[F] 11 168671 101985 46282 7869 158
+[ 80724][E][Wire.cpp:499] requestFrom(): i2cWriteReadNonStop returned Error -1
+[F] 11 181267 108329 46282 7887 157
+[F] 11 167833 101075 46285 7904 160
+Pet=Aquarium act=0 auto=0 cue=1 evo=1 form=0 imu=70 retries=92 heap=149496 time=80800
+Accel 0.68 -0.78 0.26 checks=3 rejected=0
+[I2C] reads=6060 wire=24 bad=68 norm=0
+[IMU] cycles=5962 failed=0 overflow=0 gaps=1
+[REEF] 0
+MIC LEVEL -62.1 dBFS, floor -69.3 dBFS
+[F] 11 168095 100029 46283 7921 158
+[ 81267][E][Wire.cpp:499] requestFrom(): i2cWriteReadNonStop returned Error -1
+[F] 11 171176 97876 52689 7938 161
+[F] 11 164303 97619 46303 7955 147
+[ 81510][E][Wire.cpp:499] requestFrom(): i2cWriteReadNonStop returned Error -1
+[F] 11 170928 105489 46288 7971 162
+Pet=Aquarium act=0 auto=0 cue=0 evo=1 form=0 imu=70 retries=93 heap=149496 time=81470
+Accel 0.67 -0.74 0.27 checks=3 rejected=0
+[I2C] reads=6113 wire=26 bad=68 norm=0
+[IMU] cycles=6012 failed=0 overflow=0 gaps=1
+[REEF] 0
+MIC LEVEL -69.5 dBFS, floor -69.0 dBFS
+[F] 11 165156 96851 46282 7989 149
+[F] 11 163594 98238 46282 8005 157
+[F] 11 162677 96971 46282 8021 151
+[F] 11 164942 97897 46282 8038 147
+Pet=Aquarium act=0 auto=0 cue=0 evo=1 form=0 imu=70 retries=94 heap=149496 time=82134
+Accel 0.66 -0.77 0.26 checks=3 rejected=0
+[I2C] reads=6163 wire=26 bad=68 norm=0
+[IMU] cycles=6063 failed=0 overflow=0 gaps=1
+[REEF] 0
+MIC LEVEL -69.2 dBFS, floor -68.3 dBFS
+[F] 11 164922 98646 46282 8054 155
+[INPUT] gesture=4 pet=Pikachu
+[F] 11 171181 104949 46283 8071 158
+[F] 11 177678 105684 46312 8088 154
+[F] 11 173817 106671 46307 8106 158
+Pet=Aquarium act=0 auto=0 cue=4 evo=1 form=0 imu=70 retries=94 heap=149496 time=82813
+Accel 0.68 -0.78 0.22 checks=3 rejected=0
+[I2C] reads=6217 wire=26 bad=69 norm=0
+[IMU] cycles=6115 failed=0 overflow=0 gaps=1
+[REEF] 0
+MIC LEVEL -61.7 dBFS, floor -69.2 dBFS
+[F] 11 174629 107179 46283 8123 158
+[F] 11 174808 107791 46282 8140 155
+[F] 11 173338 105424 46282 8158 159
+[F] 11 173455 106599 46391 8175 164
+Pet=Aquarium act=0 auto=0 cue=4 evo=1 form=0 imu=70 retries=97 heap=149496 time=83509
+Accel 0.67 -0.75 0.28 checks=3 rejected=0
+[I2C] reads=6271 wire=26 bad=71 norm=0
+[IMU] cycles=6168 failed=0 overflow=0 gaps=1
+[REEF] 0
+MIC PULSE -70.8 dBFS, floor -68.6 dBFS
+[F] 11 175887 107699 46283 8193 157
+[F] 11 171910 105551 46322 8210 160
+[F] 11 172444 105989 46282 8227 164
+[F] 11 173884 105952 46282 8245 156
+Pet=Aquarium act=0 auto=0 cue=0 evo=1 form=0 imu=70 retries=97 heap=149496 time=84204
+Accel 0.67 -0.76 0.27 checks=3 rejected=0
+[I2C] reads=6325 wire=26 bad=71 norm=0
+[IMU] cycles=6222 failed=0 overflow=0 gaps=1
+[REEF] 0
+MIC LEVEL -62.4 dBFS, floor -68.9 dBFS
+[F] 11 172295 105152 46282 8262 158
+[F] 11 171327 104539 46288 8279 161
+[F] 11 176505 104241 46282 8297 156
+[F] 12 157084 90141 46283 8314 144
+Pet=Aquarium act=0 auto=0 cue=0 evo=1 form=0 imu=70 retries=97 heap=149496 time=84897
+Accel 0.68 -0.74 0.28 checks=3 rejected=0
+[I2C] reads=6377 wire=26 bad=71 norm=0
+[IMU] cycles=6274 failed=0 overflow=0 gaps=1
+[REEF] 1
+MIC LEVEL -68.6 dBFS, floor -69.3 dBFS
+[F] 12 156381 89416 46287 8330 143
+[F] 12 153400 88787 46282 8345 142
+[F] 12 152152 87774 46450 8360 138
+[F] 12 153463 87397 46289 8376 135
+[F] 12 151750 87106 46282 8391 144
+Pet=Aquarium act=0 auto=0 cue=0 evo=1 form=0 imu=70 retries=97 heap=149496 time=85668
+Accel 0.68 -0.77 0.24 checks=3 rejected=0
+[I2C] reads=6436 wire=26 bad=71 norm=0
+[IMU] cycles=6333 failed=0 overflow=0 gaps=1
+[REEF] 1
+MIC LEVEL -63.6 dBFS, floor -69.0 dBFS
+[INPUT] gesture=1 pet=Pikachu
+[F] 12 158443 92283 46282 8406 145
+[F] 12 159005 93686 46282 8422 145
+[ 86192][E][Wire.cpp:499] requestFrom(): i2cWriteReadNonStop returned Error -1
+[F] 12 168415 103008 46303 8438 156
+[F] 12 160629 93721 46283 8455 153
+[F] 12 158280 92921 46282 8471 142
+Pet=Aquarium act=0 auto=0 cue=1 evo=1 form=0 imu=70 retries=99 heap=149496 time=86467
+Accel 0.68 -0.78 0.22 checks=3 rejected=0
+[I2C] reads=6499 wire=27 bad=72 norm=0
+[IMU] cycles=6393 failed=0 overflow=0 gaps=1
+[REEF] 1
+MIC LEVEL -69.7 dBFS, floor -69.3 dBFS
+[F] 12 159161 92085 46282 8487 144
+[F] 12 161710 90672 46403 8503 138
+[F] 12 156645 91423 46288 8519 138
+[F] 12 154894 90240 46289 8534 137
+[F] 12 156066 90426 46290 8550 137
+Pet=Aquarium act=0 auto=0 cue=0 evo=1 form=0 imu=70 retries=99 heap=149496 time=87257
+Accel 0.67 -0.79 0.26 checks=3 rejected=0
+[I2C] reads=6559 wire=27 bad=72 norm=0
+[IMU] cycles=6454 failed=0 overflow=0 gaps=1
+[REEF] 1
+MIC LEVEL -63.5 dBFS, floor -68.9 dBFS
+[F] 12 157094 90484 46282 8566 138
+[F] 12 154047 89562 46282 8581 144
+[F] 12 153792 88469 46287 8597 142
+[F] 12 154131 89374 46302 8612 140
+[F] 12 154181 88737 46282 8628 139
+Pet=Aquarium act=0 auto=0 cue=0 evo=1 form=0 imu=70 retries=100 heap=149496 time=88032
+Accel 0.66 -0.75 0.24 checks=3 rejected=0
+[I2C] reads=6619 wire=27 bad=73 norm=0
+[IMU] cycles=6513 failed=0 overflow=0 gaps=1
+[REEF] 1
+MIC LEVEL -62.2 dBFS, floor -69.5 dBFS
+[ 88300][E][Wire.cpp:499] requestFrom(): i2cWriteReadNonStop returned Error -1
+[F] 12 152589 86665 46701 8643 135
+[F] 12 152129 87299 46310 8658 135
+[INPUT] gesture=4 pet=Pikachu
+[F] 12 159036 94257 46290 8673 146
+[F] 12 161056 95483 46287 8689 151
+[F] 12 164977 93539 46408 8706 147
+Pet=Aquarium act=0 auto=0 cue=4 evo=1 form=0 imu=70 retries=102 heap=149496 time=88817
+Accel 0.67 -0.78 0.24 checks=3 rejected=0
+[I2C] reads=6681 wire=28 bad=74 norm=0
+[IMU] cycles=6573 failed=0 overflow=0 gaps=1
+[REEF] 1
+MIC PULSE -66.3 dBFS, floor -68.3 dBFS
+[F] 12 161736 95020 46282 8722 152
+[F] 12 161276 95395 46291 8738 145
+[F] 12 161867 96252 46288 8754 151
+[F] 12 159430 92703 46282 8771 142
+[F] 12 158115 93738 46282 8786 144
+Pet=Aquarium act=0 auto=0 cue=4 evo=1 form=0 imu=70 retries=102 heap=149496 time=89620
+Accel 0.67 -0.75 0.25 checks=3 rejected=0
+[I2C] reads=6743 wire=28 bad=74 norm=0
+[IMU] cycles=6635 failed=0 overflow=0 gaps=1
+[REEF] 1
+MIC PULSE -57.7 dBFS, floor -64.7 dBFS
+[F] 12 157396 91100 46282 8802 144
+[F] 12 156762 91061 46282 8818 141
+[F] 12 157407 91507 46288 8834 142
+[F] 12 156214 91624 46282 8849 143
+[ 90542][E][Wire.cpp:499] requestFrom(): i2cWriteReadNonStop returned Error -1
+[F] 12 161504 91878 50628 8865 148
+Pet=Aquarium act=0 auto=0 cue=0 evo=1 form=0 imu=70 retries=103 heap=149496 time=90406
+Accel 0.69 -0.76 0.24 checks=3 rejected=0
+[I2C] reads=6804 wire=29 bad=75 norm=0
+[IMU] cycles=6694 failed=0 overflow=0 gaps=1
+[REEF] 1
+MIC LEVEL -63.0 dBFS, floor -66.1 dBFS
+[F] 12 158548 91765 46283 8881 142
+[F] 12 156879 91534 46303 8897 150
+[F] 13 152607 82247 46283 8913 134
+[F] 13 147222 82410 46288 8928 133
+[F] 13 146518 81921 46283 8943 137
+Pet=Aquarium act=0 auto=0 cue=0 evo=1 form=0 imu=70 retries=106 heap=149496 time=91183
+Accel 0.69 -0.76 0.26 checks=3 rejected=0
+[I2C] reads=6864 wire=29 bad=77 norm=0
+[IMU] cycles=6752 failed=0 overflow=0 gaps=1
+[REEF] 2
+MIC PULSE -64.8 dBFS, floor -67.7 dBFS
+[F] 13 144662 80508 46282 8957 137
+[F] 13 145187 80582 46329 8972 128
+[ 91743][E][Wire.cpp:499] requestFrom(): i2cWriteReadNonStop returned Error -1
+[F] 13 150152 79751 53376 8986 135
+[F] 13 143557 79379 46287 9001 126
+[INPUT] gesture=1 pet=Pikachu
+[F] 13 149586 84895 46282 9016 133
+Pet=Aquarium act=0 auto=0 cue=1 evo=1 form=0 imu=70 retries=107 heap=149496 time=91913
+Accel 0.69 -0.76 0.26 checks=3 rejected=0
+[I2C] reads=6921 wire=30 bad=77 norm=0
+[IMU] cycles=6808 failed=0 overflow=0 gaps=1
+[REEF] 2
+MIC LEVEL -61.4 dBFS, floor -68.3 dBFS
+[F] 13 153143 87109 46301 9031 142
+[F] 13 152414 87344 46498 9046 140
+[F] 13 152057 87642 46336 9061 144
+[F] 13 150198 85670 46283 9076 133
+[F] 13 150432 85284 46287 9091 140
+Pet=Aquarium act=0 auto=0 cue=1 evo=1 form=0 imu=70 retries=109 heap=149496 time=92671
+Accel 0.65 -0.77 0.27 checks=3 rejected=0
+[I2C] reads=6981 wire=30 bad=79 norm=0
+[IMU] cycles=6865 failed=0 overflow=0 gaps=1
+[REEF] 2
+MIC PULSE -69.0 dBFS, floor -68.3 dBFS
+[F] 13 152224 85500 46283 9107 135
+[F] 13 153113 83692 46282 9122 134
+[F] 13 146432 82101 46283 9137 137
+[F] 13 146195 81324 46282 9152 140
+[F] 13 143481 79623 46284 9166 128
+Pet=Aquarium act=0 auto=0 cue=0 evo=1 form=0 imu=70 retries=109 heap=149496 time=93418
+Accel 0.67 -0.77 0.25 checks=3 rejected=0
+[I2C] reads=7038 wire=30 bad=79 norm=0
+[IMU] cycles=6922 failed=0 overflow=0 gaps=1
+[REEF] 2
+MIC PULSE -58.6 dBFS, floor -68.1 dBFS
+[F] 13 143502 78220 46283 9181 128
+[F] 13 142498 78622 46352 9195 128
+[F] 13 140928 77628 46282 9209 126
+[F] 13 141347 78015 46283 9223 137
+[F] 13 142487 78503 46283 9237 136
+Pet=Aquarium act=0 auto=0 cue=0 evo=1 form=0 imu=70 retries=109 heap=149496 time=94130
+Accel 0.68 -0.77 0.25 checks=3 rejected=0
+[I2C] reads=7092 wire=30 bad=79 norm=0
+[IMU] cycles=6977 failed=0 overflow=0 gaps=1
+[REEF] 2
+MIC LEVEL -68.0 dBFS, floor -68.2 dBFS
+[F] 13 143644 78209 46283 9252 136
+[F] 13 142441 78561 46287 9266 136
+[INPUT] gesture=4 pet=Pikachu
+[F] 13 149280 85531 46282 9280 143
+[F] 13 151142 85980 46282 9295 138
+[F] 13 152056 87009 46282 9310 134
+Pet=Aquarium act=0 auto=0 cue=4 evo=1 form=0 imu=70 retries=109 heap=149496 time=94860
+Accel 0.65 -0.75 0.25 checks=3 rejected=0
+[I2C] reads=7150 wire=30 bad=80 norm=0
+[IMU] cycles=7033 failed=0 overflow=0 gaps=1
+[REEF] 2
+MIC LEVEL -68.6 dBFS, floor -68.1 dBFS
+[F] 13 157646 85693 46282 9326 143
+[F] 13 150712 86440 46288 9341 138
+[F] 13 150734 86073 46283 9356 133
+[F] 13 149489 84489 46535 9371 135
+[F] 13 150239 85944 46282 9386 142
+Pet=Aquarium act=0 auto=0 cue=4 evo=1 form=0 imu=70 retries=111 heap=149496 time=95619
+Accel 0.66 -0.78 0.26 checks=3 rejected=0
+[I2C] reads=7209 wire=30 bad=81 norm=0
+[IMU] cycles=7091 failed=0 ov
+erflow=0 gaps=1
+[REEF] 2
+MIC LEVEL -65.6 dBFS, floor -68.2 dBFS
+[F] 13 150358 85218 46283 9401 136
+[ 95959][E][Wire.cpp:499] requestFrom(): i2cWriteReadNonStop returned Error -1
+[F] 13 155786 91030 46282 9416 149
+[F] 13 148047 82233 46283 9432 132
+[F] 13 148223 83391 46287 9447 137
+[F] 13 148559 83962 46283 9462 143
+Pet=Aquarium act=0 auto=0 cue=0 evo=1 form=0 imu=70 retries=112 heap=149496 time=96372
+Accel 0.70 -0.81 0.24 checks=3 rejected=0
+[I2C] reads=7267 wire=31 bad=81 norm=0
+[IMU] cycles=7149 failed=0 overflow=0 gaps=1
+[REEF] 2
+MIC LEVEL -61.6 dBFS, floor -68.5 dBFS
+[F] 13 149250 83013 46283 9477 135
+[F] 13 147650 83504 46380 9491 141
+[F] 13 147510 83326 46283 9506 132
+[F] 14 160616 95906 46283 9521 145
+[F] 14 168324 96323 46285 9538 144
+Pet=Aquarium act=0 auto=0 cue=0 evo=1 form=0 imu=70 retries=113 heap=149496 time=97133
+Accel 0.65 -0.78 0.25 checks=3 rejected=0
+[I2C] reads=7327 wire=31 bad=82 norm=0
+[IMU] cycles=7208 failed=0 overflow=0 gaps=1
+[REEF] 3
+MIC LEVEL -66.4 dBFS, floor -68.7 dBFS
+[F] 14 162757 95808 46449 9554 150
+[F] 14 160632 94603 46282 9570 143
+[ 97676][E][Wire.cpp:499] requestFrom(): i2cWriteReadNonStop returned Error -1
+[F] 14 166110 100818 46282 9586 153
+[F] 14 157485 91393 46289 9603 145
+Pet=Aquarium act=0 auto=0 cue=0 evo=1 form=0 imu=70 retries=114 heap=149496 time=97785
+Accel 0.67 -0.76 0.23 checks=3 rejected=0
+[I2C] reads=7377 wire=32 bad=82 norm=0
+[IMU] cycles=7257 failed=0 overflow=0 gaps=1
+[REEF] 3
+MIC LEVEL -67.1 dBFS, floor -68.8 dBFS
+[F] 14 156432 89578 46340 9619 145
+[INPUT] gesture=1 pet=Pikachu
+[ 98106][E][Wire.cpp:499] requestFrom(): i2cWriteReadNonStop returned Error -1
+[F] 14 165707 101100 46288 9634 150
+[F] 14 158818 92340 46282 9651 144
+[F] 14 158678 92932 46282 9667 147
+[F] 14 157982 92893 46283 9683 149
+Pet=Aquarium act=0 auto=0 cue=1 evo=1 form=0 imu=70 retries=116 heap=149496 time=98581
+Accel 0.70 -0.77 0.25 checks=3 rejected=0
+[I2C] reads=7439 wire=33 bad=83 norm=0
+[IMU] cycles=7317 failed=0 overflow=0 gaps=1
+[REEF] 3
+MIC LEVEL -67.1 dBFS, floor -69.2 dBFS
+[F] 14 157789 92389 46302 9698 150
+[F] 14 158178 92822 46282 9714 140
+[F] 14 158197 93029 46282 9730 142
+[ 99498][E][Wire.cpp:499] requestFrom(): i2cWriteReadNonStop ret[F] 14 164591 93576 46282 9746 150
+urned Error -1
+[F] 14 159454 88888 51456 9762 148
+Pet=Aquarium act=0 auto=0 cue=0 evo=1 form=0 imu=70 retries=116 heap=149496 time=99378
+Accel 0.68 -0.77 0.24 checks=4 rejected=0
+[I2C] reads=7502 wire=34 bad=83 norm=0
+[IMU] cycles=7377 failed=0 overflow=0 gaps=1
+[REEF] 3
+MIC LEVEL -68.0 dBFS, floor -69.2 dBFS
+[F] 14 157818 91802 46300 9778 141
+[ 99781][E][Wire.cpp:499] requestFrom(): i2cWriteReadNonStop returned Error -1
+[F] 14 163962 98895 46283 9794 149
+[ 99908][E][Wire.cpp:499] requestFrom(): i2cWriteReadNonStop returned Error -1
+[F] 14 165051 99849 46283 9810 148
+[F] 14 159110 92089 46282 9827 142
+[F] 14 159115 93147 46282 9843 145
+Pet=Aquarium act=0 auto=0 cue=0 evo=1 form=0 imu=70 retries=119 heap=149496 time=100184
+Accel 0.68 -0.77 0.28 checks=4 rejected=0
+[I2C] reads=7565 wire=36 bad=83 norm=0
+[IMU] cycles=7438 failed=0 overflow=0 gaps=1
+[REEF] 3
+MIC LEVEL -68.4 dBFS, floor -69.1 dBFS
+[F] 14 159652 92713 46283 9859 148
+[F] 14 157447 92182 46283 9875 150
+[INPUT] gesture=4 pet=Pikachu
+[F] 14 163953 99010 46282 9890 153
+[F] 14 166678 99841 46430 9907 151
+[F] 14 165886 99659 46282 9924 154
+Pet=Aquarium act=0 auto=0 cue=4 evo=1 form=0 imu=70 retries=120 heap=149496 time=100992
+Accel 0.68 -0.77 0.25 checks=5 rejected=0
+[I2C] reads=7630 wire=36 bad=84 norm=0
+[IMU] cycles=7499 failed=0 overflow=0 gaps=1
+[REEF] 3
+MIC LEVEL -63.3 dBFS, floor -69.0 dBFS
+[F] 14 164287 98017 46283 9940 149
+[F] 14 171248 99473 46282 9957 152
+[F] 14 166739 100039 46283 9974 150
+[F] 14 164085 98066 46282 9990 145
+Pet=Aquarium act=0 auto=0 cue=4 evo=1 form=0 imu=70 retries=120 heap=149496 time=101660
+Accel 0.68 -0.76 0.24 checks=5 rejected=0
+[I2C] reads=7681 wire=36 bad=84 norm=0
+[IMU] cycles=7551 failed=0 overflow=0 gaps=1
+[REEF] 3
+MIC LEVEL -67.1 dBFS, floor -69.1 dBFS
+[F] 14 166847 98923 46283 10007 155
+[F] 14 163973 96836 46448 10024 151
+[F] 14 163496 97463 46288 10040 153
+[F] 14 162831 97130 46287 10056 155
+Pet=Aquarium act=0 auto=0 cue=0 evo=1 form=0 imu=70 retries=122 heap=149496 time=102318
+Accel 0.66 -0.79 0.26 checks=5 rejected=0
+[I2C] reads=7733 wire=36 bad=86 norm=0
+[IMU] cycles=7600 failed=0 overflow=0 gaps=1
+[REEF] 3
+MIC PULSE -65.5 dBFS, floor -69.0 dBFS
+[F] 14 165101 97428 46287 10073 151
+[F] 14 162276 96578 46283 10089 144
+[F] 14 161375 96089 46283 10105 150

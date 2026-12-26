@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1360" height="660" viewBox="0 0 1360 660">
+<defs>
+<style>text{font-family:"Microsoft YaHei",sans-serif;fill:#203c42;font-size:19px}.head{font-size:28px;font-weight:bold}.k{font-size:16px;fill:#507371}.note{font-size:17px;fill:#335451}.dim{font:600 18px Arial;fill:#135b59}.num{fill:#f2fbf7;font:bold 18px Arial}.leader{stroke:#446365;fill:none;stroke-width:1.6}.up{fill:#d9e5e9;stroke:#5a7d8f;stroke-width:2}.low{fill:#85c6b9;stroke:#257f76;stroke-width:2}.gold{fill:#f6bd68;stroke:#a86c28;stroke-width:2}.bolt{fill:#50677d;stroke:#253c4e;stroke-width:2}</style>
+<marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#446365"/></marker>
+</defs>
+<rect width="1360" height="660" fill="#f7f6f2"/>
+<text x="42" y="52" class="head">分体外壳怎么合拢</text><text x="1316" y="50" text-anchor="end" class="k">结构示意　·　非等比例　 /　单位 mm</text>
+<rect x="36" y="80" width="627" height="530" rx="22" fill="#fff"/>
+<rect x="684" y="80" width="640" height="530" rx="22" fill="#fff"/>
+<circle cx="80" cy="127" r="19" fill="#246a64"/><text x="80" y="133" class="num" text-anchor="middle">01</text>
+<text x="112" y="135" class="head">定位舌插入上壳凹槽</text>
+<circle cx="728" cy="127" r="19" fill="#246a64"/><text x="728" y="133" class="num" text-anchor="middle">02</text>
+<text x="760" y="135" class="head">四角从底部锁紧</text>
+<path d="M99 194H181V241H329V342H276V263H201V342H99Z" class="up"/>
+<path d="M99 345H211V291L220 282H257L266 291V345H329V409H181V483H99Z" class="low"/>
+<path d="M99 194H181M99 483H181" stroke="white" stroke-width="4"/>
+<path class="leader" d="M204 212H318L363 192H394 M298 302H351L370 282H394 M250 317H325L366 369H394 M148 409L188 448H394"/>
+<circle cx="204" cy="212" r="3" fill="#446365" transform="translate(-43,0)"/><path d="M161 212H205" class="leader"/>
+<text x="408" y="199">上壳</text><text x="408" y="287">凹槽深 2.9</text>
+<text x="408" y="371">定位舌高 2.5</text><text x="408" y="399" class="note">单边预留 0.30</text><text x="408" y="454">下壳</text>
+<path class="leader" d="M237 241V224" marker-start="url(#arrow)"/>
+<path d="M218 324H259" class="leader" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+<path d="M230 306H245" stroke="#85c6b9" stroke-width="4"/>
+<text x="68" y="535">长舌 16，两处 10，后侧短舌 5，防止装反。</text>
+<text x="68" y="569" class="note">先把线束拨离接缝，轻压合拢，确认四边都贴平。</text>
+<path d="M772 185H992V243H914V206H852V243H814V293H852V324H772Z" class="up"/>
+<path d="M914 206H992V243H914Z" fill="#d9e5e9"/>
+<path d="M914 293H992V324H914Z" class="up"/>
+<path class="up" d="M852 185H914V206H852Z"/>
+<rect x="852" y="187" width="62" height="19" fill="#d9e5e9"/>
+<path d="M772 327H851V440H825V485H772Z M915 327H992V485H941V440H915Z" class="low"/>
+<path class="gold" d="M828 251H938V292H828Z"/>
+<rect x="861" y="218" width="44" height="228" rx="2" class="bolt"/>
+<path d="M861 230L905 221M861 242L905 233M861 254L905 245M861 266L905 257M861 278L905 269M861 290L905 281M861 302L905 293M861 314L905 305" stroke="#b9c8d0" stroke-width="3"/>
+<rect x="837" y="441" width="92" height="33" rx="8" class="bolt"/>
+<path d="M875 475V464H891V475" stroke="#20394b" fill="#fff" stroke-width="2"/>
+<path class="leader" d="M1028 270H948" marker-end="url(#arrow)"/>
+<path class="leader" d="M882 507V480" marker-end="url(#arrow)"/>
+<path d="M953 213H1037M906 385H1037M934 459H1037" class="leader"/>
+<text x="1050" y="220">上壳螺丝柱</text>
+<text x="1050" y="271">侧插 M2 六角螺母</text><text x="1050" y="299" class="note">槽宽 4.34，高 2.0</text>
+<text x="1050" y="390">M2 × 30 机螺丝</text><text x="1050" y="465">底部沉孔藏螺丝头</text>
+<text x="716" y="535">螺母先入槽，四颗螺丝都带上几圈，再对角拧紧。</text>
+<text x="716" y="569" class="note">卡住就检查线束和方向，不能靠螺丝把缝硬拉合。</text>
+<text x="42" y="640" class="k">HOLOCUBE　 /　04　　　蓝灰色为上壳，薄荷色为下壳。两处剖面取自不同位置。</text>
+</svg>

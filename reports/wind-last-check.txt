@@ -1,0 +1,42 @@
+
+[VIEW] current=6 saved=6
+[GUIDE] enabled=1 entryMs=5000 opening=0
+[TANK] active=1 ready=1 held=0 up=-0.06,0.03,-0.71
+Pet=Aquarium act=0 auto=0 cue=0 evo=0 form=0 imu=70 retries=21 heap=23932 time=6234
+Accel -0.07 0.03 -0.71 checks=2 rejected=0
+[I2C] reads=553 wire=1 bad=20 norm=0
+[IMU] cycles=528 failed=0 overflow=0 gaps=0
+[HEALTH] reset=0 raw=21 frames=88 busHz=400000 recovered=0 maxGap=13 windBlocked=0 tankPet=1
+[REEF] 4
+MIC LEVEL -48.1 dBFS, floor -50.2 dBFS
+Pet=Aquarium act=0 auto=0 cue=0 evo=0 form=0 imu=70 retries=27 heap=23932 time=6897
+Accel -0.06 0.02 -0.71 checks=2 rejected=0
+[I2C] reads=624 wire=2 bad=25 norm=0
+[IMU] cycles=594 failed=0 overflow=0 gaps=0
+[HEALTH] reset=0 raw=21 frames=114 busHz=400000 recovered=0 maxGap=15 windBlocked=0 tankPet=1
+[REEF] 4
+MIC LEVEL -48.6 dBFS, floor -50.2 dBFS
+Pet=Aquarium act=0 auto=0 cue=0 evo=0 form=0 imu=70 retries=34 heap=23932 time=7551
+Accel -0.06 0.03 -0.72 checks=2 rejected=0
+[I2C] reads=695 wire=4 bad=30 norm=0
+[IMU] cycles=657 failed=0 overflow=0 gaps=0
+[HEALTH] reset=0 raw=21 frames=139 busHz=400000 recovered=0 maxGap=15 windBlocked=0 tankPet=1
+[REEF] 4
+MIC LEVEL -43.0 dBFS, floor -50.2 dBFS
+[VIEW] current=6 saved=6
+[GUIDE] enabled=1 entryMs=5000 opening=0
+[TANK] active=1 ready=1 held=0 up=-0.06,0.03,-0.71
+Pet=Aquarium act=0 auto=0 cue=0 evo=0 form=0 imu=70 retries=15 heap=24180 time=3414
+Accel -0.05 0.01 -0.72 checks=1 rejected=0
+[I2C] reads=272 wire=3 bad=12 norm=0
+[IMU] cycles=255 failed=0 overflow=0 gaps=0
+[HEALTH] reset=0 raw=21 frames=104 busHz=400000 recovered=0 maxGap=19 windBlocked=0 tankPet=1
+[REEF] 4
+MIC PULSE -50.3 dBFS, floor -50.5 dBFS
+Pet=Aquarium act=0 auto=0 cue=0 evo=0 form=0 imu=70 retries=20 heap=24180 time=4069
+Accel -0.05 0.03 -0.70 checks=1 rejected=0
+[I2C] reads=341 wire=5 bad=15 norm=0
+[IMU] cycles=319 failed=0 overflow=0 gaps=0
+[HEALTH] reset=0 raw=21 frames=129 busHz=400000 recovered=0 maxGap=19 windBlocked=0 tankPet=1
+[REEF] 4
+MIC PULSE -41.4 dBFS, floor -50.4 dBFS

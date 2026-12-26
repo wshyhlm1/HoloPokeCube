@@ -1,0 +1,9 @@
+.venv/
+backups/
+tmp/
+**/.pio/
+*.log
+__pycache__/
+output/*.bin
+reports/*.bin
+output/pdf/1.pdf

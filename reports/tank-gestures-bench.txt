@@ -1,0 +1,107 @@
+0.078 [VIEW] current=6 saved=6
+0.078 [GUIDE] enabled=1 entryMs=5000 opening=0
+0.078 [TANK] active=0 ready=1 held=0 up=-0.06,0.03,-0.70
+0.14 Pet=Pikachu act=3 auto=1 cue=0 evo=0 form=0 imu=70 retries=29 heap=24520 time=4887
+0.14 Accel -0.04 0.03 -0.70 checks=2 rejected=0
+0.14 [IMU] cycles=348 failed=0 overflow=0 gaps=0
+0.859 Pet=Pikachu act=3 auto=1 cue=0 evo=0 form=0 imu=70 retries=35 heap=24520 time=5601
+0.859 Accel -0.06 0.03 -0.70 checks=3 rejected=0
+0.859 [IMU] cycles=408 failed=0 overflow=0 gaps=0
+1.5 [TANK] active=1 pet=Pikachu
+1.531 Pet=Aquarium act=0 auto=0 cue=0 evo=0 form=0 imu=70 retries=41 heap=24520 time=6315
+1.531 Accel -0.05 0.03 -0.70 checks=3 rejected=0
+1.531 [IMU] cycles=465 failed=0 overflow=0 gaps=0
+1.531 [REEF] 4
+2.203 Pet=Aquarium act=0 auto=0 cue=0 evo=0 form=0 imu=70 retries=43 heap=24520 time=6986
+2.203 Accel -0.07 0.03 -0.71 checks=3 rejected=0
+2.203 [IMU] cycles=523 failed=0 overflow=0 gaps=0
+2.203 [REEF] 4
+2.765 [TRACE] 1
+2.765 [VIEW] current=6 saved=6
+2.765 [GUIDE] enabled=1 entryMs=5000 opening=0
+2.765 [TANK] active=1 ready=1 held=0 up=-0.06,0.03,-0.70
+2.875 Pet=Aquarium act=0 auto=0 cue=0 evo=0 form=0 imu=70 retries=49 heap=24520 time=7662
+2.875 Accel -0.05 0.03 -0.70 checks=3 rejected=0
+2.875 [IMU] cycles=579 failed=0 overflow=0 gaps=0
+2.875 [REEF] 4
+3.531 Pet=Aquarium act=0 auto=0 cue=0 evo=0 form=0 imu=70 retries=55 heap=24520 time=8316
+3.531 Accel -0.05 0.03 -0.70 checks=3 rejected=0
+3.531 [IMU] cycles=633 failed=0 overflow=0 gaps=0
+3.531 [REEF] 4
+3.625 [REPLAY] x sceneMs=2116
+3.843 [REPLAY] x sceneMs=2347
+3.875 [INPUT] gesture=2 pet=Pikachu
+4.187 Pet=Aquarium act=0 auto=0 cue=2 evo=0 form=0 imu=70 retries=62 heap=24520 time=8968
+4.187 Accel -0.05 0.03 -0.69 checks=3 rejected=0
+4.187 [IMU] cycles=688 failed=0 overflow=0 gaps=0
+4.187 [REEF] 4
+4.859 Pet=Aquarium act=0 auto=0 cue=2 evo=0 form=0 imu=70 retries=69 heap=24520 time=9641
+4.859 Accel -0.05 0.03 -0.67 checks=3 rejected=0
+4.859 [IMU] cycles=744 failed=0 overflow=0 gaps=0
+4.859 [REEF] 4
+5.062 [REPLAY] x sceneMs=3561
+5.5 [REPLAY] x sceneMs=4001
+5.531 Pet=Aquarium act=0 auto=0 cue=0 evo=0 form=0 imu=70 retries=72 heap=24520 time=10316
+5.531 Accel -0.05 0.03 -0.69 checks=3 rejected=0
+5.531 [IMU] cycles=800 failed=0 overflow=0 gaps=0
+5.531 [REEF] 4
+5.531 [INPUT] gesture=2 pet=Pikachu
+6.187 Pet=Aquarium act=0 auto=0 cue=2 evo=0 form=0 imu=70 retries=77 heap=24520 time=10975
+6.187 Accel -0.05 0.03 -0.70 checks=3 rejected=0
+6.187 [IMU] cycles=855 failed=0 overflow=0 gaps=0
+6.187 [REEF] 4
+6.718 [REPLAY] x sceneMs=5219
+6.843 Pet=Aquarium act=0 auto=0 cue=0 evo=0 form=0 imu=70 retries=84 heap=24520 time=11636
+6.843 Accel -0.07 0.03 -0.71 checks=3 rejected=0
+6.843 [IMU] cycles=909 failed=0 overflow=0 gaps=0
+6.843 [REEF] 4
+7.234 [INPUT] gesture=1 pet=Pikachu
+7.5 Pet=Aquarium act=0 auto=0 cue=1 evo=0 form=0 imu=70 retries=91 heap=24520 time=12287
+7.5 Accel -0.06 0.03 -0.70 checks=3 rejected=0
+7.5 [IMU] cycles=964 failed=0 overflow=0 gaps=0
+7.5 [REEF] 4
+8.14 [INPUT] gesture=3 pet=Pikachu
+8.187 Pet=Aquarium act=0 auto=0 cue=3 evo=0 form=0 imu=70 retries=98 heap=24520 time=12959
+8.187 Accel -0.05 0.02 -0.71 checks=3 rejected=0
+8.187 [IMU] cycles=1020 failed=0 overflow=0 gaps=0
+8.187 [REEF] 5
+8.859 Pet=Aquarium act=0 auto=0 cue=3 evo=0 form=0 imu=70 retries=102 heap=24520 time=13630
+8.859 Accel -0.06 0.03 -0.70 checks=3 rejected=0
+8.859 [IMU] cycles=1076 failed=0 overflow=0 gaps=0
+8.859 [REEF] 5
+9.5 Pet=Aquarium act=0 auto=0 cue=0 evo=0 form=0 imu=70 retries=108 heap=24520 time=14281
+9.5 Accel -0.06 0.03 -0.71 checks=3 rejected=0
+9.5 [IMU] cycles=1130 failed=0 overflow=0 gaps=0
+9.5 [REEF] 5
+10.14 Pet=Aquarium act=0 auto=0 cue=0 evo=0 form=0 imu=70 retries=114 heap=24520 time=14931
+10.14 Accel -0.08 0.04 -0.70 checks=3 rejected=0
+10.156 [IMU] cycles=1184 failed=0 overflow=0 gaps=0
+10.156 [REEF] 5
+10.796 Pet=Aquarium act=0 auto=0 cue=0 evo=0 form=0 imu=70 retries=116 heap=24520 time=15584
+10.796 Accel -0.05 0.02 -0.70 checks=3 rejected=0
+10.796 [IMU] cycles=1240 failed=0 overflow=0 gaps=0
+10.796 [REEF] 5
+11.453 Pet=Aquarium act=0 auto=0 cue=0 evo=0 form=0 imu=70 retries=122 heap=24520 time=16234
+11.453 Accel -0.06 0.04 -0.71 checks=3 rejected=0
+11.453 [IMU] cycles=1294 failed=0 overflow=0 gaps=0
+11.453 [REEF] 5
+12.125 Pet=Aquarium act=0 auto=0 cue=0 evo=0 form=0 imu=70 retries=124 heap=24520 time=16903
+12.125 Accel -0.05 0.02 -0.70 checks=3 rejected=0
+12.125 [IMU] cycles=1350 failed=0 overflow=0 gaps=0
+12.125 [REEF] 5
+12.796 Pet=Aquarium act=0 auto=0 cue=0 evo=0 form=0 imu=70 retries=126 heap=24520 time=17578
+12.796 Accel -0.06 0.03 -0.70 checks=3 rejected=0
+12.796 [IMU] cycles=1407 failed=0 overflow=0 gaps=0
+12.796 [REEF] 5
+13.453 Pet=Aquarium act=0 auto=0 cue=0 evo=0 form=0 imu=70 retries=131 heap=24520 time=18230
+13.453 Accel -0.06 0.02 -0.68 checks=3 rejected=0
+13.453 [IMU] cycles=1461 failed=0 overflow=0 gaps=0
+13.453 [REEF] 5
+13.843 [TRACE] 0
+13.843 [VIEW] current=6 saved=6
+13.843 [GUIDE] enabled=1 entryMs=5000 opening=0
+13.843 [TANK] active=1 ready=1 held=0 up=-0.06,0.03,-0.85
+14.109 Pet=Aquarium act=0 auto=0 cue=0 evo=0 form=0 imu=70 retries=138 heap=24520 time=18901
+14.109 Accel -0.06 0.05 -0.69 checks=3 rejected=0
+14.125 [IMU] cycles=1516 failed=0 overflow=0 gaps=0
+14.125 [REEF] 5

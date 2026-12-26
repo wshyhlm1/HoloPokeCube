@@ -1,0 +1,18 @@
+{
+  "ball05": {
+    "standard/top_shell": 38.9521,
+    "bottom_cover": 36.5044,
+    "duct": 1.5265,
+    "lcd_clip": 0.7084,
+    "total_cm3": 77.6914
+  },
+  "round06": {
+    "standard/top_shell": 43.5575,
+    "bottom_cover": 50.9207,
+    "duct": 1.8184,
+    "lcd_clip": 0.7084,
+    "total_cm3": 97.005
+  },
+  "solid_volume_change_percent": 24.86,
+  "flat_diameter_mm": 77.37
+}

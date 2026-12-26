@@ -1,0 +1,88 @@
+{
+  "sweep_overlap_mm3": {
+    "duct": 0.0,
+    "imu": 0.0,
+    "screen": 0.0,
+    "closure": 0.0,
+    "sound_channel": 0.0
+  },
+  "window": "wide",
+  "pcb_travel_check_mm": [
+    -0.7,
+    0.7
+  ],
+  "lit27_72_blocked_mm2": 0.0,
+  "lit30_blocked_mm2": 8.0,
+  "board_x_from_rear_mm": 1.27,
+  "usb_x_from_rear_mm": 0.0,
+  "usb_tolerance_overlap_mm3": 0.0,
+  "inlet_test_mm": [
+    8,
+    0.8
+  ],
+  "vent_test_each_mm": [
+    9,
+    1.6
+  ],
+  "pairs": 300,
+  "conflicts": [],
+  "drop_in_overlap_mm3": {
+    "0": 0.0,
+    "1": 0.0,
+    "2": 0.0,
+    "3": 0.0,
+    "9": 0.0,
+    "11": 0.0,
+    "12": 0.0,
+    "15": 0.0,
+    "16": 0.0
+  },
+  "plug_overlap_mm3": {
+    "13.6": 0.0,
+    "14.2": 0.0,
+    "15.2": 0.0
+  },
+  "screen_above_board_mm": 64.9,
+  "headroom_vs_60_mm": 4.9,
+  "pickup_gap_mm": 0.5,
+  "misaligned_overlap_mm3": [
+    1.851498232559464,
+    9.275996895044084,
+    1.851497977274756
+  ],
+  "nut_insertion_overlap_mm3": 0.0,
+  "approach_overlap_mm3": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "top_shell": [
+    71.2,
+    73.06,
+    47.0
+  ],
+  "frame": [
+    38.0,
+    38.0,
+    4.2
+  ],
+  "bottom_cover": [
+    71.2,
+    74.96,
+    29.5
+  ],
+  "lcd_gauge": [
+    51.0,
+    51.0,
+    8.65
+  ],
+  "board_gauge": [
+    44.0,
+    53.15,
+    27.0
+  ]
+}

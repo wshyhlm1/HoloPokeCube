@@ -1,0 +1,1203 @@
+0.0 [VIEW] current=6 saved=6
+0.0 [GUIDE] enabled=1 entryMs=5000 opening=0
+0.0 [TANK] active=1 ready=1 held=0 up=-0.06,0.03,-0.71
+0.032 Pet=Aquarium act=0 auto=0 cue=0 evo=1 form=0 imu=70 retries=149 heap=24180 time=21978
+0.032 Accel -0.08 0.02 -0.70 checks=5 rejected=0
+0.032 [I2C] reads=2225 wire=37 bad=112 norm=0
+0.032 [IMU] cycles=2068 failed=0 overflow=0 gaps=0
+0.032 [HEALTH] reset=0 raw=21 frames=748 busHz=400000 recovered=0 maxGap=17 windBlocked=2 tankPet=1
+0.032 [REEF] 5
+0.032 MIC LEVEL -49.1 dBFS, floor -50.1 dBFS
+0.688 Pet=Aquarium act=0 auto=0 cue=0 evo=1 form=0 imu=70 retries=154 heap=24180 time=22644
+0.688 Accel -0.07 0.04 -0.70 checks=5 rejected=0
+0.688 [I2C] reads=2296 wire=38 bad=117 norm=0
+0.703 [IMU] cycles=2133 failed=0 overflow=0 gaps=0
+0.703 [HEALTH] reset=0 raw=21 frames=771 busHz=400000 recovered=0 maxGap=17 windBlocked=2 tankPet=1
+0.703 [REEF] 5
+0.703 MIC LEVEL -49.7 dBFS, floor -50.1 dBFS
+1.344 Pet=Aquarium act=0 auto=0 cue=0 evo=1 form=0 imu=70 retries=157 heap=24180 time=23298
+1.344 Accel -0.05 0.04 -0.70 checks=6 rejected=0
+1.344 [I2C] reads=2365 wire=38 bad=120 norm=0
+1.344 [IMU] cycles=2197 failed=0 overflow=0 gaps=0
+1.344 [HEALTH] reset=0 raw=21 frames=795 busHz=400000 recovered=0 maxGap=17 windBlocked=2 tankPet=1
+1.344 [REEF] 5
+1.344 MIC LEVEL -47.8 dBFS, floor -49.7 dBFS
+2.0 Pet=Aquarium act=0 auto=0 cue=0 evo=1 form=0 imu=70 retries=167 heap=24180 time=23954
+2.0 Accel -0.07 0.03 -0.72 checks=6 rejected=0
+2.0 [I2C] reads=2437 wire=41 bad=126 norm=0
+2.0 [IMU] cycles=2260 failed=0 overflow=0 gaps=0
+2.0 [HEALTH] reset=0 raw=21 frames=820 busHz=400000 recovered=0 maxGap=17 windBlocked=2 tankPet=1
+2.0 [REEF] 5
+2.0 MIC LEVEL -48.4 dBFS, floor -49.8 dBFS
+2.657 Pet=Aquarium act=0 auto=0 cue=0 evo=1 form=0 imu=70 retries=172 heap=24180 time=24611
+2.657 Accel -0.07 0.03 -0.72 checks=6 rejected=0
+2.657 [I2C] reads=2507 wire=42 bad=130 norm=0
+2.657 [IMU] cycles=2325 failed=0 overflow=0 gaps=0
+2.657 [HEALTH] reset=0 raw=21 frames=844 busHz=400000 recovered=0 maxGap=17 windBlocked=2 tankPet=1
+2.657 [REEF] 5
+2.657 MIC LEVEL -46.8 dBFS, floor -49.9 dBFS
+3.313 Pet=Aquarium act=0 auto=0 cue=0 evo=1 form=0 imu=70 retries=175 heap=24180 time=25261
+3.313 Accel -0.07 0.03 -0.70 checks=6 rejected=0
+3.313 [I2C] reads=2574 wire=42 bad=133 norm=0
+3.313 [IMU] cycles=2389 failed=0 overflow=0 gaps=0
+3.313 [HEALTH] reset=0 raw=21 frames=867 busHz=400000 recovered=0 maxGap=17 windBlocked=2 tankPet=1
+3.313 [REEF] 5
+3.313 MIC LEVEL -51.6 dBFS, floor -49.7 dBFS
+3.969 Pet=Aquarium act=0 auto=0 cue=0 evo=1 form=0 imu=70 retries=184 heap=24180 time=25915
+3.969 Accel -0.07 0.03 -0.69 checks=6 rejected=0
+3.969 [I2C] reads=2646 wire=44 bad=140 norm=0
+3.969 [IMU] cycles=2452 failed=0 overflow=0 gaps=0
+3.969 [HEALTH] reset=0 raw=21 frames=890 busHz=400000 recovered=0 maxGap=17 windBlocked=2 tankPet=1
+3.969 [REEF] 5
+3.969 MIC PULSE -47.1 dBFS, floor -50.1 dBFS
+4.641 Pet=Aquarium act=0 auto=0 cue=0 evo=1 form=0 imu=70 retries=188 heap=24180 time=26583
+4.641 Accel -0.05 0.02 -0.72 checks=7 rejected=0
+4.641 [I2C] reads=2719 wire=45 bad=144 norm=0
+4.641 [IMU] cycles=2518 failed=0 overflow=0 gaps=0
+4.641 [HEALTH] reset=0 raw=21 frames=913 busHz=400000 recovered=0 maxGap=17 windBlocked=2 tankPet=1
+4.641 [REEF] 5
+4.641 MIC LEVEL -51.5 dBFS, floor -50.3 dBFS
+5.297 Pet=Aquarium act=0 auto=0 cue=0 evo=1 form=0 imu=70 retries=194 heap=24180 time=27255
+5.297 Accel -0.07 0.03 -0.71 checks=7 rejected=0
+5.297 [I2C] reads=2789 wire=46 bad=148 norm=0
+5.297 [IMU] cycles=2583 failed=0 overflow=0 gaps=0
+5.313 [HEALTH] reset=0 raw=21 frames=936 busHz=400000 recovered=0 maxGap=17 windBlocked=2 tankPet=1
+5.313 [REEF] 5
+5.313 MIC LEVEL -47.9 dBFS, floor -49.9 dBFS
+5.969 Pet=Aquarium act=0 auto=0 cue=0 evo=1 form=0 imu=70 retries=197 heap=24180 time=27921
+5.969 Accel -0.05 0.03 -0.72 checks=7 rejected=0
+5.969 [I2C] reads=2859 wire=46 bad=152 norm=0
+5.969 [IMU] cycles=2649 failed=0 overflow=0 gaps=0
+5.969 [HEALTH] reset=0 raw=21 frames=959 busHz=400000 recovered=0 maxGap=17 windBlocked=2 tankPet=1
+5.969 [REEF] 5
+5.969 MIC PULSE -47.7 dBFS, floor -49.9 dBFS
+6.641 Pet=Aquarium act=0 auto=0 cue=0 evo=1 form=0 imu=70 retries=200 heap=24180 time=28598
+6.641 Accel -0.06 0.05 -0.69 checks=7 rejected=0
+6.641 [I2C] reads=2929 wire=47 bad=154 norm=0
+6.641 [IMU] cycles=2716 failed=0 overflow=0 gaps=0
+6.641 [HEALTH] reset=0 raw=21 frames=983 busHz=400000 recovered=0 maxGap=17 windBlocked=2 tankPet=1
+6.641 [REEF] 5
+6.641 MIC PULSE -45.6 dBFS, floor -50.0 dBFS
+7.313 Pet=Aquarium act=0 auto=0 cue=0 evo=1 form=0 imu=70 retries=206 heap=24180 time=29266
+7.313 Accel -0.07 0.03 -0.70 checks=7 rejected=0
+7.313 [I2C] reads=2999 wire=49 bad=157 norm=0
+7.313 [IMU] cycles=2781 failed=0 overflow=0 gaps=0
+7.313 [HEALTH] reset=0 raw=21 frames=1006 busHz=400000 recovered=0 maxGap=17 windBlocked=2 tankPet=1
+7.313 [REEF] 5
+7.313 MIC PULSE -44.3 dBFS, floor -49.4 dBFS
+7.985 Pet=Aquarium act=0 auto=0 cue=0 evo=1 form=0 imu=70 retries=210 heap=24180 time=29937
+7.985 Accel -0.08 0.03 -0.69 checks=7 rejected=0
+7.985 [I2C] reads=3069 wire=51 bad=159 norm=0
+7.985 [IMU] cycles=2847 failed=0 overflow=0 gaps=0
+7.985 [HEALTH] reset=0 raw=21 frames=1029 busHz=400000 recovered=0 maxGap=17 windBlocked=2 tankPet=1
+7.985 [REEF] 0
+7.985 MIC LEVEL -41.1 dBFS, floor -49.4 dBFS
+8.11 [VIEW] current=6 saved=6
+8.11 [GUIDE] enabled=1 entryMs=5000 opening=0
+8.11 [TANK] active=1 ready=1 held=0 up=-0.06,0.03,-0.71
+8.657 Pet=Aquarium act=0 auto=0 cue=0 evo=1 form=0 imu=70 retries=219 heap=24180 time=30603
+8.657 Accel -0.06 0.03 -0.71 checks=7 rejected=0
+8.657 [I2C] reads=3143 wire=52 bad=167 norm=0
+8.657 [IMU] cycles=2912 failed=0 overflow=0 gaps=0
+8.657 [HEALTH] reset=0 raw=21 frames=1051 busHz=400000 recovered=0 maxGap=17 windBlocked=2 tankPet=1
+8.657 [REEF] 0
+8.657 MIC PULSE -49.5 dBFS, floor -49.5 dBFS
+9.313 Pet=Aquarium act=0 auto=0 cue=0 evo=0 form=0 imu=70 retries=223 heap=24180 time=31265
+9.313 Accel -0.06 0.02 -0.71 checks=7 rejected=0
+9.313 [I2C] reads=3214 wire=53 bad=170 norm=0
+9.313 [IMU] cycles=2977 failed=0 overflow=0 gaps=0
+9.313 [HEALTH] reset=0 raw=21 frames=1075 busHz=400000 recovered=0 maxGap=17 windBlocked=2 tankPet=1
+9.313 [REEF] 0
+9.313 MIC LEVEL -47.8 dBFS, floor -50.0 dBFS
+9.969 Pet=Aquarium act=0 auto=0 cue=0 evo=0 form=0 imu=70 retries=228 heap=24180 time=31916
+9.969 Accel -0.06 0.02 -0.71 checks=8 rejected=0
+9.969 [I2C] reads=3283 wire=54 bad=174 norm=0
+9.969 [IMU] cycles=3041 failed=0 overflow=0 gaps=0
+9.969 [HEALTH] reset=0 raw=21 frames=1099 busHz=400000 recovered=0 maxGap=17 windBlocked=2 tankPet=1
+9.969 [REEF] 0
+9.969 MIC LEVEL -47.0 dBFS, floor -50.2 dBFS
+10.61 Pet=Aquarium act=0 auto=0 cue=0 evo=0 form=0 imu=70 retries=232 heap=24180 time=32568
+10.61 Accel -0.06 0.04 -0.71 checks=8 rejected=0
+10.61 [I2C] reads=3352 wire=56 bad=177 norm=0
+10.61 [IMU] cycles=3105 failed=0 overflow=0 gaps=0
+10.625 [HEALTH] reset=0 raw=21 frames=1123 busHz=400000 recovered=0 maxGap=17 windBlocked=2 tankPet=1
+10.625 [REEF] 0
+10.625 MIC PULSE -50.2 dBFS, floor -50.3 dBFS
+11.266 Pet=Aquarium act=0 auto=0 cue=0 evo=0 form=0 imu=70 retries=239 heap=24180 time=33221
+11.266 Accel -0.07 0.02 -0.69 checks=8 rejected=0
+11.266 [I2C] reads=3421 wire=57 bad=182 norm=0
+11.266 [IMU] cycles=3168 failed=0 overflow=0 gaps=0
+11.266 [HEALTH] reset=0 raw=21 frames=1147 busHz=400000 recovered=0 maxGap=17 windBlocked=2 tankPet=1
+11.266 [REEF] 0
+11.266 MIC PULSE -50.5 dBFS, floor -50.3 dBFS
+11.938 Pet=Aquarium act=0 auto=0 cue=0 evo=0 form=0 imu=70 retries=244 heap=24180 time=33895
+11.938 Accel -0.07 0.02 -0.69 checks=8 rejected=0
+11.938 [I2C] reads=3493 wire=58 bad=186 norm=0
+11.938 [IMU] cycles=3235 failed=0 overflow=0 gaps=0
+11.938 [HEALTH] reset=0 raw=21 frames=1172 busHz=400000 recovered=0 maxGap=17 windBlocked=2 tankPet=1
+11.938 [REEF] 0
+11.938 MIC LEVEL -52.8 dBFS, floor -50.7 dBFS
+12.594 Pet=Aquarium act=0 auto=0 cue=0 evo=0 form=0 imu=70 retries=248 heap=24180 time=34547
+12.594 Accel -0.07 0.03 -0.70 checks=8 rejected=0
+12.594 [I2C] reads=3561 wire=58 bad=190 norm=0
+12.594 [IMU] cycles=3299 failed=0 overflow=0 gaps=0
+12.594 [HEALTH] reset=0 raw=21 frames=1196 busHz=400000 recovered=0 maxGap=17 windBlocked=2 tankPet=1
+12.594 [REEF] 0
+12.594 MIC PULSE -48.2 dBFS, floor -50.4 dBFS
+13.25 Pet=Aquarium act=0 auto=0 cue=0 evo=0 form=0 imu=70 retries=251 heap=24180 time=35198
+13.25 Accel -0.07 0.02 -0.71 checks=8 rejected=0
+13.25 [I2C] reads=3628 wire=58 bad=193 norm=0
+13.25 [IMU] cycles=3363 failed=0 overflow=0 gaps=0
+13.25 [HEALTH] reset=0 raw=21 frames=1220 busHz=400000 recovered=0 maxGap=17 windBlocked=2 tankPet=1
+13.25 [REEF] 0
+13.25 MIC PULSE -49.1 dBFS, floor -50.3 dBFS
+13.907 Pet=Aquarium act=0 auto=0 cue=0 evo=0 form=0 imu=70 retries=253 heap=24180 time=35858
+13.907 Accel -0.06 0.02 -0.72 checks=8 rejected=0
+13.907 [I2C] reads=3696 wire=58 bad=195 norm=0
+13.907 [IMU] cycles=3429 failed=0 overflow=0 gaps=0
+13.907 [HEALTH] reset=0 raw=21 frames=1244 busHz=400000 recovered=0 maxGap=17 windBlocked=2 tankPet=1
+13.907 [REEF] 0
+13.907 MIC LEVEL -46.9 dBFS, floor -50.2 dBFS
+14.563 Pet=Aquarium act=0 auto=0 cue=0 evo=0 form=0 imu=70 retries=257 heap=24180 time=36518
+14.563 Accel -0.05 0.04 -0.71 checks=8 rejected=0
+14.563 [I2C] reads=3767 wire=58 bad=199 norm=0
+14.563 [IMU] cycles=3494 failed=0 overflow=0 gaps=0
+14.563 [HEALTH] reset=0 raw=21 frames=1268 busHz=400000 recovered=0 maxGap=17 windBlocked=2 tankPet=1
+14.563 [REEF] 0
+14.563 MIC PULSE -42.6 dBFS, floor -50.2 dBFS
+15.219 Pet=Aquarium act=0 auto=0 cue=0 evo=0 form=0 imu=70 retries=261 heap=24180 time=37168
+15.219 Accel -0.06 0.03 -0.72 checks=9 rejected=0
+15.219 [I2C] reads=3835 wire=61 bad=200 norm=0
+15.219 [IMU] cycles=3558 failed=0 overflow=0 gaps=0
+15.219 [HEALTH] reset=0 raw=21 frames=1293 busHz=400000 recovered=0 maxGap=17 windBlocked=2 tankPet=1
+15.219 [REEF] 0
+15.219 MIC PULSE -47.9 dBFS, floor -50.3 dBFS
+15.875 Pet=Aquarium act=0 auto=0 cue=0 evo=0 form=0 imu=70 retries=269 heap=24180 time=37825
+15.875 Accel -0.06 0.03 -0.70 checks=9 rejected=0
+15.875 [I2C] reads=3907 wire=64 bad=205 norm=0
+15.875 [IMU] cycles=3622 failed=0 overflow=0 gaps=0
+15.875 [HEALTH] reset=0 raw=21 frames=1319 busHz=400000 recovered=0 maxGap=17 windBlocked=2 tankPet=1
+15.875 [REEF] 0
+15.875 MIC PULSE -45.0 dBFS, floor -50.3 dBFS
+16.11 [VIEW] current=6 saved=6
+16.11 [GUIDE] enabled=1 entryMs=5000 opening=0
+16.11 [TANK] active=1 ready=1 held=0 up=-0.06,0.03,-0.71
+16.547 Pet=Aquarium act=0 auto=0 cue=0 evo=0 form=0 imu=70 retries=274 heap=24180 time=38501
+16.547 Accel -0.06 0.04 -0.70 checks=10 rejected=0
+16.547 [I2C] reads=3980 wire=64 bad=210 norm=0
+16.547 [IMU] cycles=3688 failed=0 overflow=0 gaps=0
+16.547 [HEALTH] reset=0 raw=21 frames=1344 busHz=400000 recovered=0 maxGap=17 windBlocked=2 tankPet=1
+16.547 [REEF] 0
+16.547 MIC LEVEL -51.1 dBFS, floor -50.2 dBFS
+17.203 Pet=Aquarium act=0 auto=0 cue=0 evo=0 form=0 imu=70 retries=281 heap=24180 time=39157
+17.203 Accel -0.06 0.04 -0.71 checks=14 rejected=0
+17.203 [I2C] reads=4058 wire=65 bad=216 norm=0
+17.203 [IMU] cycles=3751 failed=0 overflow=0 gaps=0
+17.203 [HEALTH] reset=0 raw=21 frames=1366 busHz=400000 recovered=0 maxGap=21 windBlocked=2 tankPet=1
+17.203 [REEF] 0
+17.203 MIC LEVEL -47.7 dBFS, floor -49.6 dBFS
+17.453 [INPUT] gesture=1 pet=Pikachu
+17.891 Pet=Aquarium act=0 auto=0 cue=1 evo=0 form=0 imu=70 retries=283 heap=24180 time=39831
+17.891 Accel -0.04 0.03 -0.72 checks=14 rejected=0
+17.891 [I2C] reads=4127 wire=65 bad=218 norm=0
+17.891 [IMU] cycles=3818 failed=0 overflow=0 gaps=0
+17.891 [HEALTH] reset=0 raw=21 frames=1387 busHz=400000 recovered=0 maxGap=21 windBlocked=2 tankPet=1
+17.891 [REEF] 0
+17.891 MIC PULSE -44.2 dBFS, floor -49.6 dBFS
+18.547 Pet=Aquarium act=0 auto=0 cue=1 evo=0 form=0 imu=70 retries=288 heap=24180 time=40499
+18.547 Accel -0.06 0.03 -0.70 checks=14 rejected=0
+18.547 [I2C] reads=4197 wire=65 bad=223 norm=0
+18.547 [IMU] cycles=3883 failed=0 overflow=0 gaps=0
+18.547 [HEALTH] reset=0 raw=21 frames=1407 busHz=400000 recovered=0 maxGap=21 windBlocked=2 tankPet=1
+18.547 [REEF] 0
+18.547 MIC PULSE -49.3 dBFS, floor -50.2 dBFS
+19.219 Pet=Aquarium act=0 auto=0 cue=0 evo=0 form=0 imu=70 retries=293 heap=24180 time=41171
+19.219 Accel -0.07 0.04 -0.69 checks=14 rejected=0
+19.219 [I2C] reads=4268 wire=65 bad=228 norm=0
+19.219 [IMU] cycles=3949 failed=0 overflow=0 gaps=0
+19.219 [HEALTH] reset=0 raw=21 frames=1428 busHz=400000 recovered=0 maxGap=21 windBlocked=2 tankPet=1
+19.219 [REEF] 0
+19.219 MIC PULSE -46.5 dBFS, floor -50.1 dBFS
+19.875 Pet=Aquarium act=0 auto=0 cue=0 evo=0 form=0 imu=70 retries=297 heap=24180 time=41827
+19.875 Accel -0.07 0.03 -0.72 checks=14 rejected=0
+19.875 [I2C] reads=4337 wire=65 bad=232 norm=0
+19.875 [IMU] cycles=4014 failed=0 overflow=0 gaps=0
+19.875 [HEALTH] reset=0 raw=21 frames=1449 busHz=400000 recovered=0 maxGap=21 windBlocked=2 tankPet=1
+19.875 [REEF] 0
+19.875 MIC PULSE -49.8 dBFS, floor -49.9 dBFS
+20.532 Pet=Aquarium act=0 auto=0 cue=0 evo=0 form=0 imu=70 retries=301 heap=24180 time=42485
+20.532 Accel -0.07 0.02 -0.72 checks=14 rejected=0
+20.532 [I2C] reads=4405 wire=66 bad=235 norm=0
+20.532 [IMU] cycles=4078 failed=0 overflow=0 gaps=0
+20.532 [HEALTH] reset=0 raw=21 frames=1471 busHz=400000 recovered=0 maxGap=21 windBlocked=2 tankPet=1
+20.532 [REEF] 0
+20.532 MIC PULSE -51.3 dBFS, floor -50.0 dBFS
+21.203 Pet=Aquarium act=0 auto=0 cue=0 evo=0 form=0 imu=70 retries=303 heap=24180 time=43153
+21.203 Accel -0.17 0.01 -0.68 checks=14 rejected=0
+21.203 [I2C] reads=4476 wire=67 bad=236 norm=0
+21.203 [IMU] cycles=4145 failed=0 overflow=0 gaps=0
+21.203 [HEALTH] reset=0 raw=21 frames=1494 busHz=400000 recovered=0 maxGap=21 windBlocked=2 tankPet=1
+21.203 [REEF] 0
+21.203 MIC PULSE -43.9 dBFS, floor -50.2 dBFS
+21.875 Pet=Aquarium act=0 auto=0 cue=0 evo=0 form=0 imu=70 retries=306 heap=24180 time=43828
+21.875 Accel -0.14 -0.03 -0.69 checks=16 rejected=0
+21.875 [I2C] reads=4547 wire=68 bad=238 norm=0
+21.875 [IMU] cycles=4211 failed=0 overflow=0 gaps=0
+21.875 [HEALTH] reset=0 raw=21 frames=1517 busHz=400000 recovered=0 maxGap=21 windBlocked=2 tankPet=1
+21.875 [REEF] 0
+21.875 MIC PULSE -28.0 dBFS, floor -47.5 dBFS
+22.547 Pet=Aquarium act=0 auto=0 cue=0 evo=0 form=0 imu=70 retries=309 heap=24180 time=44505
+22.547 Accel -0.09 0.04 -0.71 checks=19 rejected=0
+22.563 [I2C] reads=4621 wire=68 bad=241 norm=0
+22.563 [IMU] cycles=4277 failed=0 overflow=0 gaps=0
+22.563 [HEALTH] reset=0 raw=21 frames=1539 busHz=400000 recovered=0 maxGap=21 windBlocked=2 tankPet=1
+22.563 [REEF] 0
+22.563 MIC PULSE -44.5 dBFS, floor -48.2 dBFS
+23.235 Pet=Aquarium act=0 auto=0 cue=0 evo=0 form=0 imu=70 retries=312 heap=24180 time=45186
+23.235 Accel -0.06 0.03 -0.71 checks=24 rejected=0
+23.235 [I2C] reads=4701 wire=68 bad=244 norm=0
+23.235 [IMU] cycles=4344 failed=0 overflow=0 gaps=0
+23.235 [HEALTH] reset=0 raw=21 frames=1561 busHz=400000 recovered=0 maxGap=21 windBlocked=2 tankPet=1
+23.235 [REEF] 0
+23.235 MIC LEVEL -47.9 dBFS, floor -48.5 dBFS
+23.266 [INPUT] gesture=1 pet=Pikachu
+23.907 Pet=Aquarium act=0 auto=0 cue=1 evo=0 form=0 imu=70 retries=319 heap=24180 time=45859
+23.907 Accel -0.07 0.04 -0.71 checks=24 rejected=0
+23.907 [I2C] reads=4774 wire=70 bad=249 norm=0
+23.907 [IMU] cycles=4410 failed=0 overflow=0 gaps=0
+23.907 [HEALTH] reset=0 raw=21 frames=1581 busHz=400000 recovered=0 maxGap=21 windBlocked=2 tankPet=1
+23.907 [REEF] 0
+23.907 MIC LEVEL -48.1 dBFS, floor -50.0 dBFS
+24.047 [VIEW] current=6 saved=6
+24.047 [GUIDE] enabled=1 entryMs=5000 opening=0
+24.047 [TANK] active=1 ready=1 held=0 up=-0.06,0.03,-0.71
+24.578 Pet=Aquarium act=0 auto=0 cue=0 evo=0 form=0 imu=70 retries=325 heap=24180 time=46527
+24.578 Accel -0.06 0.04 -0.71 checks=27 rejected=0
+24.578 [I2C] reads=4850 wire=70 bad=255 norm=0
+24.578 [IMU] cycles=4475 failed=0 overflow=0 gaps=0
+24.578 [HEALTH] reset=0 raw=21 frames=1601 busHz=400000 recovered=0 maxGap=21 windBlocked=2 tankPet=1
+24.578 [REEF] 0
+24.578 MIC PULSE -42.5 dBFS, floor -48.4 dBFS
+25.235 Pet=Aquarium act=0 auto=0 cue=0 evo=0 form=0 imu=70 retries=329 heap=24180 time=47181
+25.235 Accel -0.04 0.03 -0.72 checks=29 rejected=0
+25.235 [I2C] reads=4924 wire=70 bad=259 norm=0
+25.235 [IMU] cycles=4539 failed=0 overflow=0 gaps=0
+25.235 [HEALTH] reset=0 raw=21 frames=1622 busHz=400000 recovered=0 maxGap=21 windBlocked=2 tankPet=1
+25.235 [REEF] 0
+25.235 MIC PULSE -37.4 dBFS, floor -48.9 dBFS
+25.891 [INPUT] gesture=2 pet=Pikachu
+25.891 Pet=Aquarium act=0 auto=0 cue=2 evo=0 form=0 imu=70 retries=335 heap=24180 time=47845
+25.891 Accel -0.05 0.01 -0.72 checks=30 rejected=0
+25.891 [I2C] reads=4994 wire=70 bad=265 norm=0
+25.891 [IMU] cycles=4603 failed=0 overflow=0 gaps=0
+25.891 [HEALTH] reset=0 raw=21 frames=1643 busHz=400000 recovered=0 maxGap=21 windBlocked=2 tankPet=1
+25.891 [REEF] 0
+25.891 MIC LEVEL -50.6 dBFS, floor -49.2 dBFS
+26.547 Pet=Aquarium act=0 auto=0 cue=0 evo=0 form=0 imu=70 retries=338 heap=24180 time=48508
+26.547 Accel -0.07 0.03 -0.70 checks=30 rejected=0
+26.547 [I2C] reads=5062 wire=71 bad=267 norm=0
+26.547 [IMU] cycles=4668 failed=0 overflow=0 gaps=0
+26.547 [HEALTH] reset=0 raw=21 frames=1667 busHz=400000 recovered=0 maxGap=21 windBlocked=2 tankPet=1
+26.547 [REEF] 0
+26.547 MIC PULSE -45.8 dBFS, floor -49.6 dBFS
+27.235 Pet=Aquarium act=0 auto=0 cue=0 evo=0 form=0 imu=70 retries=343 heap=24180 time=49182
+27.235 Accel -0.07 0.03 -0.71 checks=30 rejected=0
+27.235 [I2C] reads=5133 wire=72 bad=271 norm=0
+27.235 [IMU] cycles=4734 failed=0 overflow=0 gaps=0
+27.235 [HEALTH] reset=0 raw=21 frames=1693 busHz=400000 recovered=0 maxGap=21 windBlocked=2 tankPet=1
+27.235 [REEF] 0
+27.235 MIC LEVEL -43.8 dBFS, floor -49.7 dBFS
+27.907 Pet=Aquarium act=0 auto=0 cue=0 evo=0 form=0 imu=70 retries=347 heap=24180 time=49853
+27.907 Accel -0.07 0.01 -0.70 checks=31 rejected=0
+27.907 [I2C] reads=5205 wire=73 bad=274 norm=0
+27.907 [IMU] cycles=4800 failed=0 overflow=0 gaps=0
+27.907 [HEALTH] reset=0 raw=21 frames=1717 busHz=400000 recovered=0 maxGap=21 windBlocked=2 tankPet=1
+27.907 [REEF] 1
+27.907 MIC PULSE -51.4 dBFS, floor -49.7 dBFS
+28.578 Pet=Aquarium act=0 auto=0 cue=0 evo=0 form=0 imu=70 retries=349 heap=24180 time=50524
+28.578 Accel -0.07 0.02 -0.71 checks=31 rejected=0
+28.578 [I2C] reads=5274 wire=73 bad=276 norm=0
+28.578 [IMU] cycles=4867 failed=0 overflow=0 gaps=0
+28.578 [HEALTH] reset=0 raw=21 frames=1740 busHz=400000 recovered=0 maxGap=21 windBlocked=2 tankPet=1
+28.578 [REEF] 1
+28.578 MIC LEVEL -45.6 dBFS, floor -50.2 dBFS
+29.25 Pet=Aquarium act=0 auto=0 cue=0 evo=0 form=0 imu=70 retries=353 heap=24180 time=51195
+29.25 Accel -0.06 0.03 -0.72 checks=31 rejected=0
+29.25 [I2C] reads=5344 wire=73 bad=280 norm=0
+29.25 [IMU] cycles=4933 failed=0 overflow=0 gaps=0
+29.25 [HEALTH] reset=0 raw=21 frames=1763 busHz=400000 recovered=0 maxGap=21 windBlocked=2 tankPet=1
+29.25 [REEF] 1
+29.25 MIC LEVEL -44.5 dBFS, floor -50.3 dBFS
+29.907 Pet=Aquarium act=0 auto=0 cue=0 evo=0 form=0 imu=70 retries=356 heap=24180 time=51864
+29.907 Accel -0.06 0.02 -0.72 checks=31 rejected=0
+29.907 [I2C] reads=5413 wire=73 bad=283 norm=0
+29.907 [IMU] cycles=4999 failed=0 overflow=0 gaps=0
+29.922 [HEALTH] reset=0 raw=21 frames=1786 busHz=400000 recovered=0 maxGap=21 windBlocked=2 tankPet=1
+29.922 [REEF] 1
+29.922 MIC PULSE -45.0 dBFS, floor -49.8 dBFS
+30.563 Pet=Aquarium act=0 auto=0 cue=0 evo=0 form=0 imu=70 retries=359 heap=24180 time=52515
+30.563 Accel -0.07 0.02 -0.71 checks=31 rejected=0
+30.563 [I2C] reads=5480 wire=74 bad=285 norm=0
+30.563 [IMU] cycles=5063 failed=0 overflow=0 gaps=0
+30.563 [HEALTH] reset=0 raw=21 frames=1808 busHz=400000 recovered=0 maxGap=21 windBlocked=2 tankPet=1
+30.563 [REEF] 1
+30.563 MIC PULSE -28.6 dBFS, floor -48.9 dBFS
+30.953 [INPUT] gesture=4 pet=Pikachu
+31.235 Pet=Aquarium act=0 auto=0 cue=4 evo=0 form=0 imu=70 retries=366 heap=24180 time=53186
+31.235 Accel -0.07 0.03 -0.70 checks=31 rejected=0
+31.235 [I2C] reads=5552 wire=74 bad=292 norm=0
+31.235 [IMU] cycles=5128 failed=0 overflow=0 gaps=0
+31.235 [HEALTH] reset=0 raw=21 frames=1830 busHz=400000 recovered=0 maxGap=21 windBlocked=2 tankPet=1
+31.235 [REEF] 1
+31.235 MIC WIND? -44.7 dBFS, floor -47.4 dBFS
+31.907 Pet=Aquarium act=0 auto=0 cue=4 evo=0 form=0 imu=70 retries=368 heap=24180 time=53857
+31.907 Accel -0.06 0.05 -0.71 checks=32 rejected=0
+31.907 [I2C] reads=5622 wire=76 bad=292 norm=0
+31.907 [IMU] cycles=5194 failed=0 overflow=0 gaps=0
+31.907 [HEALTH] reset=0 raw=21 frames=1851 busHz=400000 recovered=0 maxGap=21 windBlocked=2 tankPet=1
+31.907 [REEF] 1
+31.907 MIC PULSE -44.0 dBFS, floor -49.4 dBFS
+32.047 [VIEW] current=6 saved=6
+32.047 [GUIDE] enabled=1 entryMs=5000 opening=0
+32.047 [TANK] active=1 ready=1 held=0 up=-0.06,0.03,-0.71
+32.578 Pet=Aquarium act=0 auto=0 cue=0 evo=0 form=0 imu=70 retries=372 heap=24180 time=54527
+32.578 Accel -0.04 0.01 -0.71 checks=32 rejected=0
+32.578 [I2C] reads=5693 wire=77 bad=296 norm=0
+32.578 [IMU] cycles=5260 failed=0 overflow=0 gaps=0
+32.578 [HEALTH] reset=0 raw=21 frames=1871 busHz=400000 recovered=0 maxGap=21 windBlocked=2 tankPet=1
+32.578 [REEF] 1
+32.578 MIC LEVEL -48.8 dBFS, floor -49.8 dBFS
+33.25 Pet=Aquarium act=0 auto=0 cue=0 evo=0 form=0 imu=70 retries=375 heap=24180 time=55196
+33.25 Accel -0.07 0.03 -0.70 checks=32 rejected=0
+33.25 [I2C] reads=5761 wire=78 bad=297 norm=0
+33.25 [IMU] cycles=5326 failed=0 overflow=0 gaps=0
+33.25 [HEALTH] reset=0 raw=21 frames=1892 busHz=400000 recovered=0 maxGap=21 windBlocked=2 tankPet=1
+33.25 [REEF] 1
+33.25 MIC LEVEL -43.0 dBFS, floor -49.8 dBFS
+33.907 Pet=Aquarium act=0 auto=0 cue=0 evo=0 form=0 imu=70 retries=377 heap=24180 time=55849
+33.907 Accel -0.06 0.02 -0.71 checks=32 rejected=0
+33.907 [I2C] reads=5827 wire=78 bad=299 norm=0
+33.907 [IMU] cycles=5390 failed=0 overflow=0 gaps=0
+33.907 [HEALTH] reset=0 raw=21 frames=1913 busHz=400000 recovered=0 maxGap=21 windBlocked=2 tankPet=1
+33.907 [REEF] 1
+33.907 MIC PULSE -40.8 dBFS, floor -49.7 dBFS
+34.563 Pet=Aquarium act=0 auto=0 cue=0 evo=0 form=0 imu=70 retries=379 heap=24180 time=56521
+34.563 Accel -0.06 0.02 -0.72 checks=32 rejected=0
+34.563 [I2C] reads=5896 wire=78 bad=301 norm=0
+34.563 [IMU] cycles=5457 failed=0 overflow=0 gaps=0
+34.578 [HEALTH] reset=0 raw=21 frames=1935 busHz=400000 recovered=0 maxGap=21 windBlocked=2 tankPet=1
+34.578 [REEF] 1
+34.578 MIC LEVEL -48.8 dBFS, floor -49.6 dBFS
+35.219 Pet=Aquarium act=0 auto=0 cue=0 evo=0 form=0 imu=70 retries=385 heap=24180 time=57171
+35.219 Accel -0.06 0.04 -0.73 checks=32 rejected=0
+35.219 [I2C] reads=5965 wire=80 bad=305 norm=0
+35.219 [IMU] cycles=5520 failed=0 overflow=0 gaps=0
+35.219 [HEALTH] reset=0 raw=21 frames=1957 busHz=400000 recovered=0 maxGap=21 windBlocked=2 tankPet=1
+35.219 [REEF] 1
+35.219 MIC PULSE -48.8 dBFS, floor -50.3 dBFS
+35.438 [INPUT] gesture=2 pet=Pikachu
+35.907 Pet=Aquarium act=0 auto=0 cue=2 evo=0 form=0 imu=70 retries=393 heap=24180 time=57845
+35.907 Accel -0.38 -0.65 -0.36 checks=54 rejected=0
+35.907 [I2C] reads=6084 wire=82 bad=311 norm=0
+35.907 [IMU] cycles=5583 failed=0 overflow=0 gaps=0
+35.907 [HEALTH] reset=0 raw=21 frames=1978 busHz=400000 recovered=0 maxGap=21 windBlocked=2 tankPet=1
+35.907 [REEF] 1
+35.907 MIC PULSE -39.6 dBFS, floor -48.9 dBFS
+36.563 Pet=Aquarium act=0 auto=0 cue=2 evo=0 form=0 imu=70 retries=399 heap=24180 time=58510
+36.563 Accel -0.07 -0.33 1.10 checks=95 rejected=0
+36.563 [I2C] reads=6225 wire=82 bad=317 norm=0
+36.563 [IMU] cycles=5643 failed=0 overflow=0 gaps=0
+36.563 [HEALTH] reset=0 raw=21 frames=1998 busHz=400000 recovered=0 maxGap=21 windBlocked=2 tankPet=1
+36.563 [REEF] 1
+36.563 MIC LEVEL -54.0 dBFS, floor -48.5 dBFS
+36.657 [SCENE] Pikachu disguise=0
+36.657 [TANK] active=0 pet=Pikachu
+37.235 Pet=Pikachu act=0 auto=0 cue=0 evo=0 form=0 imu=70 retries=404 heap=24180 time=59176
+37.235 Accel -0.43 -0.94 0.21 checks=122 rejected=0
+37.235 [I2C] reads=6344 wire=84 bad=320 norm=0
+37.235 [IMU] cycles=5707 failed=0 overflow=0 gaps=0
+37.25 [HEALTH] reset=0 raw=21 frames=2013 busHz=400000 recovered=0 maxGap=21 windBlocked=0 tankPet=0
+37.25 [NAME] 0
+37.25 MIC LEVEL -46.1 dBFS, floor -49.1 dBFS
+37.922 Pet=Pikachu act=0 auto=0 cue=0 evo=0 form=0 imu=70 retries=410 heap=24180 time=59862
+37.922 Accel 0.03 -0.07 -0.75 checks=151 rejected=0
+37.922 [I2C] reads=6471 wire=87 bad=323 norm=0
+37.922 [IMU] cycles=5771 failed=0 overflow=0 gaps=0
+37.922 [HEALTH] reset=0 raw=21 frames=2027 busHz=400000 recovered=0 maxGap=21 windBlocked=0 tankPet=0
+37.922 [NAME] 0
+37.922 MIC LEVEL -46.6 dBFS, floor -49.1 dBFS
+38.594 Pet=Pikachu act=0 auto=0 cue=0 evo=0 form=0 imu=70 retries=413 heap=24180 time=60528
+38.594 Accel -0.11 -0.02 -0.76 checks=154 rejected=0
+38.594 [I2C] reads=6547 wire=87 bad=327 norm=0
+38.594 [IMU] cycles=5837 failed=0 overflow=0 gaps=0
+38.594 [HEALTH] reset=0 raw=21 frames=2041 busHz=400000 recovered=0 maxGap=21 windBlocked=0 tankPet=0
+38.594 [NAME] 0
+38.594 MIC PULSE -4.1 dBFS, floor -49.0 dBFS
+39.266 Pet=Pikachu act=0 auto=0 cue=0 evo=0 form=0 imu=70 retries=420 heap=24180 time=61205
+39.266 Accel -0.06 0.03 -0.72 checks=163 rejected=0
+39.266 [I2C] reads=6633 wire=89 bad=331 norm=0
+39.266 [IMU] cycles=5901 failed=0 overflow=0 gaps=0
+39.266 [HEALTH] reset=0 raw=21 frames=2055 busHz=400000 recovered=0 maxGap=26 windBlocked=0 tankPet=0
+39.266 [NAME] 0
+39.266 MIC LEVEL -47.4 dBFS, floor -47.4 dBFS
+39.922 Pet=Pikachu act=0 auto=0 cue=0 evo=0 form=0 imu=70 retries=422 heap=24180 time=61862
+39.922 Accel -0.06 0.04 -0.69 checks=163 rejected=0
+39.922 [I2C] reads=6700 wire=90 bad=332 norm=0
+39.922 [IMU] cycles=5966 failed=0 overflow=0 gaps=0
+39.922 [HEALTH] reset=0 raw=21 frames=2069 busHz=400000 recovered=0 maxGap=26 windBlocked=0 tankPet=0
+39.922 [NAME] 0
+39.922 MIC LEVEL -45.2 dBFS, floor -48.7 dBFS
+40.078 [VIEW] current=6 saved=6
+40.078 [GUIDE] enabled=1 entryMs=5000 opening=0
+40.078 [TANK] active=0 ready=1 held=0 up=-0.06,0.02,-0.71
+40.594 Pet=Pikachu act=1 auto=1 cue=0 evo=0 form=0 imu=70 retries=426 heap=24180 time=62528
+40.594 Accel -0.05 0.04 -0.70 checks=163 rejected=0
+40.594 [I2C] reads=6771 wire=91 bad=336 norm=0
+40.594 [IMU] cycles=6032 failed=0 overflow=0 gaps=0
+40.594 [HEALTH] reset=0 raw=21 frames=2083 busHz=400000 recovered=0 maxGap=26 windBlocked=0 tankPet=0
+40.594 [NAME] 0
+40.594 MIC LEVEL -43.4 dBFS, floor -49.7 dBFS
+41.25 Pet=Pikachu act=1 auto=1 cue=0 evo=0 form=0 imu=70 retries=428 heap=24180 time=63186
+41.25 Accel -0.04 0.01 -0.71 checks=163 rejected=0
+41.25 [I2C] reads=6837 wire=91 bad=337 norm=0
+41.25 [IMU] cycles=6097 failed=0 overflow=0 gaps=0
+41.25 [HEALTH] reset=0 raw=21 frames=2097 busHz=400000 recovered=0 maxGap=26 windBlocked=0 tankPet=0
+41.25 [NAME] 0
+41.25 MIC LEVEL -52.0 dBFS, floor -50.4 dBFS
+41.797 [INPUT] gesture=1 pet=Pikachu
+41.938 Pet=Pikachu act=1 auto=0 cue=1 evo=0 form=0 imu=70 retries=438 heap=24180 time=63872
+41.938 Accel -0.07 0.03 -0.71 checks=170 rejected=0
+41.938 [I2C] reads=6926 wire=91 bad=347 norm=0
+41.938 [IMU] cycles=6163 failed=0 overflow=0 gaps=0
+41.938 [HEALTH] reset=0 raw=21 frames=2111 busHz=400000 recovered=0 maxGap=26 windBlocked=0 tankPet=0
+41.938 [NAME] 0
+41.938 MIC PULSE -49.0 dBFS, floor -50.5 dBFS
+42.625 Pet=Pikachu act=1 auto=0 cue=1 evo=0 form=0 imu=70 retries=444 heap=24180 time=64557
+42.625 Accel -0.07 0.01 -0.72 checks=170 rejected=0
+42.625 [I2C] reads=6999 wire=91 bad=353 norm=0
+42.625 [IMU] cycles=6230 failed=0 overflow=0 gaps=0
+42.625 [HEALTH] reset=0 raw=21 frames=2125 busHz=400000 recovered=0 maxGap=26 windBlocked=0 tankPet=0
+42.625 [NAME] 0
+42.625 MIC LEVEL -47.1 dBFS, floor -50.8 dBFS
+43.297 Pet=Pikachu act=1 auto=0 cue=0 evo=0 form=0 imu=70 retries=448 heap=24180 time=65228
+43.297 Accel -0.06 0.04 -0.72 checks=170 rejected=0
+43.297 [I2C] reads=7070 wire=93 bad=356 norm=0
+43.297 [IMU] cycles=6296 failed=0 overflow=0 gaps=0
+43.297 [HEALTH] reset=0 raw=21 frames=2139 busHz=400000 recovered=0 maxGap=26 windBlocked=0 tankPet=0
+43.297 [NAME] 0
+43.297 MIC LEVEL -42.3 dBFS, floor -50.4 dBFS
+43.985 Pet=Pikachu act=1 auto=0 cue=0 evo=0 form=0 imu=70 retries=453 heap=24180 time=65926
+43.985 Accel -0.06 0.02 -0.71 checks=170 rejected=0
+43.985 [I2C] reads=7142 wire=93 bad=360 norm=0
+43.985 [IMU] cycles=6364 failed=0 overflow=0 gaps=0
+43.985 [HEALTH] reset=0 raw=21 frames=2154 busHz=400000 recovered=0 maxGap=26 windBlocked=0 tankPet=0
+43.985 [NAME] 0
+43.985 MIC LEVEL -42.7 dBFS, floor -50.4 dBFS
+44.688 Pet=Pikachu act=1 auto=0 cue=0 evo=0 form=0 imu=70 retries=458 heap=24180 time=66616
+44.688 Accel -0.06 0.04 -0.72 checks=171 rejected=0
+44.688 [I2C] reads=7217 wire=95 bad=363 norm=0
+44.688 [IMU] cycles=6432 failed=0 overflow=0 gaps=0
+44.688 [HEALTH] reset=0 raw=21 frames=2169 busHz=400000 recovered=0 maxGap=26 windBlocked=0 tankPet=0
+44.688 [NAME] 0
+44.688 MIC PULSE -45.9 dBFS, floor -49.1 dBFS
+45.36 [INPUT] gesture=3 pet=Pikachu
+45.36 Pet=Pikachu act=3 auto=0 cue=3 evo=0 form=0 imu=70 retries=461 heap=24180 time=67273
+45.36 Accel -0.06 0.02 -0.71 checks=173 rejected=0
+45.36 [I2C] reads=7290 wire=96 bad=365 norm=0
+45.36 [IMU] cycles=6498 failed=0 overflow=0 gaps=0
+45.36 [HEALTH] reset=0 raw=21 frames=2181 busHz=400000 recovered=0 maxGap=26 windBlocked=0 tankPet=0
+45.36 [NAME] 0
+45.36 MIC LEVEL -49.0 dBFS, floor -49.3 dBFS
+46.063 Pet=Pikachu act=3 auto=0 cue=3 evo=0 form=0 imu=70 retries=467 heap=24180 time=67974
+46.063 Accel -0.06 0.03 -0.71 checks=173 rejected=0
+46.063 [I2C] reads=7365 wire=98 bad=369 norm=0
+46.063 [IMU] cycles=6567 failed=0 overflow=0 gaps=0
+46.063 [HEALTH] reset=0 raw=21 frames=2192 busHz=400000 recovered=0 maxGap=26 windBlocked=0 tankPet=0
+46.063 [NAME] 0
+46.063 MIC LEVEL -47.7 dBFS, floor -50.0 dBFS
+46.75 Pet=Pikachu act=3 auto=0 cue=0 evo=0 form=0 imu=70 retries=471 heap=24180 time=68666
+46.75 Accel -0.06 0.04 -0.70 checks=173 rejected=0
+46.75 [I2C] reads=7438 wire=98 bad=374 norm=0
+46.75 [IMU] cycles=6635 failed=0 overflow=0 gaps=0
+46.75 [HEALTH] reset=0 raw=21 frames=2203 busHz=400000 recovered=0 maxGap=26 windBlocked=0 tankPet=0
+46.75 [NAME] 0
+46.75 MIC LEVEL -45.3 dBFS, floor -50.2 dBFS
+47.438 Pet=Pikachu act=3 auto=0 cue=0 evo=0 form=0 imu=70 retries=476 heap=24180 time=69354
+47.438 Accel -0.06 0.04 -0.73 checks=173 rejected=0
+47.438 [I2C] reads=7512 wire=102 bad=377 norm=0
+47.438 [IMU] cycles=6702 failed=0 overflow=0 gaps=0
+47.438 [HEALTH] reset=0 raw=21 frames=2214 busHz=400000 recovered=0 maxGap=26 windBlocked=0 tankPet=0
+47.438 [NAME] 0
+47.438 MIC PULSE -50.0 dBFS, floor -50.3 dBFS
+48.125 Pet=Pikachu act=3 auto=0 cue=0 evo=0 form=0 imu=70 retries=482 heap=24180 time=70044
+48.125 Accel -0.06 0.04 -0.70 checks=173 rejected=0
+48.125 [I2C] reads=7585 wire=103 bad=381 norm=0
+48.125 [IMU] cycles=6770 failed=0 overflow=0 gaps=0
+48.125 [HEALTH] reset=0 raw=21 frames=2225 busHz=400000 recovered=0 maxGap=26 windBlocked=0 tankPet=0
+48.125 [NAME] 0
+48.141 MIC LEVEL -51.7 dBFS, floor -48.8 dBFS
+48.141 [VIEW] current=6 saved=6
+48.141 [GUIDE] enabled=1 entryMs=5000 opening=0
+48.141 [TANK] active=0 ready=1 held=0 up=-0.06,0.03,-0.71
+48.782 Pet=Pikachu act=3 auto=0 cue=0 evo=0 form=0 imu=70 retries=492 heap=24180 time=70720
+48.782 Accel -0.07 0.05 -0.68 checks=173 rejected=0
+48.782 [I2C] reads=7657 wire=105 bad=387 norm=0
+48.782 [IMU] cycles=6834 failed=0 overflow=0 gaps=0
+48.797 [HEALTH] reset=0 raw=21 frames=2236 busHz=400000 recovered=0 maxGap=26 windBlocked=0 tankPet=0
+48.797 [NAME] 0
+48.797 MIC LEVEL -43.5 dBFS, floor -49.8 dBFS
+49.485 Pet=Pikachu act=3 auto=0 cue=0 evo=0 form=0 imu=70 retries=493 heap=24180 time=71411
+49.485 Accel -0.06 0.03 -0.71 checks=174 rejected=0
+49.485 [I2C] reads=7729 wire=105 bad=388 norm=0
+49.485 [IMU] cycles=6903 failed=0 overflow=0 gaps=0
+49.485 [HEALTH] reset=0 raw=21 frames=2250 busHz=400000 recovered=0 maxGap=26 windBlocked=0 tankPet=0
+49.485 [NAME] 0
+49.485 MIC PULSE -50.4 dBFS, floor -49.7 dBFS
+50.125 Pet=Pikachu act=3 auto=0 cue=0 evo=0 form=0 imu=70 retries=497 heap=24180 time=72063
+50.125 Accel -0.05 0.03 -0.70 checks=174 rejected=0
+50.125 [I2C] reads=7797 wire=105 bad=392 norm=0
+50.125 [IMU] cycles=6967 failed=0 overflow=0 gaps=0
+50.125 [HEALTH] reset=0 raw=21 frames=2263 busHz=400000 recovered=0 maxGap=26 windBlocked=0 tankPet=0
+50.125 [NAME] 0
+50.141 MIC PULSE -45.7 dBFS, floor -49.8 dBFS
+50.782 Pet=Pikachu act=3 auto=0 cue=0 evo=0 form=0 imu=70 retries=501 heap=24180 time=72717
+50.782 Accel -0.06 0.03 -0.71 checks=174 rejected=0
+50.782 [I2C] reads=7866 wire=106 bad=396 norm=0
+50.782 [IMU] cycles=7031 failed=0 overflow=0 gaps=0
+50.782 [HEALTH] reset=0 raw=21 frames=2277 busHz=400000 recovered=0 maxGap=26 windBlocked=0 tankPet=0
+50.782 [NAME] 0
+50.782 MIC PULSE -51.0 dBFS, floor -50.1 dBFS
+51.469 Pet=Pikachu act=0 auto=0 cue=0 evo=0 form=0 imu=70 retries=507 heap=24180 time=73403
+51.469 Accel -0.06 0.02 -0.72 checks=174 rejected=0
+51.469 [I2C] reads=7938 wire=108 bad=399 norm=0
+51.469 [IMU] cycles=7098 failed=0 overflow=0 gaps=0
+51.469 [HEALTH] reset=0 raw=21 frames=2292 busHz=400000 recovered=0 maxGap=26 windBlocked=0 tankPet=0
+51.469 [NAME] 0
+51.469 MIC LEVEL -47.4 dBFS, floor -49.8 dBFS
+52.157 Pet=Pikachu act=0 auto=0 cue=0 evo=0 form=0 imu=70 retries=511 heap=24180 time=74084
+52.157 Accel -0.06 0.03 -0.71 checks=174 rejected=0
+52.157 [I2C] reads=8010 wire=108 bad=404 norm=0
+52.157 [IMU] cycles=7165 failed=0 overflow=0 gaps=0
+52.157 [HEALTH] reset=0 raw=21 frames=2307 busHz=400000 recovered=0 maxGap=26 windBlocked=0 tankPet=0
+52.157 [NAME] 0
+52.157 MIC LEVEL -46.2 dBFS, floor -49.9 dBFS
+52.828 Pet=Pikachu act=0 auto=0 cue=0 evo=0 form=0 imu=70 retries=515 heap=24180 time=74767
+52.828 Accel -0.05 0.02 -0.71 checks=174 rejected=0
+52.828 [I2C] reads=8081 wire=108 bad=407 norm=0
+52.828 [IMU] cycles=7233 failed=0 overflow=0 gaps=0
+52.828 [HEALTH] reset=0 raw=21 frames=2322 busHz=400000 recovered=0 maxGap=26 windBlocked=0 tankPet=0
+52.828 [NAME] 0
+52.828 MIC LEVEL -47.1 dBFS, floor -49.6 dBFS
+53.516 Pet=Pikachu act=0 auto=0 cue=0 evo=0 form=0 imu=70 retries=517 heap=24180 time=75446
+53.516 Accel -0.06 0.03 -0.70 checks=178 rejected=0
+53.516 [I2C] reads=8158 wire=108 bad=409 norm=0
+53.516 [IMU] cycles=7300 failed=0 overflow=0 gaps=0
+53.516 [HEALTH] reset=0 raw=21 frames=2337 busHz=400000 recovered=0 maxGap=26 windBlocked=0 tankPet=0
+53.516 [NAME] 0
+53.516 MIC PULSE -49.9 dBFS, floor -48.2 dBFS
+54.235 Pet=Pikachu act=3 auto=1 cue=0 evo=0 form=0 imu=70 retries=519 heap=24180 time=76149
+54.235 Accel -0.06 0.02 -0.70 checks=178 rejected=0
+54.235 [I2C] reads=8231 wire=109 bad=410 norm=0
+54.235 [IMU] cycles=7371 failed=0 overflow=0 gaps=0
+54.235 [HEALTH] reset=0 raw=21 frames=2350 busHz=400000 recovered=0 maxGap=26 windBlocked=0 tankPet=0
+54.235 [NAME] 0
+54.235 MIC LEVEL -54.4 dBFS, floor -49.4 dBFS
+54.922 Pet=Pikachu act=3 auto=1 cue=0 evo=0 form=0 imu=70 retries=523 heap=24180 time=76836
+54.922 Accel -0.06 0.03 -0.71 checks=178 rejected=0
+54.922 [I2C] reads=8303 wire=109 bad=414 norm=0
+54.922 [IMU] cycles=7439 failed=0 overflow=0 gaps=0
+54.922 [HEALTH] reset=0 raw=21 frames=2361 busHz=400000 recovered=0 maxGap=26 windBlocked=0 tankPet=0
+54.922 [NAME] 0
+54.922 MIC LEVEL -52.5 dBFS, floor -49.7 dBFS
+55.61 Pet=Pikachu act=3 auto=1 cue=0 evo=0 form=0 imu=70 retries=528 heap=24180 time=77522
+55.61 Accel -0.06 0.02 -0.72 checks=180 rejected=0
+55.61 [I2C] reads=8380 wire=109 bad=420 norm=0
+55.61 [IMU] cycles=7506 failed=0 overflow=0 gaps=0
+55.61 [HEALTH] reset=0 raw=21 frames=2372 busHz=400000 recovered=0 maxGap=26 windBlocked=0 tankPet=0
+55.61 [NAME] 0
+55.61 MIC LEVEL -51.7 dBFS, floor -49.0 dBFS
+56.094 [VIEW] current=6 saved=6
+56.094 [GUIDE] enabled=1 entryMs=5000 opening=0
+56.094 [TANK] active=0 ready=1 held=0 up=-0.06,0.03,-0.71
+56.282 Pet=Pikachu act=3 auto=1 cue=0 evo=0 form=0 imu=70 retries=531 heap=24180 time=78202
+56.282 Accel -0.05 0.03 -0.73 checks=180 rejected=0
+56.282 [I2C] reads=8449 wire=110 bad=421 norm=0
+56.282 [IMU] cycles=7573 failed=0 overflow=0 gaps=0
+56.282 [HEALTH] reset=0 raw=21 frames=2383 busHz=400000 recovered=0 maxGap=26 windBlocked=0 tankPet=0
+56.282 [NAME] 0
+56.282 MIC PULSE -48.0 dBFS, floor -49.9 dBFS
+56.985 Pet=Pikachu act=3 auto=1 cue=0 evo=0 form=0 imu=70 retries=539 heap=24180 time=78903
+56.985 Accel -0.07 0.03 -0.70 checks=180 rejected=0
+56.985 [I2C] reads=8528 wire=112 bad=428 norm=0
+56.985 [IMU] cycles=7641 failed=0 overflow=0 gaps=0
+56.985 [HEALTH] reset=0 raw=21 frames=2394 busHz=400000 recovered=0 maxGap=26 windBlocked=0 tankPet=0
+56.985 [NAME] 0
+56.985 MIC PULSE -48.0 dBFS, floor -49.8 dBFS
+57.641 Pet=Pikachu act=3 auto=1 cue=0 evo=0 form=0 imu=70 retries=545 heap=24180 time=79570
+57.641 Accel -0.05 0.02 -0.70 checks=182 rejected=0
+57.641 [I2C] reads=8599 wire=113 bad=433 norm=0
+57.641 [IMU] cycles=7705 failed=0 overflow=0 gaps=0
+57.641 [HEALTH] reset=0 raw=21 frames=2405 busHz=400000 recovered=0 maxGap=26 windBlocked=0 tankPet=0
+57.641 [NAME] 0
+57.641 MIC LEVEL -52.2 dBFS, floor -48.4 dBFS
+58.328 Pet=Pikachu act=3 auto=1 cue=0 evo=0 form=0 imu=70 retries=550 heap=24180 time=80266
+58.328 Accel -0.07 0.02 -0.71 checks=182 rejected=0
+58.328 [I2C] reads=8671 wire=114 bad=436 norm=0
+58.344 [IMU] cycles=7773 failed=0 overflow=0 gaps=0
+58.344 [HEALTH] reset=0 raw=21 frames=2419 busHz=400000 recovered=0 maxGap=26 windBlocked=0 tankPet=0
+58.344 [NAME] 0
+58.344 MIC PULSE -45.7 dBFS, floor -49.7 dBFS
+59.032 Pet=Pikachu act=3 auto=1 cue=0 evo=0 form=0 imu=70 retries=553 heap=24180 time=80964
+59.032 Accel -0.05 0.02 -0.70 checks=182 rejected=0
+59.032 [I2C] reads=8743 wire=115 bad=438 norm=0
+59.032 [IMU] cycles=7842 failed=0 overflow=0 gaps=0
+59.032 [HEALTH] reset=0 raw=21 frames=2433 busHz=400000 recovered=0 maxGap=26 windBlocked=0 tankPet=0
+59.032 [NAME] 0
+59.032 MIC LEVEL -49.2 dBFS, floor -50.1 dBFS
+59.688 Pet=Pikachu act=3 auto=1 cue=0 evo=0 form=0 imu=70 retries=562 heap=24180 time=81621
+59.688 Accel -0.06 0.04 -0.72 checks=187 rejected=0
+59.688 [I2C] reads=8825 wire=117 bad=444 norm=1
+59.688 [IMU] cycles=7905 failed=0 overflow=0 gaps=0
+59.688 [HEALTH] reset=0 raw=21 frames=2447 busHz=400000 recovered=0 maxGap=26 windBlocked=0 tankPet=0
+59.688 [NAME] 0
+59.688 MIC PULSE -44.1 dBFS, floor -47.3 dBFS
+60.375 Pet=Pikachu act=0 auto=1 cue=0 evo=0 form=0 imu=70 retries=567 heap=24180 time=82305
+60.375 Accel -0.06 0.02 -0.69 checks=187 rejected=0
+60.375 [I2C] reads=8897 wire=118 bad=448 norm=1
+60.375 [IMU] cycles=7972 failed=0 overflow=0 gaps=0
+60.375 [HEALTH] reset=0 raw=21 frames=2462 busHz=400000 recovered=0 maxGap=26 windBlocked=0 tankPet=0
+60.375 [NAME] 0
+60.375 MIC LEVEL -45.6 dBFS, floor -48.8 dBFS
+61.032 Pet=Pikachu act=0 auto=1 cue=0 evo=0 form=0 imu=70 retries=572 heap=24180 time=82963
+61.032 Accel -0.06 0.04 -0.73 checks=195 rejected=0
+61.032 [I2C] reads=8981 wire=118 bad=453 norm=1
+61.032 [IMU] cycles=8035 failed=0 overflow=0 gaps=0
+61.032 [HEALTH] reset=0 raw=21 frames=2476 busHz=400000 recovered=0 maxGap=26 windBlocked=0 tankPet=0
+61.032 [NAME] 0
+61.032 MIC PULSE -34.4 dBFS, floor -47.6 dBFS
+61.078 [INPUT] gesture=1 pet=Pikachu
+61.703 Pet=Pikachu act=1 auto=0 cue=1 evo=0 form=0 imu=70 retries=577 heap=24180 time=83637
+61.703 Accel -0.06 0.03 -0.71 checks=195 rejected=0
+61.703 [I2C] reads=9055 wire=118 bad=460 norm=1
+61.703 [IMU] cycles=8102 failed=0 overflow=0 gaps=0
+61.703 [HEALTH] reset=0 raw=21 frames=2490 busHz=400000 recovered=0 maxGap=26 windBlocked=0 tankPet=0
+61.703 [NAME] 0
+61.703 MIC PULSE -41.4 dBFS, floor -48.2 dBFS
+62.391 Pet=Pikachu act=1 auto=0 cue=0 evo=0 form=0 imu=70 retries=583 heap=24180 time=84318
+62.391 Accel -0.07 0.04 -0.71 checks=195 rejected=0
+62.391 [I2C] reads=9125 wire=119 bad=463 norm=1
+62.391 [IMU] cycles=8168 failed=0 overflow=0 gaps=0
+62.391 [HEALTH] reset=0 raw=21 frames=2504 busHz=400000 recovered=0 maxGap=26 windBlocked=0 tankPet=0
+62.391 [NAME] 0
+62.391 MIC LEVEL -50.7 dBFS, floor -49.4 dBFS
+63.047 Pet=Pikachu act=1 auto=0 cue=0 evo=0 form=0 imu=70 retries=585 heap=24180 time=84976
+63.047 Accel -0.05 0.04 -0.72 checks=195 rejected=0
+63.047 [I2C] reads=9192 wire=119 bad=465 norm=1
+63.047 [IMU] cycles=8233 failed=0 overflow=0 gaps=0
+63.047 [HEALTH] reset=0 raw=21 frames=2518 busHz=400000 recovered=0 maxGap=26 windBlocked=0 tankPet=0
+63.047 [NAME] 0
+63.047 MIC PULSE -49.8 dBFS, floor -49.4 dBFS
+63.719 Pet=Pikachu act=1 auto=0 cue=0 evo=0 form=0 imu=70 retries=589 heap=24180 time=85663
+63.719 Accel -0.06 0.03 -0.71 checks=195 rejected=0
+63.719 [I2C] reads=9264 wire=119 bad=469 norm=1
+63.735 [IMU] cycles=8301 failed=0 overflow=0 gaps=0
+63.735 [HEALTH] reset=0 raw=21 frames=2533 busHz=400000 recovered=0 maxGap=26 windBlocked=0 tankPet=0
+63.735 [NAME] 0
+63.735 MIC LEVEL -50.1 dBFS, floor -49.4 dBFS
+64.094 [VIEW] current=6 saved=6
+64.094 [GUIDE] enabled=1 entryMs=5000 opening=0
+64.094 [TANK] active=0 ready=1 held=0 up=-0.06,0.03,-0.71
+64.407 Pet=Pikachu act=1 auto=0 cue=0 evo=0 form=0 imu=70 retries=592 heap=24180 time=86348
+64.407 Accel -0.06 0.03 -0.70 checks=195 rejected=0
+64.407 [I2C] reads=9335 wire=119 bad=472 norm=1
+64.407 [IMU] cycles=8369 failed=0 overflow=0 gaps=0
+64.407 [HEALTH] reset=0 raw=21 frames=2548 busHz=400000 recovered=0 maxGap=26 windBlocked=0 tankPet=0
+64.407 [NAME] 0
+64.422 MIC PULSE -47.0 dBFS, floor -50.1 dBFS
+65.063 Pet=Pikachu act=1 auto=0 cue=0 evo=0 form=0 imu=70 retries=598 heap=24180 time=86998
+65.063 Accel -0.05 0.04 -0.71 checks=195 rejected=0
+65.063 [I2C] reads=9405 wire=120 bad=478 norm=1
+65.063 [IMU] cycles=8432 failed=0 overflow=0 gaps=0
+65.063 [HEALTH] reset=0 raw=21 frames=2562 busHz=400000 recovered=0 maxGap=26 windBlocked=0 tankPet=0
+65.063 [NAME] 0
+65.063 MIC PULSE -49.9 dBFS, floor -49.9 dBFS
+65.75 Pet=Pikachu act=1 auto=0 cue=0 evo=0 form=0 imu=70 retries=602 heap=24180 time=87680
+65.75 Accel -0.06 0.03 -0.70 checks=195 rejected=0
+65.75 [I2C] reads=9476 wire=121 bad=480 norm=1
+65.75 [IMU] cycles=8500 failed=0 overflow=0 gaps=0
+65.75 [HEALTH] reset=0 raw=21 frames=2577 busHz=400000 recovered=0 maxGap=26 windBlocked=0 tankPet=0
+65.75 [NAME] 0
+65.75 MIC LEVEL -44.2 dBFS, floor -49.9 dBFS
+66.422 Pet=Pikachu act=1 auto=0 cue=0 evo=0 form=0 imu=70 retries=606 heap=24180 time=88364
+66.438 Accel -0.06 0.03 -0.69 checks=195 rejected=0
+66.438 [I2C] reads=9548 wire=122 bad=484 norm=1
+66.438 [IMU] cycles=8567 failed=0 overflow=0 gaps=0
+66.438 [HEALTH] reset=0 raw=21 frames=2592 busHz=400000 recovered=0 maxGap=26 windBlocked=0 tankPet=0
+66.438 [NAME] 0
+66.438 MIC LEVEL -46.9 dBFS, floor -50.0 dBFS
+67.094 Pet=Pikachu act=0 auto=0 cue=0 evo=0 form=0 imu=70 retries=614 heap=24180 time=89033
+67.094 Accel -0.07 0.03 -0.71 checks=195 rejected=0
+67.094 [I2C] reads=9620 wire=126 bad=487 norm=1
+67.094 [IMU] cycles=8632 failed=0 overflow=0 gaps=0
+67.094 [HEALTH] reset=0 raw=21 frames=2606 busHz=400000 recovered=0 maxGap=26 windBlocked=0 tankPet=0
+67.094 [NAME] 0
+67.094 MIC PULSE -51.3 dBFS, floor -50.1 dBFS
+67.75 Pet=Pikachu act=0 auto=0 cue=0 evo=0 form=0 imu=70 retries=617 heap=24180 time=89691
+67.75 Accel -0.05 0.03 -0.69 checks=195 rejected=0
+67.75 [I2C] reads=9688 wire=127 bad=489 norm=1
+67.75 [IMU] cycles=8697 failed=0 overflow=0 gaps=0
+67.75 [HEALTH] reset=0 raw=21 frames=2620 busHz=400000 recovered=0 maxGap=26 windBlocked=0 tankPet=0
+67.75 [NAME] 0
+67.75 MIC PULSE -45.4 dBFS, floor -49.8 dBFS
+68.422 Pet=Pikachu act=0 auto=0 cue=0 evo=0 form=0 imu=70 retries=619 heap=24180 time=90348
+68.422 Accel -0.07 0.03 -0.71 checks=195 rejected=0
+68.422 [I2C] reads=9757 wire=128 bad=491 norm=1
+68.422 [IMU] cycles=8763 failed=0 overflow=0 gaps=0
+68.422 [HEALTH] reset=0 raw=21 frames=2634 busHz=400000 recovered=0 maxGap=26 windBlocked=0 tankPet=0
+68.422 [NAME] 0
+68.422 MIC LEVEL -47.6 dBFS, floor -49.2 dBFS
+69.078 Pet=Pikachu act=1 auto=1 cue=0 evo=0 form=0 imu=70 retries=625 heap=24180 time=91014
+69.078 Accel -0.07 0.04 -0.70 checks=195 rejected=0
+69.078 [I2C] reads=9827 wire=130 bad=494 norm=1
+69.078 [IMU] cycles=8828 failed=0 overflow=0 gaps=0
+69.078 [HEALTH] reset=0 raw=21 frames=2648 busHz=400000 recovered=0 maxGap=26 windBlocked=0 tankPet=0
+69.078 [NAME] 0
+69.078 MIC LEVEL -47.4 dBFS, floor -49.0 dBFS
+69.75 Pet=Pikachu act=1 auto=1 cue=0 evo=0 form=0 imu=70 retries=630 heap=24180 time=91676
+69.75 Accel -0.06 0.03 -0.71 checks=195 rejected=0
+69.75 [I2C] reads=9897 wire=131 bad=498 norm=1
+69.75 [IMU] cycles=8893 failed=0 overflow=0 gaps=0
+69.75 [HEALTH] reset=0 raw=21 frames=2662 busHz=400000 recovered=0 maxGap=26 windBlocked=0 tankPet=0
+69.75 [NAME] 0
+69.75 MIC PULSE -48.8 dBFS, floor -49.4 dBFS
+70.407 Pet=Pikachu act=1 auto=1 cue=0 evo=0 form=0 imu=70 retries=637 heap=24180 time=92339
+70.407 Accel -0.05 0.01 -0.69 checks=195 rejected=0
+70.407 [I2C] reads=9968 wire=134 bad=502 norm=1
+70.407 [IMU] cycles=8957 failed=0 overflow=0 gaps=0
+70.407 [HEALTH] reset=0 raw=21 frames=2676 busHz=400000 recovered=0 maxGap=26 windBlocked=0 tankPet=0
+70.407 [NAME] 0
+70.407 MIC PULSE -51.1 dBFS, floor -49.4 dBFS
+71.063 Pet=Pikachu act=1 auto=1 cue=0 evo=0 form=0 imu=70 retries=639 heap=24180 time=92994
+71.063 Accel -0.07 0.04 -0.70 checks=195 rejected=0
+71.063 [I2C] reads=10035 wire=135 bad=503 norm=1
+71.063 [IMU] cycles=9022 failed=0 overflow=0 gaps=0
+71.063 [HEALTH] reset=0 raw=21 frames=2690 busHz=400000 recovered=0 maxGap=26 windBlocked=0 tankPet=0
+71.063 [NAME] 0
+71.063 MIC LEVEL -51.5 dBFS, floor -49.7 dBFS
+71.735 Pet=Pikachu act=1 auto=1 cue=0 evo=0 form=0 imu=70 retries=639 heap=24180 time=93670
+71.735 Accel -0.06 0.02 -0.70 checks=195 rejected=0
+71.735 [I2C] reads=10104 wire=135 bad=504 norm=1
+71.735 [IMU] cycles=9090 failed=0 overflow=0 gaps=0
+71.735 [HEALTH] reset=0 raw=21 frames=2705 busHz=400000 recovered=0 maxGap=26 windBlocked=0 tankPet=0
+71.735 [NAME] 0
+71.735 MIC LEVEL -48.1 dBFS, floor -49.6 dBFS
+72.063 [VIEW] current=6 saved=6
+72.063 [GUIDE] enabled=1 entryMs=5000 opening=0
+72.063 [TANK] active=0 ready=1 held=0 up=-0.06,0.03,-0.71
+72.422 Pet=Pikachu act=1 auto=1 cue=0 evo=0 form=0 imu=70 retries=647 heap=24180 time=94361
+72.422 Accel -0.05 0.04 -0.70 checks=195 rejected=0
+72.422 [I2C] reads=10178 wire=136 bad=510 norm=1
+72.422 [IMU] cycles=9157 failed=0 overflow=0 gaps=0
+72.422 [HEALTH] reset=0 raw=21 frames=2720 busHz=400000 recovered=0 maxGap=26 windBlocked=0 tankPet=0
+72.422 [NAME] 0
+72.422 MIC LEVEL -51.4 dBFS, floor -50.2 dBFS
+73.078 Pet=Pikachu act=1 auto=1 cue=0 evo=0 form=0 imu=70 retries=655 heap=24180 time=95012
+73.078 Accel -0.05 0.04 -0.71 checks=195 rejected=0
+73.078 [I2C] reads=10249 wire=137 bad=517 norm=1
+73.078 [IMU] cycles=9220 failed=0 overflow=0 gaps=0
+73.078 [HEALTH] reset=0 raw=21 frames=2734 busHz=400000 recovered=0 maxGap=26 windBlocked=0 tankPet=0
+73.078 [NAME] 0
+73.078 MIC PULSE -41.0 dBFS, floor -49.9 dBFS
+73.766 Pet=Pikachu act=1 auto=1 cue=0 evo=0 form=0 imu=70 retries=659 heap=24180 time=95697
+73.766 Accel -0.06 0.02 -0.72 checks=195 rejected=0
+73.766 [I2C] reads=10322 wire=139 bad=520 norm=1
+73.766 [IMU] cycles=9288 failed=0 overflow=0 gaps=0
+73.766 [HEALTH] reset=0 raw=21 frames=2749 busHz=400000 recovered=0 maxGap=26 windBlocked=0 tankPet=0
+73.766 [NAME] 0
+73.766 MIC PULSE -52.5 dBFS, floor -49.9 dBFS
+74.407 [SCENE] Slowpoke disguise=0
+74.453 Pet=Slowpoke act=0 auto=0 cue=0 evo=0 form=0 imu=70 retries=666 heap=24180 time=96391
+74.453 Accel -0.05 0.03 -0.70 checks=195 rejected=0
+74.453 [I2C] reads=10395 wire=140 bad=525 norm=1
+74.453 [IMU] cycles=9355 failed=0 overflow=0 gaps=0
+74.453 [HEALTH] reset=0 raw=21 frames=2764 busHz=400000 recovered=0 maxGap=26 windBlocked=0 tankPet=0
+74.453 [NAME] 1
+74.453 MIC LEVEL -47.5 dBFS, floor -49.9 dBFS
+75.125 Pet=Slowpoke act=0 auto=0 cue=0 evo=0 form=0 imu=70 retries=668 heap=24180 time=97057
+75.125 Accel -0.07 0.01 -0.72 checks=195 rejected=0
+75.125 [I2C] reads=10464 wire=141 bad=527 norm=1
+75.125 [IMU] cycles=9421 failed=0 overflow=0 gaps=0
+75.125 [HEALTH] reset=0 raw=21 frames=2779 busHz=400000 recovered=0 maxGap=26 windBlocked=0 tankPet=0
+75.125 [NAME] 1
+75.125 MIC LEVEL -46.4 dBFS, floor -48.5 dBFS
+75.797 Pet=Slowpoke act=0 auto=0 cue=0 evo=0 form=0 imu=70 retries=680 heap=24180 time=97727
+75.797 Accel -0.05 0.04 -0.72 checks=195 rejected=0
+75.797 [I2C] reads=10539 wire=147 bad=532 norm=1
+75.797 [IMU] cycles=9485 failed=0 overflow=0 gaps=0
+75.797 [HEALTH] reset=0 raw=21 frames=2794 busHz=400000 recovered=0 maxGap=26 windBlocked=0 tankPet=0
+75.797 [NAME] 1
+75.797 MIC LEVEL -48.4 dBFS, floor -49.6 dBFS
+76.453 Pet=Slowpoke act=0 auto=0 cue=0 evo=0 form=0 imu=70 retries=681 heap=24180 time=98387
+76.453 Accel -0.07 0.04 -0.70 checks=195 rejected=0
+76.453 [I2C] reads=10606 wire=147 bad=533 norm=1
+76.453 [IMU] cycles=9551 failed=0 overflow=0 gaps=0
+76.453 [HEALTH] reset=0 raw=21 frames=2809 busHz=400000 recovered=0 maxGap=26 windBlocked=0 tankPet=0
+76.453 [NAME] 1
+76.453 MIC PULSE -40.6 dBFS, floor -49.9 dBFS
+77.125 Pet=Slowpoke act=0 auto=0 cue=0 evo=0 form=0 imu=70 retries=684 heap=24180 time=99056
+77.125 Accel -0.06 0.03 -0.70 checks=195 rejected=0
+77.125 [I2C] reads=10675 wire=147 bad=536 norm=1
+77.125 [IMU] cycles=9617 failed=0 overflow=0 gaps=0
+77.125 [HEALTH] reset=0 raw=21 frames=2824 busHz=400000 recovered=0 maxGap=26 windBlocked=0 tankPet=0
+77.125 [NAME] 1
+77.125 MIC PULSE -46.0 dBFS, floor -49.7 dBFS
+77.782 Pet=Slowpoke act=0 auto=0 cue=0 evo=0 form=0 imu=70 retries=686 heap=24180 time=99713
+77.782 Accel -0.07 0.03 -0.70 checks=195 rejected=0
+77.782 [I2C] reads=10742 wire=148 bad=537 norm=1
+77.782 [IMU] cycles=9682 failed=0 overflow=0 gaps=0
+77.782 [HEALTH] reset=0 raw=21 frames=2839 busHz=400000 recovered=0 maxGap=26 windBlocked=0 tankPet=0
+77.782 [NAME] 1
+77.782 MIC LEVEL -50.5 dBFS, floor -49.6 dBFS
+78.438 Pet=Slowpoke act=6 auto=1 cue=0 evo=0 form=0 imu=70 retries=689 heap=24180 time=100379
+78.438 Accel -0.07 0.02 -0.71 checks=195 rejected=0
+78.438 [I2C] reads=10811 wire=148 bad=540 norm=1
+78.438 [IMU] cycles=9748 failed=0 overflow=0 gaps=0
+78.438 [HEALTH] reset=0 raw=21 frames=2854 busHz=400000 recovered=0 maxGap=26 windBlocked=0 tankPet=0
+78.438 [NAME] 1
+78.438 MIC PULSE -46.6 dBFS, floor -49.6 dBFS
+79.125 Pet=Slowpoke act=6 auto=1 cue=0 evo=0 form=0 imu=70 retries=695 heap=24180 time=101059
+79.125 Accel -0.05 0.03 -0.73 checks=195 rejected=0
+79.125 [I2C] reads=10884 wire=149 bad=545 norm=1
+79.125 [IMU] cycles=9815 failed=0 overflow=0 gaps=0
+79.125 [HEALTH] reset=0 raw=21 frames=2869 busHz=400000 recovered=0 maxGap=26 windBlocked=0 tankPet=0
+79.125 [NAME] 1
+79.125 MIC LEVEL -45.9 dBFS, floor -48.8 dBFS
+79.797 Pet=Slowpoke act=6 auto=1 cue=0 evo=0 form=0 imu=70 retries=697 heap=24180 time=101730
+79.797 Accel -0.07 0.01 -0.71 checks=195 rejected=0
+79.797 [I2C] reads=10952 wire=150 bad=546 norm=1
+79.797 [IMU] cycles=9881 failed=0 overflow=0 gaps=0
+79.797 [HEALTH] reset=0 raw=21 frames=2884 busHz=400000 recovered=0 maxGap=26 windBlocked=0 tankPet=0
+79.797 [NAME] 1
+79.797 MIC LEVEL -46.9 dBFS, floor -50.2 dBFS
+80.016 [VIEW] current=6 saved=6
+80.016 [GUIDE] enabled=1 entryMs=5000 opening=0
+80.016 [TANK] active=0 ready=1 held=0 up=-0.06,0.03,-0.71
+80.469 Pet=Slowpoke act=6 auto=1 cue=0 evo=0 form=0 imu=70 retries=702 heap=24180 time=102406
+80.469 Accel -0.06 0.04 -0.71 checks=196 rejected=0
+80.469 [I2C] reads=11025 wire=152 bad=549 norm=1
+80.469 [IMU] cycles=9947 failed=0 overflow=0 gaps=0
+80.469 [HEALTH] reset=0 raw=21 frames=2899 busHz=400000 recovered=0 maxGap=26 windBlocked=0 tankPet=0
+80.469 [NAME] 1
+80.469 MIC LEVEL -50.0 dBFS, floor -50.1 dBFS
+81.141 Pet=Slowpoke act=6 auto=1 cue=0 evo=0 form=0 imu=70 retries=703 heap=24180 time=103082
+81.141 Accel -0.07 0.04 -0.72 checks=196 rejected=0
+81.141 [I2C] reads=11094 wire=152 bad=550 norm=1
+81.141 [IMU] cycles=10015 failed=0 overflow=0 gaps=0
+81.141 [HEALTH] reset=0 raw=21 frames=2914 busHz=400000 recovered=0 maxGap=26 windBlocked=0 tankPet=0
+81.141 [NAME] 1
+81.141 MIC LEVEL -43.5 dBFS, floor -49.7 dBFS
+81.813 Pet=Slowpoke act=6 auto=1 cue=0 evo=0 form=0 imu=70 retries=706 heap=24180 time=103756
+81.813 Accel -0.06 0.03 -0.71 checks=196 rejected=0
+81.813 [I2C] reads=11163 wire=154 bad=551 norm=1
+81.813 [IMU] cycles=10081 failed=0 overflow=0 gaps=0
+81.813 [HEALTH] reset=0 raw=21 frames=2929 busHz=400000 recovered=0 maxGap=26 windBlocked=0 tankPet=0
+81.813 [NAME] 1
+81.828 MIC LEVEL -51.4 dBFS, floor -50.7 dBFS
+82.5 Pet=Slowpoke act=6 auto=1 cue=0 evo=0 form=0 imu=70 retries=711 heap=24180 time=104433
+82.5 Accel -0.06 0.02 -0.71 checks=196 rejected=0
+82.5 [I2C] reads=11235 wire=154 bad=556 norm=1
+82.5 [IMU] cycles=10148 failed=0 overflow=0 gaps=0
+82.5 [HEALTH] reset=0 raw=21 frames=2944 busHz=400000 recovered=0 maxGap=26 windBlocked=0 tankPet=0
+82.5 [NAME] 1
+82.5 MIC PULSE -40.2 dBFS, floor -49.3 dBFS
+83.188 Pet=Slowpoke act=6 auto=1 cue=0 evo=0 form=0 imu=70 retries=716 heap=24180 time=105123
+83.188 Accel -0.06 0.03 -0.71 checks=196 rejected=0
+83.188 [I2C] reads=11310 wire=157 bad=560 norm=1
+83.188 [IMU] cycles=10216 failed=0 overflow=0 gaps=0
+83.188 [HEALTH] reset=0 raw=21 frames=2959 busHz=400000 recovered=0 maxGap=26 windBlocked=0 tankPet=0
+83.188 [NAME] 1
+83.188 MIC PULSE -51.2 dBFS, floor -50.2 dBFS
+83.875 Pet=Slowpoke act=6 auto=1 cue=0 evo=0 form=0 imu=70 retries=725 heap=24180 time=105811
+83.875 Accel -0.06 0.05 -0.71 checks=196 rejected=0
+83.875 [I2C] reads=11383 wire=157 bad=567 norm=1
+83.875 [IMU] cycles=10282 failed=0 overflow=0 gaps=0
+83.875 [HEALTH] reset=0 raw=21 frames=2974 busHz=400000 recovered=0 maxGap=26 windBlocked=0 tankPet=0
+83.875 [NAME] 1
+83.875 MIC LEVEL -53.8 dBFS, floor -50.2 dBFS
+84.563 [INPUT] gesture=4 pet=Slowpoke
+84.563 Pet=Slowpoke act=9 auto=0 cue=4 evo=1 form=2 imu=70 retries=727 heap=24180 time=106493
+84.563 Accel -0.05 0.04 -0.72 checks=196 rejected=0
+84.563 [I2C] reads=11454 wire=157 bad=569 norm=1
+84.563 [IMU] cycles=10351 failed=0 overflow=0 gaps=0
+84.563 [HEALTH] reset=0 raw=21 frames=2989 busHz=400000 recovered=0 maxGap=26 windBlocked=0 tankPet=0
+84.563 [NAME] 1
+84.563 MIC WIND? -30.4 dBFS, floor -47.2 dBFS
+85.203 Pet=Slowpoke act=9 auto=0 cue=4 evo=1 form=2 imu=70 retries=728 heap=24180 time=107144
+85.219 Accel -0.06 0.03 -0.72 checks=196 rejected=0
+85.219 [I2C] reads=11520 wire=157 bad=571 norm=1
+85.219 [IMU] cycles=10415 failed=0 overflow=0 gaps=0
+85.219 [HEALTH] reset=0 raw=21 frames=3002 busHz=400000 recovered=0 maxGap=26 windBlocked=0 tankPet=0
+85.219 [NAME] 12
+85.219 MIC LEVEL -51.5 dBFS, floor -48.9 dBFS
+85.875 Pet=Slowpoke act=9 auto=0 cue=0 evo=1 form=2 imu=70 retries=741 heap=24180 time=107811
+85.875 Accel -0.06 0.03 -0.69 checks=196 rejected=0
+85.875 [I2C] reads=11596 wire=160 bad=580 norm=1
+85.875 [IMU] cycles=10479 failed=0 overflow=0 gaps=0
+85.875 [HEALTH] reset=0 raw=21 frames=3016 busHz=400000 recovered=0 maxGap=26 windBlocked=0 tankPet=0
+85.875 [NAME] 12
+85.875 MIC LEVEL -48.4 dBFS, floor -50.2 dBFS
+86.532 Pet=Slowpoke act=9 auto=0 cue=0 evo=1 form=2 imu=70 retries=750 heap=24180 time=108466
+86.532 Accel -0.06 0.03 -0.71 checks=196 rejected=0
+86.532 [I2C] reads=11668 wire=161 bad=588 norm=1
+86.532 [IMU] cycles=10542 failed=0 overflow=0 gaps=0
+86.532 [HEALTH] reset=0 raw=21 frames=3030 busHz=400000 recovered=0 maxGap=26 windBlocked=0 tankPet=0
+86.532 [NAME] 12
+86.532 MIC PULSE -48.3 dBFS, floor -49.5 dBFS
+86.969 [INPUT] gesture=1 pet=Slowpoke
+87.203 Pet=Slowpoke act=5 auto=0 cue=1 evo=1 form=2 imu=70 retries=753 heap=24180 time=109137
+87.203 Accel -0.04 0.04 -0.70 checks=201 rejected=0
+87.203 [I2C] reads=11748 wire=163 bad=590 norm=1
+87.203 [IMU] cycles=10608 failed=0 overflow=0 gaps=0
+87.203 [HEALTH] reset=0 raw=21 frames=3044 busHz=400000 recovered=0 maxGap=26 windBlocked=0 tankPet=0
+87.203 [NAME] 12
+87.203 MIC PULSE -48.7 dBFS, floor -49.1 dBFS
+87.875 Pet=Slowpoke act=5 auto=0 cue=1 evo=1 form=2 imu=70 retries=761 heap=24180 time=109806
+87.875 Accel -0.07 0.04 -0.73 checks=201 rejected=0
+87.875 [I2C] reads=11820 wire=164 bad=596 norm=1
+87.875 [IMU] cycles=10673 failed=0 overflow=0 gaps=0
+87.875 [HEALTH] reset=0 raw=21 frames=3058 busHz=400000 recovered=0 maxGap=26 windBlocked=0 tankPet=0
+87.875 [NAME] 12
+87.875 MIC LEVEL -41.8 dBFS, floor -49.5 dBFS
+88.11 [VIEW] current=6 saved=6
+88.11 [GUIDE] enabled=1 entryMs=5000 opening=0
+88.11 [TANK] active=0 ready=1 held=0 up=-0.06,0.03,-0.71
+88.516 Pet=Slowpoke act=5 auto=0 cue=0 evo=1 form=2 imu=70 retries=762 heap=24180 time=110457
+88.516 Accel -0.08 0.04 -0.71 checks=201 rejected=0
+88.516 [I2C] reads=11885 wire=164 bad=597 norm=1
+88.516 [IMU] cycles=10737 failed=0 overflow=0 gaps=0
+88.532 [HEALTH] reset=0 raw=21 frames=3072 busHz=400000 recovered=0 maxGap=26 windBlocked=0 tankPet=0
+88.532 [NAME] 12
+88.532 MIC LEVEL -47.8 dBFS, floor -49.6 dBFS
+89.172 Pet=Slowpoke act=5 auto=0 cue=0 evo=1 form=2 imu=70 retries=769 heap=24180 time=111111
+89.172 Accel -0.07 0.02 -0.70 checks=201 rejected=0
+89.172 [I2C] reads=11956 wire=164 bad=604 norm=1
+89.172 [IMU] cycles=10801 failed=0 overflow=0 gaps=0
+89.172 [HEALTH] reset=0 raw=21 frames=3086 busHz=400000 recovered=0 maxGap=26 windBlocked=0 tankPet=0
+89.172 [NAME] 12
+89.172 MIC PULSE -40.9 dBFS, floor -49.7 dBFS
+89.844 Pet=Slowpoke act=5 auto=0 cue=0 evo=1 form=2 imu=70 retries=774 heap=24180 time=111773
+89.844 Accel -0.05 0.02 -0.71 checks=210 rejected=0
+89.844 [I2C] reads=12043 wire=167 bad=606 norm=1
+89.844 [IMU] cycles=10865 failed=0 overflow=0 gaps=0
+89.844 [HEALTH] reset=0 raw=21 frames=3100 busHz=400000 recovered=0 maxGap=26 windBlocked=0 tankPet=0
+89.844 [NAME] 12
+89.844 MIC LEVEL -48.0 dBFS, floor -48.7 dBFS
+90.5 Pet=Slowpoke act=5 auto=0 cue=0 evo=1 form=2 imu=70 retries=778 heap=24180 time=112433
+90.5 Accel -0.06 0.03 -0.72 checks=211 rejected=0
+90.5 [I2C] reads=12114 wire=167 bad=610 norm=1
+90.5 [IMU] cycles=10930 failed=0 overflow=0 gaps=0
+90.5 [HEALTH] reset=0 raw=21 frames=3114 busHz=400000 recovered=0 maxGap=26 windBlocked=0 tankPet=0
+90.5 [NAME] 12
+90.5 MIC LEVEL -52.1 dBFS, floor -49.8 dBFS
+91.172 Pet=Slowpoke act=5 auto=0 cue=0 evo=1 form=2 imu=70 retries=788 heap=24180 time=113115
+91.172 Accel -0.06 0.02 -0.71 checks=221 rejected=0
+91.188 [I2C] reads=12207 wire=167 bad=620 norm=1
+91.188 [IMU] cycles=10994 failed=0 overflow=0 gaps=0
+91.188 [HEALTH] reset=0 raw=21 frames=3128 busHz=400000 recovered=0 maxGap=26 windBlocked=0 tankPet=0
+91.188 [NAME] 12
+91.188 MIC PULSE -48.9 dBFS, floor -49.6 dBFS
+91.328 [INPUT] gesture=1 pet=Slowpoke
+91.86 Pet=Slowpoke act=5 auto=0 cue=1 evo=1 form=2 imu=70 retries=794 heap=24180 time=113786
+91.86 Accel -0.08 0.02 -0.69 checks=222 rejected=0
+91.86 [I2C] reads=12283 wire=169 bad=624 norm=1
+91.86 [IMU] cycles=11060 failed=0 overflow=0 gaps=0
+91.86 [HEALTH] reset=0 raw=21 frames=3142 busHz=400000 recovered=0 maxGap=26 windBlocked=0 tankPet=0
+91.86 [NAME] 12
+91.86 MIC PULSE -26.9 dBFS, floor -49.7 dBFS
+92.0 [INPUT] gesture=3 pet=Slowpoke
+92.532 Pet=Slowpoke act=8 auto=0 cue=3 evo=1 form=2 imu=70 retries=796 heap=24180 time=114460
+92.532 Accel -0.07 0.03 -0.71 checks=225 rejected=0
+92.532 [I2C] reads=12355 wire=169 bad=626 norm=1
+92.532 [IMU] cycles=11126 failed=0 overflow=0 gaps=0
+92.532 [HEALTH] reset=0 raw=21 frames=3156 busHz=400000 recovered=0 maxGap=26 windBlocked=0 tankPet=0
+92.532 [NAME] 12
+92.532 MIC PULSE -42.7 dBFS, floor -48.8 dBFS
+93.203 Pet=Slowpoke act=8 auto=0 cue=3 evo=1 form=2 imu=70 retries=802 heap=24180 time=115143
+93.203 Accel -0.06 0.03 -0.71 checks=225 rejected=0
+93.203 [I2C] reads=12428 wire=171 bad=630 norm=1
+93.219 [IMU] cycles=11193 failed=0 overflow=0 gaps=0
+93.219 [HEALTH] reset=0 raw=21 frames=3170 busHz=400000 recovered=0 maxGap=26 windBlocked=0 tankPet=0
+93.219 [NAME] 12
+93.219 MIC PULSE -43.3 dBFS, floor -49.2 dBFS
+93.703 [INPUT] gesture=1 pet=Slowpoke
+93.891 Pet=Slowpoke act=5 auto=0 cue=1 evo=1 form=2 imu=70 retries=810 heap=24180 time=115825
+93.891 Accel -0.07 0.03 -0.71 checks=232 rejected=0
+93.891 [I2C] reads=12514 wire=172 bad=637 norm=1
+93.891 [IMU] cycles=11258 failed=0 overflow=0 gaps=0
+93.891 [HEALTH] reset=0 raw=21 frames=3184 busHz=400000 recovered=0 maxGap=26 windBlocked=0 tankPet=0
+93.891 [NAME] 12
+93.891 MIC LEVEL -43.3 dBFS, floor -47.7 dBFS
+94.547 Pet=Slowpoke act=5 auto=0 cue=1 evo=1 form=2 imu=70 retries=811 heap=24180 time=116482
+94.547 Accel -0.06 0.03 -0.69 checks=232 rejected=0
+94.547 [I2C] reads=12582 wire=172 bad=639 norm=1
+94.547 [IMU] cycles=11324 failed=0 overflow=0 gaps=0
+94.547 [HEALTH] reset=0 raw=21 frames=3198 busHz=400000 recovered=0 maxGap=26 windBlocked=0 tankPet=0
+94.547 [NAME] 12
+94.547 MIC LEVEL -42.4 dBFS, floor -49.1 dBFS
+95.203 Pet=Slowpoke act=5 auto=0 cue=0 evo=1 form=2 imu=70 retries=816 heap=24180 time=117145
+95.203 Accel -0.06 0.02 -0.71 checks=232 rejected=0
+95.203 [I2C] reads=12651 wire=172 bad=643 norm=1
+95.203 [IMU] cycles=11389 failed=0 overflow=0 gaps=0
+95.219 [HEALTH] reset=0 raw=21 frames=3212 busHz=400000 recovered=0 maxGap=26 windBlocked=0 tankPet=0
+95.219 [NAME] 12
+95.219 MIC PULSE -41.6 dBFS, floor -49.5 dBFS
+95.891 Pet=Slowpoke act=5 auto=0 cue=0 evo=1 form=2 imu=70 retries=818 heap=24180 time=117833
+95.907 Accel -0.06 0.03 -0.71 checks=232 rejected=0
+95.907 [I2C] reads=12722 wire=172 bad=646 norm=1
+95.907 [IMU] cycles=11457 failed=0 overflow=0 gaps=0
+95.907 [HEALTH] reset=0 raw=21 frames=3227 busHz=400000 recovered=0 maxGap=26 windBlocked=0 tankPet=0
+95.907 [NAME] 12
+95.907 MIC PULSE -50.4 dBFS, floor -49.8 dBFS
+96.032 [VIEW] current=6 saved=6
+96.032 [GUIDE] enabled=1 entryMs=5000 opening=0
+96.032 [TANK] active=0 ready=1 held=0 up=-0.06,0.03,-0.71
+96.547 Pet=Slowpoke act=5 auto=0 cue=0 evo=1 form=2 imu=70 retries=823 heap=24180 time=118483
+96.547 Accel -0.06 0.03 -0.72 checks=232 rejected=0
+96.547 [I2C] reads=12789 wire=173 bad=649 norm=1
+96.547 [IMU] cycles=11520 failed=0 overflow=0 gaps=0
+96.547 [HEALTH] reset=0 raw=21 frames=3241 busHz=400000 recovered=0 maxGap=26 windBlocked=0 tankPet=0
+96.547 [NAME] 12
+96.547 MIC PULSE -42.5 dBFS, floor -49.7 dBFS
+97.203 Pet=Slowpoke act=5 auto=0 cue=0 evo=1 form=2 imu=70 retries=826 heap=24180 time=119133
+97.203 Accel -0.05 0.04 -0.70 checks=232 rejected=0
+97.203 [I2C] reads=12856 wire=175 bad=650 norm=1
+97.203 [IMU] cycles=11584 failed=0 overflow=0 gaps=0
+97.203 [HEALTH] reset=0 raw=21 frames=3255 busHz=400000 recovered=0 maxGap=26 windBlocked=0 tankPet=0
+97.203 [NAME] 12
+97.203 MIC PULSE -47.7 dBFS, floor -49.7 dBFS
+97.86 Pet=Slowpoke act=5 auto=0 cue=0 evo=1 form=2 imu=70 retries=831 heap=24180 time=119789
+97.86 Accel -0.07 0.02 -0.72 checks=232 rejected=0
+97.86 [I2C] reads=12926 wire=176 bad=655 norm=1
+97.86 [IMU] cycles=11648 failed=0 overflow=0 gaps=0
+97.86 [HEALTH] reset=0 raw=21 frames=3269 busHz=400000 recovered=0 maxGap=26 windBlocked=0 tankPet=0
+97.86 [NAME] 12
+97.86 MIC LEVEL -49.4 dBFS, floor -50.4 dBFS
+98.547 Pet=Slowpoke act=0 auto=0 cue=0 evo=1 form=2 imu=70 retries=835 heap=24180 time=120482
+98.547 Accel -0.06 0.02 -0.71 checks=232 rejected=0
+98.547 [I2C] reads=12997 wire=176 bad=658 norm=1
+98.547 [IMU] cycles=11716 failed=0 overflow=0 gaps=0
+98.547 [HEALTH] reset=0 raw=21 frames=3284 busHz=400000 recovered=0 maxGap=26 windBlocked=0 tankPet=0
+98.547 [NAME] 12
+98.547 MIC PULSE -42.0 dBFS, floor -50.9 dBFS
+99.219 Pet=Slowpoke act=0 auto=0 cue=0 evo=1 form=2 imu=70 retries=839 heap=24180 time=121159
+99.219 Accel -0.06 0.04 -0.72 checks=232 rejected=0
+99.235 [I2C] reads=13069 wire=177 bad=662 norm=1
+99.235 [IMU] cycles=11783 failed=0 overflow=0 gaps=0
+99.235 [HEALTH] reset=0 raw=21 frames=3298 busHz=400000 recovered=0 maxGap=26 windBlocked=0 tankPet=0
+99.235 [NAME] 1
+99.235 MIC LEVEL -43.4 dBFS, floor -50.4 dBFS
+99.907 Pet=Slowpoke act=0 auto=0 cue=0 evo=0 form=2 imu=70 retries=844 heap=24180 time=121838
+99.907 Accel -0.07 0.04 -0.72 checks=232 rejected=0
+99.907 [I2C] reads=13140 wire=178 bad=665 norm=1
+99.907 [IMU] cycles=11850 failed=0 overflow=0 gaps=0
+99.907 [HEALTH] reset=0 raw=21 frames=3313 busHz=400000 recovered=0 maxGap=26 windBlocked=0 tankPet=0
+99.907 [NAME] 1
+99.907 MIC LEVEL -50.6 dBFS, floor -50.6 dBFS
+100.563 Pet=Slowpoke act=0 auto=0 cue=0 evo=0 form=2 imu=70 retries=846 heap=24180 time=122498
+100.563 Accel -0.07 0.05 -0.72 checks=232 rejected=0
+100.563 [I2C] reads=13207 wire=178 bad=667 norm=1
+100.563 [IMU] cycles=11915 failed=0 overflow=0 gaps=0
+100.563 [HEALTH] reset=0 raw=21 frames=3328 busHz=400000 recovered=0 maxGap=26 windBlocked=0 tankPet=0
+100.563 [NAME] 1
+100.563 MIC PULSE -47.3 dBFS, floor -50.5 dBFS
+101.219 Pet=Slowpoke act=5 auto=1 cue=0 evo=0 form=2 imu=70 retries=848 heap=24180 time=123160
+101.219 Accel -0.07 0.04 -0.71 checks=232 rejected=0
+101.219 [I2C] reads=13276 wire=178 bad=670 norm=1
+101.219 [IMU] cycles=11981 failed=0 overflow=0 gaps=0
+101.219 [HEALTH] reset=0 raw=21 frames=3343 busHz=400000 recovered=0 maxGap=26 windBlocked=0 tankPet=0
+101.219 [NAME] 1
+101.219 MIC LEVEL -47.7 dBFS, floor -50.2 dBFS
+101.891 Pet=Slowpoke act=5 auto=1 cue=0 evo=0 form=2 imu=70 retries=853 heap=24180 time=123832
+101.891 Accel -0.07 0.03 -0.71 checks=232 rejected=0
+101.891 [I2C] reads=13347 wire=179 bad=674 norm=1
+101.891 [IMU] cycles=12047 failed=0 overflow=0 gaps=0
+101.891 [HEALTH] reset=0 raw=21 frames=3358 busHz=400000 recovered=0 maxGap=26 windBlocked=0 tankPet=0
+101.891 [NAME] 1
+101.891 MIC LEVEL -47.6 dBFS, floor -50.0 dBFS
+102.563 Pet=Slowpoke act=5 auto=1 cue=0 evo=0 form=2 imu=70 retries=859 heap=24180 time=124498
+102.563 Accel -0.06 0.02 -0.71 checks=232 rejected=0
+102.563 [I2C] reads=13417 wire=179 bad=679 norm=1
+102.563 [IMU] cycles=12112 failed=0 overflow=0 gaps=0
+102.563 [HEALTH] reset=0 raw=21 frames=3373 busHz=400000 recovered=0 maxGap=26 windBlocked=0 tankPet=0
+102.563 [NAME] 1
+102.563 MIC PULSE -45.9 dBFS, floor -50.1 dBFS
+103.219 Pet=Slowpoke act=5 auto=1 cue=0 evo=0 form=2 imu=70 retries=862 heap=24180 time=125164
+103.235 Accel -0.06 0.02 -0.71 checks=232 rejected=0
+103.235 [I2C] reads=13486 wire=179 bad=682 norm=1
+103.235 [IMU] cycles=12178 failed=0 overflow=0 gaps=0
+103.235 [HEALTH] reset=0 raw=21 frames=3388 busHz=400000 recovered=0 maxGap=26 windBlocked=0 tankPet=0
+103.235 [NAME] 1
+103.235 MIC LEVEL -52.3 dBFS, floor -50.3 dBFS
+103.907 Pet=Slowpoke act=5 auto=1 cue=0 evo=0 form=2 imu=70 retries=869 heap=24180 time=125843
+103.907 Accel -0.07 0.03 -0.72 checks=232 rejected=0
+103.907 [I2C] reads=13560 wire=181 bad=687 norm=1
+103.907 [IMU] cycles=12245 failed=0 overflow=0 gaps=0
+103.907 [HEALTH] reset=0 raw=21 frames=3403 busHz=400000 recovered=0 maxGap=26 windBlocked=0 tankPet=0
+103.907 [NAME] 1
+103.907 MIC PULSE -42.5 dBFS, floor -50.7 dBFS
+104.063 [VIEW] current=6 saved=6
+104.063 [GUIDE] enabled=1 entryMs=5000 opening=0
+104.063 [TANK] active=0 ready=1 held=0 up=-0.06,0.03,-0.71
+104.594 Pet=Slowpoke act=5 auto=1 cue=0 evo=0 form=2 imu=70 retries=878 heap=24180 time=126527
+104.594 Accel 0.04 0.01 -0.72 checks=262 rejected=0
+104.594 [I2C] reads=13690 wire=182 bad=695 norm=1
+104.594 [IMU] cycles=12306 failed=0 overflow=0 gaps=0
+104.594 [HEALTH] reset=0 raw=21 frames=3417 busHz=400000 recovered=0 maxGap=26 windBlocked=0 tankPet=0
+104.594 [NAME] 1
+104.594 MIC PULSE -25.0 dBFS, floor -45.3 dBFS
+105.282 Pet=Slowpoke act=5 auto=1 cue=0 evo=0 form=2 imu=70 retries=886 heap=24180 time=127208
+105.282 Accel 0.06 0.04 -0.75 checks=293 rejected=0
+105.282 [I2C] reads=13823 wire=186 bad=700 norm=1
+105.282 [IMU] cycles=12369 failed=0 overflow=0 gaps=0
+105.282 [HEALTH] reset=0 raw=21 frames=3431 busHz=400000 recovered=0 maxGap=26 windBlocked=0 tankPet=0
+105.282 [NAME] 1
+105.282 MIC PULSE -24.5 dBFS, floor -41.2 dBFS
+105.969 Pet=Slowpoke act=0 auto=1 cue=0 evo=0 form=2 imu=70 retries=895 heap=24180 time=127903
+105.969 Accel -0.48 0.05 -0.67 checks=333 rejected=0
+105.969 [I2C] reads=13964 wire=187 bad=707 norm=1
+105.969 [IMU] cycles=12430 failed=0 overflow=0 gaps=0
+105.969 [HEALTH] reset=0 raw=21 frames=3445 busHz=400000 recovered=0 maxGap=26 windBlocked=0 tankPet=0
+105.969 [NAME] 1
+105.969 MIC PULSE -33.8 dBFS, floor -38.1 dBFS
+106.657 Pet=Slowpoke act=0 auto=1 cue=0 evo=0 form=2 imu=70 retries=904 heap=24180 time=128586
+106.657 Accel -0.09 0.01 -0.72 checks=367 rejected=0
+106.657 [I2C] reads=14103 wire=187 bad=716 norm=1
+106.657 [IMU] cycles=12491 failed=0 overflow=0 gaps=0
+106.657 [HEALTH] reset=0 raw=21 frames=3459 busHz=400000 recovered=0 maxGap=26 windBlocked=0 tankPet=0
+106.657 [NAME] 1
+106.657 MIC PULSE -24.9 dBFS, floor -36.2 dBFS
+107.328 Pet=Slowpoke act=0 auto=1 cue=0 evo=0 form=2 imu=70 retries=912 heap=24180 time=129268
+107.328 Accel 0.14 0.03 -0.72 checks=401 rejected=0
+107.328 [I2C] reads=14235 wire=190 bad=721 norm=1
+107.328 [IMU] cycles=12553 failed=0 overflow=0 gaps=0
+107.328 [HEALTH] reset=0 raw=21 frames=3473 busHz=400000 recovered=0 maxGap=26 windBlocked=0 tankPet=0
+107.328 [NAME] 1
+107.328 MIC PULSE -39.5 dBFS, floor -35.4 dBFS
+107.985 Pet=Slowpoke act=0 auto=1 cue=0 evo=0 form=2 imu=70 retries=919 heap=24180 time=129926
+107.985 Accel -0.21 0.05 -0.68 checks=420 rejected=0
+107.985 [I2C] reads=14339 wire=191 bad=727 norm=1
+107.985 [IMU] cycles=12614 failed=0 overflow=0 gaps=0
+107.985 [HEALTH] reset=0 raw=21 frames=3487 busHz=400000 recovered=0 maxGap=26 windBlocked=0 tankPet=0
+107.985 [NAME] 1
+107.985 MIC PULSE -26.3 dBFS, floor -35.3 dBFS
+108.641 Pet=Slowpoke act=0 auto=1 cue=0 evo=0 form=2 imu=70 retries=924 heap=24180 time=130578
+108.641 Accel 0.15 -0.03 -0.74 checks=439 rejected=0
+108.641 [I2C] reads=14441 wire=194 bad=729 norm=1
+108.641 [IMU] cycles=12676 failed=0 overflow=0 gaps=0
+108.641 [HEALTH] reset=0 raw=21 frames=3501 busHz=400000 recovered=0 maxGap=26 windBlocked=0 tankPet=0
+108.641 [NAME] 1
+108.641 MIC PULSE -26.3 dBFS, floor -35.4 dBFS
+108.938 [GUIDE] open=1 elapsed=5000 tank=0 scene=1
+109.016 [GUIDE] LCD ready
+109.016 [GUIDE] ready=0
+109.61 [GUIDE] ready=1

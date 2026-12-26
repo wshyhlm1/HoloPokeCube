@@ -1,0 +1,966 @@
+0.02 [VIEW] current=6 saved=6
+0.02 [GUIDE] enabled=1 entryMs=5000 opening=0
+0.02 [TANK] active=1 ready=1 held=0 up=-0.05,0.02,-0.68
+0.19 Pet=Aquarium act=0 auto=0 cue=0 evo=0 form=2 imu=70 retries=297 heap=24512 time=51451
+0.19 Accel -0.06 0.03 -0.68 checks=175 rejected=4
+0.19 [I2C] reads=4852 wire=65 bad=230 norm=2
+0.19 [IMU] cycles=4213 failed=0 overflow=0 gaps=1
+0.19 [REEF] 1
+0.19 MIC PULSE -51.1 dBFS, floor -51.2 dBFS
+0.86 Pet=Aquarium act=0 auto=0 cue=0 evo=0 form=2 imu=70 retries=299 heap=24512 time=52115
+0.86 Accel -0.05 0.02 -0.68 checks=175 rejected=4
+0.86 [I2C] reads=4911 wire=65 bad=232 norm=2
+0.86 [IMU] cycles=4270 failed=0 overflow=0 gaps=1
+0.86 [REEF] 1
+0.86 MIC LEVEL -49.3 dBFS, floor -51.0 dBFS
+1.52 Pet=Aquarium act=0 auto=0 cue=0 evo=0 form=2 imu=70 retries=302 heap=24512 time=52772
+1.52 Accel -0.05 0.04 -0.67 checks=175 rejected=4
+1.52 [I2C] reads=4969 wire=65 bad=235 norm=2
+1.52 [IMU] cycles=4325 failed=0 overflow=0 gaps=1
+1.52 [REEF] 1
+1.52 MIC PULSE -44.8 dBFS, floor -51.4 dBFS
+2.17 Pet=Aquarium act=0 auto=0 cue=0 evo=0 form=2 imu=70 retries=307 heap=24512 time=53423
+2.17 Accel -0.05 0.02 -0.67 checks=175 rejected=4
+2.17 [I2C] reads=5029 wire=67 bad=238 norm=2
+2.17 [IMU] cycles=4380 failed=0 overflow=0 gaps=1
+2.17 [REEF] 1
+2.17 MIC LEVEL -52.6 dBFS, floor -51.2 dBFS
+2.84 Pet=Aquarium act=0 auto=0 cue=0 evo=0 form=2 imu=70 retries=309 heap=24512 time=54096
+2.84 Accel -0.05 0.01 -0.67 checks=175 rejected=4
+2.84 [I2C] reads=5089 wire=68 bad=239 norm=2
+2.84 [IMU] cycles=4438 failed=0 overflow=0 gaps=1
+2.84 [REEF] 1
+2.84 MIC PULSE -41.5 dBFS, floor -50.4 dBFS
+3.06 [VIEW] current=6 saved=6
+3.06 [GUIDE] enabled=1 entryMs=5000 opening=0
+3.06 [TANK] active=1 ready=1 held=0 up=-0.05,0.02,-0.68
+3.5 Pet=Aquarium act=0 auto=0 cue=0 evo=0 form=2 imu=70 retries=313 heap=24512 time=54754
+3.5 Accel -0.04 0.02 -0.69 checks=175 rejected=4
+3.5 [I2C] reads=5148 wire=69 bad=242 norm=2
+3.5 [IMU] cycles=4493 failed=0 overflow=0 gaps=1
+3.5 [REEF] 1
+3.5 MIC LEVEL -44.5 dBFS, floor -49.8 dBFS
+4.16 Pet=Aquarium act=0 auto=0 cue=0 evo=0 form=2 imu=70 retries=322 heap=24512 time=55416
+4.16 Accel -0.05 0.02 -0.68 checks=175 rejected=4
+4.16 [I2C] reads=5212 wire=69 bad=252 norm=2
+4.16 [IMU] cycles=4547 failed=0 overflow=0 gaps=1
+4.16 [REEF] 1
+4.16 MIC PULSE -46.9 dBFS, floor -52.1 dBFS
+4.83 Pet=Aquarium act=0 auto=0 cue=0 evo=0 form=2 imu=70 retries=328 heap=24512 time=56091
+4.83 Accel -0.05 0.02 -0.68 checks=175 rejected=4
+4.83 [I2C] reads=5274 wire=70 bad=256 norm=2
+4.83 [IMU] cycles=4604 failed=0 overflow=0 gaps=1
+4.84 [REEF] 1
+4.84 MIC LEVEL -53.4 dBFS, floor -52.7 dBFS
+5.52 Pet=Aquarium act=0 auto=0 cue=0 evo=0 form=2 imu=70 retries=329 heap=24512 time=56768
+5.52 Accel -0.06 0.03 -0.68 checks=175 rejected=4
+5.52 [I2C] reads=5332 wire=71 bad=256 norm=2
+5.52 [IMU] cycles=4661 failed=0 overflow=0 gaps=1
+5.52 [REEF] 1
+5.52 MIC LEVEL -52.6 dBFS, floor -52.4 dBFS
+6.12 [VIEW] current=6 saved=6
+6.12 [GUIDE] enabled=1 entryMs=5000 opening=0
+6.12 [TANK] active=1 ready=1 held=0 up=-0.05,0.02,-0.68
+6.19 Pet=Aquarium act=0 auto=0 cue=0 evo=0 form=2 imu=70 retries=330 heap=24512 time=57442
+6.19 Accel -0.06 0.03 -0.69 checks=175 rejected=4
+6.19 [I2C] reads=5391 wire=72 bad=256 norm=2
+6.19 [IMU] cycles=4719 failed=0 overflow=0 gaps=1
+6.19 [REEF] 1
+6.19 MIC PULSE -46.1 dBFS, floor -52.0 dBFS
+6.86 Pet=Aquarium act=0 auto=0 cue=0 evo=0 form=2 imu=70 retries=331 heap=24512 time=58117
+6.86 Accel -0.05 0.01 -0.68 checks=175 rejected=4
+6.86 [I2C] reads=5450 wire=72 bad=257 norm=2
+6.86 [IMU] cycles=4777 failed=0 overflow=0 gaps=1
+6.86 [REEF] 1
+6.86 MIC LEVEL -52.1 dBFS, floor -51.7 dBFS
+7.52 Pet=Aquarium act=0 auto=0 cue=0 evo=0 form=2 imu=70 retries=336 heap=24512 time=58769
+7.52 Accel -0.05 0.03 -0.68 checks=175 rejected=4
+7.52 [I2C] reads=5509 wire=73 bad=261 norm=2
+7.52 [IMU] cycles=4831 failed=0 overflow=0 gaps=1
+7.52 [REEF] 1
+7.52 MIC LEVEL -49.5 dBFS, floor -52.3 dBFS
+8.19 Pet=Aquarium act=0 auto=0 cue=0 evo=0 form=2 imu=70 retries=339 heap=24512 time=59445
+8.19 Accel -0.05 0.03 -0.68 checks=175 rejected=4
+8.19 [I2C] reads=5570 wire=74 bad=263 norm=2
+8.19 [IMU] cycles=4889 failed=0 overflow=0 gaps=1
+8.19 [REEF] 1
+8.19 MIC LEVEL -48.0 dBFS, floor -51.7 dBFS
+8.84 Pet=Aquarium act=0 auto=0 cue=0 evo=0 form=2 imu=70 retries=342 heap=24512 time=60104
+8.84 Accel -0.05 0.00 -0.68 checks=175 rejected=4
+8.84 [I2C] reads=5629 wire=75 bad=266 norm=2
+8.84 [IMU] cycles=4944 failed=0 overflow=0 gaps=1
+8.84 [REEF] 1
+8.84 MIC PULSE -52.2 dBFS, floor -50.9 dBFS
+9.27 [VIEW] current=6 saved=6
+9.27 [GUIDE] enabled=1 entryMs=5000 opening=0
+9.27 [TANK] active=1 ready=1 held=0 up=-0.05,0.02,-0.68
+9.5 Pet=Aquarium act=0 auto=0 cue=0 evo=0 form=2 imu=70 retries=347 heap=24512 time=60758
+9.5 Accel -0.04 0.03 -0.68 checks=175 rejected=4
+9.5 [I2C] reads=5688 wire=76 bad=269 norm=2
+9.5 [IMU] cycles=4999 failed=0 overflow=0 gaps=1
+9.5 [REEF] 1
+9.5 MIC LEVEL -47.4 dBFS, floor -51.6 dBFS
+10.17 Pet=Aquarium act=0 auto=0 cue=0 evo=0 form=2 imu=70 retries=350 heap=24512 time=61420
+10.17 Accel -0.06 0.03 -0.67 checks=175 rejected=4
+10.17 [I2C] reads=5749 wire=76 bad=274 norm=2
+10.17 [IMU] cycles=5055 failed=0 overflow=0 gaps=1
+10.17 [REEF] 1
+10.17 MIC PULSE -51.1 dBFS, floor -52.0 dBFS
+10.83 Pet=Aquarium act=0 auto=0 cue=0 evo=0 form=2 imu=70 retries=360 heap=24512 time=62087
+10.83 Accel -0.06 0.02 -0.69 checks=175 rejected=4
+10.83 [I2C] reads=5812 wire=78 bad=280 norm=2
+10.83 [IMU] cycles=5110 failed=0 overflow=0 gaps=1
+10.83 [REEF] 1
+10.83 MIC LEVEL -47.2 dBFS, floor -52.4 dBFS
+11.48 Pet=Aquarium act=0 auto=0 cue=0 evo=0 form=2 imu=70 retries=364 heap=24512 time=62748
+11.48 Accel -0.05 0.00 -0.68 checks=175 rejected=4
+11.48 [I2C] reads=5871 wire=80 bad=282 norm=2
+11.48 [IMU] cycles=5165 failed=0 overflow=0 gaps=1
+11.48 [REEF] 1
+11.48 MIC PULSE -39.8 dBFS, floor -50.6 dBFS
+12.16 Pet=Aquarium act=0 auto=0 cue=0 evo=0 form=2 imu=70 retries=369 heap=24512 time=63409
+12.16 Accel -0.05 0.02 -0.68 checks=175 rejected=4
+12.16 [I2C] reads=5932 wire=80 bad=287 norm=2
+12.16 [IMU] cycles=5221 failed=0 overflow=0 gaps=1
+12.16 [REEF] 1
+12.16 MIC PULSE -49.6 dBFS, floor -51.0 dBFS
+12.38 [VIEW] current=6 saved=6
+12.38 [GUIDE] enabled=1 entryMs=5000 opening=0
+12.38 [TANK] active=1 ready=1 held=0 up=-0.05,0.02,-0.68
+12.83 Pet=Aquarium act=0 auto=0 cue=0 evo=0 form=2 imu=70 retries=374 heap=24512 time=64086
+12.83 Accel -0.05 0.01 -0.67 checks=175 rejected=4
+12.83 [I2C] reads=5995 wire=80 bad=293 norm=2
+12.83 [IMU] cycles=5278 failed=0 overflow=0 gaps=1
+12.83 [REEF] 1
+12.83 MIC PULSE -45.5 dBFS, floor -50.7 dBFS
+13.5 Pet=Aquarium act=0 auto=0 cue=0 evo=0 form=2 imu=70 retries=380 heap=24512 time=64756
+13.5 Accel -0.05 0.02 -0.67 checks=175 rejected=4
+13.5 [I2C] reads=6056 wire=81 bad=297 norm=2
+13.5 [IMU] cycles=5334 failed=0 overflow=0 gaps=1
+13.5 [REEF] 1
+13.5 MIC PULSE -48.6 dBFS, floor -51.0 dBFS
+14.16 Pet=Aquarium act=0 auto=0 cue=0 evo=0 form=2 imu=70 retries=381 heap=24512 time=65416
+14.16 Accel -0.05 0.02 -0.68 checks=175 rejected=4
+14.16 [I2C] reads=6113 wire=81 bad=298 norm=2
+14.16 [IMU] cycles=5390 failed=0 overflow=0 gaps=1
+14.16 [REEF] 2
+14.16 MIC PULSE -48.8 dBFS, floor -50.7 dBFS
+14.81 Pet=Aquarium act=0 auto=0 cue=0 evo=0 form=2 imu=70 retries=384 heap=24512 time=66071
+14.81 Accel -0.05 0.02 -0.67 checks=175 rejected=4
+14.81 [I2C] reads=6171 wire=82 bad=300 norm=2
+14.81 [IMU] cycles=5445 failed=0 overflow=0 gaps=1
+14.81 [REEF] 2
+14.81 MIC PULSE -47.2 dBFS, floor -50.8 dBFS
+15.44 [VIEW] current=6 saved=6
+15.44 [GUIDE] enabled=1 entryMs=5000 opening=0
+15.44 [TANK] active=1 ready=1 held=0 up=-0.05,0.02,-0.68
+15.47 Pet=Aquarium act=0 auto=0 cue=0 evo=0 form=2 imu=70 retries=388 heap=24512 time=66724
+15.47 Accel -0.05 0.02 -0.68 checks=175 rejected=4
+15.47 [I2C] reads=6230 wire=84 bad=302 norm=2
+15.47 [IMU] cycles=5500 failed=0 overflow=0 gaps=1
+15.47 [REEF] 2
+15.47 MIC LEVEL -50.8 dBFS, floor -51.5 dBFS
+16.14 Pet=Aquarium act=0 auto=0 cue=0 evo=0 form=2 imu=70 retries=397 heap=24512 time=67389
+16.14 Accel -0.06 0.03 -0.68 checks=175 rejected=4
+16.14 [I2C] reads=6294 wire=87 bad=308 norm=2
+16.14 [IMU] cycles=5555 failed=0 overflow=0 gaps=1
+16.14 [REEF] 2
+16.14 MIC PULSE -43.4 dBFS, floor -51.3 dBFS
+16.78 Pet=Aquarium act=0 auto=0 cue=0 evo=0 form=2 imu=70 retries=402 heap=24512 time=68040
+16.78 Accel -0.05 0.03 -0.67 checks=175 rejected=4
+16.78 [I2C] reads=6354 wire=89 bad=311 norm=2
+16.78 [IMU] cycles=5610 failed=0 overflow=0 gaps=1
+16.78 [REEF] 2
+16.78 MIC LEVEL -44.2 dBFS, floor -51.1 dBFS
+17.44 Pet=Aquarium act=0 auto=0 cue=0 evo=0 form=2 imu=70 retries=404 heap=24512 time=68698
+17.44 Accel -0.04 0.03 -0.68 checks=175 rejected=4
+17.44 [I2C] reads=6412 wire=89 bad=313 norm=2
+17.44 [IMU] cycles=5666 failed=0 overflow=0 gaps=1
+17.44 [REEF] 2
+17.44 MIC PULSE -43.1 dBFS, floor -51.0 dBFS
+18.11 Pet=Aquarium act=0 auto=0 cue=0 evo=0 form=2 imu=70 retries=412 heap=24512 time=69366
+18.11 Accel -0.06 0.01 -0.67 checks=175 rejected=4
+18.11 [I2C] reads=6476 wire=89 bad=322 norm=2
+18.11 [IMU] cycles=5721 failed=0 overflow=0 gaps=1
+18.11 [REEF] 2
+18.11 MIC PULSE -52.6 dBFS, floor -50.7 dBFS
+18.55 [VIEW] current=6 saved=6
+18.55 [GUIDE] enabled=1 entryMs=5000 opening=0
+18.55 [TANK] active=1 ready=1 held=0 up=-0.05,0.02,-0.68
+18.78 Pet=Aquarium act=0 auto=0 cue=0 evo=0 form=2 imu=70 retries=420 heap=24512 time=70031
+18.78 Accel -0.06 0.01 -0.67 checks=175 rejected=4
+18.78 [I2C] reads=6538 wire=91 bad=327 norm=2
+18.78 [IMU] cycles=5776 failed=0 overflow=0 gaps=1
+18.78 [REEF] 2
+18.78 MIC PULSE -49.5 dBFS, floor -49.3 dBFS
+19.44 Pet=Aquarium act=0 auto=0 cue=0 evo=0 form=2 imu=70 retries=424 heap=24512 time=70696
+19.44 Accel -0.05 0.02 -0.68 checks=175 rejected=4
+19.44 [I2C] reads=6599 wire=92 bad=330 norm=2
+19.44 [IMU] cycles=5833 failed=0 overflow=0 gaps=1
+19.44 [REEF] 2
+19.44 MIC LEVEL -47.6 dBFS, floor -51.0 dBFS
+20.11 Pet=Aquarium act=0 auto=0 cue=0 evo=0 form=2 imu=70 retries=426 heap=24512 time=71364
+20.11 Accel -0.04 0.01 -0.68 checks=175 rejected=4
+20.11 [I2C] reads=6658 wire=93 bad=331 norm=2
+20.11 [IMU] cycles=5890 failed=0 overflow=0 gaps=1
+20.11 [REEF] 2
+20.11 MIC PULSE -39.8 dBFS, floor -50.1 dBFS
+20.78 Pet=Aquarium act=0 auto=0 cue=0 evo=0 form=2 imu=70 retries=429 heap=24512 time=72038
+20.78 Accel -0.05 0.02 -0.67 checks=175 rejected=4
+20.78 [I2C] reads=6718 wire=93 bad=334 norm=2
+20.78 [IMU] cycles=5947 failed=0 overflow=0 gaps=1
+20.78 [REEF] 2
+20.78 MIC PULSE -43.5 dBFS, floor -49.9 dBFS
+21.44 Pet=Aquarium act=0 auto=0 cue=0 evo=0 form=2 imu=70 retries=433 heap=24512 time=72698
+21.44 Accel -0.04 0.02 -0.68 checks=175 rejected=4
+21.44 [I2C] reads=6779 wire=95 bad=338 norm=2
+21.44 [IMU] cycles=6002 failed=0 overflow=0 gaps=1
+21.44 [REEF] 2
+21.44 MIC LEVEL -51.3 dBFS, floor -49.0 dBFS
+21.66 [VIEW] current=6 saved=6
+21.66 [GUIDE] enabled=1 entryMs=5000 opening=0
+21.66 [TANK] active=1 ready=1 held=0 up=-0.05,0.02,-0.68
+22.09 Pet=Aquarium act=0 auto=0 cue=0 evo=0 form=2 imu=70 retries=440 heap=24512 time=73349
+22.09 Accel -0.07 0.04 -0.67 checks=175 rejected=4
+22.09 [I2C] reads=6840 wire=98 bad=340 norm=2
+22.09 [IMU] cycles=6058 failed=0 overflow=0 gaps=1
+22.09 [REEF] 2
+22.09 MIC LEVEL -47.4 dBFS, floor -50.3 dBFS
+22.75 Pet=Aquarium act=0 auto=0 cue=0 evo=0 form=2 imu=70 retries=447 heap=24512 time=74012
+22.75 Accel -0.06 0.02 -0.67 checks=175 rejected=4
+22.75 [I2C] reads=6902 wire=99 bad=346 norm=2
+22.75 [IMU] cycles=6113 failed=0 overflow=0 gaps=1
+22.75 [REEF] 2
+22.75 MIC PULSE -47.8 dBFS, floor -49.6 dBFS
+23.42 Pet=Aquarium act=0 auto=0 cue=0 evo=0 form=2 imu=70 retries=454 heap=24512 time=74679
+23.42 Accel -0.05 0.01 -0.70 checks=175 rejected=4
+23.42 [I2C] reads=6965 wire=102 bad=350 norm=2
+23.42 [IMU] cycles=6169 failed=0 overflow=0 gaps=1
+23.42 [REEF] 2
+23.42 MIC LEVEL -49.2 dBFS, floor -50.8 dBFS
+24.09 Pet=Aquarium act=0 auto=0 cue=0 evo=0 form=2 imu=70 retries=457 heap=24512 time=75358
+24.09 Accel -0.06 0.01 -0.68 checks=175 rejected=4
+24.09 [I2C] reads=7026 wire=102 bad=353 norm=2
+24.09 [IMU] cycles=6227 failed=0 overflow=0 gaps=1
+24.09 [REEF] 2
+24.09 MIC LEVEL -55.4 dBFS, floor -51.6 dBFS
+24.72 [VIEW] current=6 saved=6
+24.72 [GUIDE] enabled=1 entryMs=5000 opening=0
+24.72 [TANK] active=1 ready=1 held=0 up=-0.05,0.02,-0.68
+24.78 Pet=Aquarium act=0 auto=0 cue=0 evo=0 form=2 imu=70 retries=458 heap=24512 time=76031
+24.78 Accel -0.05 0.02 -0.67 checks=175 rejected=4
+24.78 [I2C] reads=7087 wire=102 bad=355 norm=2
+24.78 [IMU] cycles=6286 failed=0 overflow=0 gaps=1
+24.78 [REEF] 2
+24.78 MIC LEVEL -49.2 dBFS, floor -51.7 dBFS
+25.45 Pet=Aquarium act=0 auto=0 cue=0 evo=0 form=2 imu=70 retries=463 heap=24512 time=76705
+25.45 Accel -0.06 0.03 -0.68 checks=175 rejected=4
+25.45 [I2C] reads=7150 wire=103 bad=360 norm=2
+25.45 [IMU] cycles=6343 failed=0 overflow=0 gaps=1
+25.45 [REEF] 2
+25.45 MIC LEVEL -50.1 dBFS, floor -52.4 dBFS
+26.09 Pet=Aquarium act=0 auto=0 cue=0 evo=0 form=2 imu=70 retries=468 heap=24512 time=77358
+26.09 Accel -0.05 0.03 -0.68 checks=175 rejected=4
+26.09 [I2C] reads=7208 wire=104 bad=362 norm=2
+26.09 [IMU] cycles=6398 failed=0 overflow=0 gaps=1
+26.09 [REEF] 2
+26.09 MIC PULSE -52.6 dBFS, floor -52.1 dBFS
+26.75 Pet=Aquarium act=0 auto=0 cue=0 evo=0 form=2 imu=70 retries=476 heap=24512 time=78009
+26.75 Accel -0.06 0.03 -0.68 checks=175 rejected=4
+26.75 [I2C] reads=7271 wire=105 bad=369 norm=2
+26.75 [IMU] cycles=6453 failed=0 overflow=0 gaps=1
+26.75 [REEF] 2
+26.75 MIC PULSE -45.9 dBFS, floor -51.3 dBFS
+27.42 Pet=Aquarium act=0 auto=0 cue=0 evo=0 form=2 imu=70 retries=478 heap=24512 time=78683
+27.42 Accel -0.04 0.02 -0.67 checks=175 rejected=4
+27.42 [I2C] reads=7330 wire=105 bad=371 norm=2
+27.42 [IMU] cycles=6510 failed=0 overflow=0 gaps=1
+27.42 [REEF] 2
+27.42 MIC PULSE -51.0 dBFS, floor -51.2 dBFS
+27.84 [VIEW] current=6 saved=6
+27.84 [GUIDE] enabled=1 entryMs=5000 opening=0
+27.84 [TANK] active=1 ready=1 held=0 up=-0.05,0.02,-0.68
+28.09 Pet=Aquarium act=0 auto=0 cue=0 evo=0 form=2 imu=70 retries=481 heap=24512 time=79361
+28.09 Accel -0.05 0.02 -0.67 checks=175 rejected=4
+28.11 [I2C] reads=7392 wire=106 bad=374 norm=2
+28.11 [IMU] cycles=6568 failed=0 overflow=0 gaps=1
+28.11 [REEF] 2
+28.11 MIC PULSE -50.8 dBFS, floor -51.6 dBFS
+28.75 Pet=Aquarium act=0 auto=0 cue=0 evo=0 form=2 imu=70 retries=487 heap=24512 time=80011
+28.75 Accel -0.06 0.01 -0.70 checks=175 rejected=4
+28.75 [I2C] reads=7454 wire=107 bad=378 norm=2
+28.75 [IMU] cycles=6623 failed=0 overflow=0 gaps=1
+28.75 [REEF] 2
+28.75 MIC LEVEL -54.3 dBFS, floor -52.1 dBFS
+29.42 Pet=Aquarium act=0 auto=0 cue=0 evo=0 form=2 imu=70 retries=492 heap=24512 time=80688
+29.42 Accel -0.05 0.02 -0.66 checks=176 rejected=4
+29.44 [I2C] reads=7517 wire=108 bad=382 norm=2
+29.44 [IMU] cycles=6681 failed=0 overflow=0 gaps=1
+29.44 [REEF] 2
+29.44 MIC PULSE -51.1 dBFS, floor -52.8 dBFS
+30.11 Pet=Aquarium act=0 auto=0 cue=0 evo=0 form=2 imu=70 retries=498 heap=24512 time=81369
+30.11 Accel -0.05 0.02 -0.68 checks=176 rejected=4
+30.11 [I2C] reads=7580 wire=110 bad=386 norm=2
+30.11 [IMU] cycles=6738 failed=0 overflow=0 gaps=1
+30.11 [REEF] 2
+30.11 MIC PULSE -51.7 dBFS, floor -52.6 dBFS
+30.78 Pet=Aquarium act=0 auto=0 cue=0 evo=0 form=2 imu=70 retries=501 heap=24512 time=82033
+30.78 Accel -0.06 0.03 -0.69 checks=176 rejected=4
+30.78 [I2C] reads=7641 wire=110 bad=389 norm=2
+30.78 [IMU] cycles=6796 failed=0 overflow=0 gaps=1
+30.78 [REEF] 2
+30.78 MIC PULSE -49.6 dBFS, floor -52.9 dBFS
+31.0 [VIEW] current=6 saved=6
+31.0 [GUIDE] enabled=1 entryMs=5000 opening=0
+31.0 [TANK] active=1 ready=1 held=0 up=-0.05,0.02,-0.68
+31.45 Pet=Aquarium act=0 auto=0 cue=0 evo=0 form=2 imu=70 retries=507 heap=24512 time=82706
+31.45 Accel -0.05 0.01 -0.67 checks=177 rejected=4
+31.45 [I2C] reads=7706 wire=112 bad=393 norm=2
+31.45 [IMU] cycles=6853 failed=0 overflow=0 gaps=1
+31.45 [REEF] 2
+31.45 MIC PULSE -49.4 dBFS, floor -52.6 dBFS
+32.11 Pet=Aquarium act=0 auto=0 cue=0 evo=0 form=2 imu=70 retries=511 heap=24512 time=83363
+32.11 Accel -0.04 0.02 -0.69 checks=177 rejected=4
+32.11 [I2C] reads=7766 wire=112 bad=397 norm=2
+32.11 [IMU] cycles=6909 failed=0 overflow=0 gaps=1
+32.11 [REEF] 2
+32.11 MIC PULSE -42.3 dBFS, floor -53.6 dBFS
+32.75 Pet=Aquarium act=0 auto=0 cue=0 evo=0 form=2 imu=70 retries=513 heap=24512 time=84017
+32.75 Accel -0.06 0.03 -0.68 checks=177 rejected=4
+32.75 [I2C] reads=7824 wire=114 bad=397 norm=2
+32.75 [IMU] cycles=6965 failed=0 overflow=0 gaps=1
+32.75 [REEF] 2
+32.75 MIC PULSE -44.2 dBFS, floor -53.1 dBFS
+33.42 Pet=Aquarium act=0 auto=0 cue=0 evo=0 form=2 imu=70 retries=516 heap=24512 time=84686
+33.42 Accel -0.06 0.01 -0.69 checks=177 rejected=4
+33.42 [I2C] reads=7884 wire=115 bad=399 norm=2
+33.42 [IMU] cycles=7022 failed=0 overflow=0 gaps=1
+33.42 [REEF] 2
+33.42 MIC LEVEL -52.9 dBFS, floor -52.4 dBFS
+34.06 [VIEW] current=6 saved=6
+34.06 [GUIDE] enabled=1 entryMs=5000 opening=0
+34.06 [TANK] active=1 ready=1 held=0 up=-0.05,0.02,-0.68
+34.09 Pet=Aquarium act=0 auto=0 cue=0 evo=0 form=2 imu=70 retries=520 heap=24512 time=85348
+34.09 Accel -0.04 0.03 -0.67 checks=177 rejected=4
+34.09 [I2C] reads=7946 wire=116 bad=403 norm=2
+34.09 [IMU] cycles=7079 failed=0 overflow=0 gaps=1
+34.09 [REEF] 3
+34.09 MIC LEVEL -52.1 dBFS, floor -51.9 dBFS
+34.75 Pet=Aquarium act=0 auto=0 cue=0 evo=0 form=2 imu=70 retries=526 heap=24512 time=86008
+34.75 Accel -0.04 0.03 -0.67 checks=177 rejected=4
+34.75 [I2C] reads=8007 wire=117 bad=407 norm=2
+34.75 [IMU] cycles=7135 failed=0 overflow=0 gaps=1
+34.75 [REEF] 3
+34.75 MIC LEVEL -51.7 dBFS, floor -51.4 dBFS
+35.42 Pet=Aquarium act=0 auto=0 cue=0 evo=0 form=2 imu=70 retries=528 heap=24512 time=86677
+35.42 Accel -0.06 0.02 -0.67 checks=177 rejected=4
+35.42 [I2C] reads=8065 wire=117 bad=409 norm=2
+35.42 [IMU] cycles=7191 failed=0 overflow=0 gaps=1
+35.42 [REEF] 3
+35.42 MIC PULSE -51.8 dBFS, floor -52.6 dBFS
+36.09 Pet=Aquarium act=0 auto=0 cue=0 evo=0 form=2 imu=70 retries=532 heap=24512 time=87354
+36.09 Accel -0.06 0.02 -0.68 checks=177 rejected=4
+36.09 [I2C] reads=8127 wire=117 bad=413 norm=2
+36.09 [IMU] cycles=7249 failed=0 overflow=0 gaps=1
+36.09 [REEF] 3
+36.09 MIC PULSE -47.7 dBFS, floor -52.1 dBFS
+36.75 Pet=Aquarium act=0 auto=0 cue=0 evo=0 form=2 imu=70 retries=534 heap=24512 time=88012
+36.75 Accel -0.05 0.03 -0.67 checks=177 rejected=4
+36.75 [I2C] reads=8186 wire=118 bad=414 norm=2
+36.75 [IMU] cycles=7306 failed=0 overflow=0 gaps=1
+36.75 [REEF] 3
+36.75 MIC LEVEL -47.0 dBFS, floor -52.0 dBFS
+37.2 [VIEW] current=6 saved=6
+37.2 [GUIDE] enabled=1 entryMs=5000 opening=0
+37.2 [TANK] active=1 ready=1 held=0 up=-0.05,0.02,-0.68
+37.42 Pet=Aquarium act=0 auto=0 cue=0 evo=0 form=2 imu=70 retries=540 heap=24512 time=88681
+37.42 Accel -0.06 0.02 -0.68 checks=178 rejected=4
+37.42 [I2C] reads=8249 wire=121 bad=417 norm=2
+37.42 [IMU] cycles=7361 failed=0 overflow=0 gaps=1
+37.42 [REEF] 3
+37.42 MIC LEVEL -47.2 dBFS, floor -52.3 dBFS
+38.09 Pet=Aquarium act=0 auto=0 cue=0 evo=0 form=2 imu=70 retries=546 heap=24512 time=89346
+38.09 Accel -0.05 0.02 -0.67 checks=178 rejected=4
+38.09 [I2C] reads=8313 wire=124 bad=422 norm=2
+38.09 [IMU] cycles=7417 failed=0 overflow=0 gaps=1
+38.09 [REEF] 3
+38.09 MIC PULSE -49.0 dBFS, floor -51.6 dBFS
+38.73 Pet=Aquarium act=0 auto=0 cue=0 evo=0 form=2 imu=70 retries=552 heap=24512 time=89999
+38.73 Accel -0.06 0.03 -0.69 checks=179 rejected=4
+38.73 [I2C] reads=8373 wire=124 bad=426 norm=2
+38.73 [IMU] cycles=7472 failed=0 overflow=0 gaps=1
+38.73 [REEF] 3
+38.73 MIC LEVEL -44.3 dBFS, floor -52.0 dBFS
+39.41 Pet=Aquarium act=0 auto=0 cue=0 evo=0 form=2 imu=70 retries=553 heap=24512 time=90674
+39.42 Accel -0.06 0.02 -0.68 checks=179 rejected=4
+39.42 [I2C] reads=8432 wire=124 bad=427 norm=2
+39.42 [IMU] cycles=7530 failed=0 overflow=0 gaps=1
+39.42 [REEF] 3
+39.42 MIC PULSE -55.6 dBFS, floor -52.8 dBFS
+40.08 Pet=Aquarium act=0 auto=0 cue=0 evo=0 form=2 imu=70 retries=556 heap=24512 time=91329
+40.08 Accel -0.06 0.01 -0.68 checks=179 rejected=4
+40.08 [I2C] reads=8491 wire=124 bad=430 norm=2
+40.08 [IMU] cycles=7586 failed=0 overflow=0 gaps=1
+40.08 [REEF] 3
+40.08 MIC PULSE -42.4 dBFS, floor -51.9 dBFS
+40.3 [VIEW] current=6 saved=6
+40.3 [GUIDE] enabled=1 entryMs=5000 opening=0
+40.3 [TANK] active=1 ready=1 held=0 up=-0.05,0.02,-0.68
+40.75 Pet=Aquarium act=0 auto=0 cue=0 evo=0 form=2 imu=70 retries=564 heap=24512 time=92002
+40.75 Accel -0.06 0.02 -0.68 checks=179 rejected=4
+40.75 [I2C] reads=8555 wire=124 bad=438 norm=2
+40.75 [IMU] cycles=7642 failed=0 overflow=0 gaps=1
+40.75 [REEF] 3
+40.75 MIC LEVEL -52.4 dBFS, floor -51.9 dBFS
+41.39 Pet=Aquarium act=0 auto=0 cue=0 evo=0 form=2 imu=70 retries=573 heap=24512 time=92652
+41.39 Accel -0.05 0.03 -0.68 checks=179 rejected=4
+41.39 [I2C] reads=8618 wire=125 bad=446 norm=2
+41.39 [IMU] cycles=7696 failed=0 overflow=0 gaps=1
+41.39 [REEF] 3
+41.39 MIC PULSE -45.4 dBFS, floor -51.9 dBFS
+42.08 Pet=Aquarium act=0 auto=0 cue=0 evo=0 form=2 imu=70 retries=578 heap=24512 time=93330
+42.08 Accel -0.06 0.03 -0.69 checks=179 rejected=4
+42.08 [I2C] reads=8681 wire=126 bad=450 norm=2
+42.08 [IMU] cycles=7754 failed=0 overflow=0 gaps=1
+42.08 [REEF] 3
+42.08 MIC LEVEL -54.0 dBFS, floor -51.6 dBFS
+42.75 Pet=Aquarium act=0 auto=0 cue=0 evo=0 form=2 imu=70 retries=586 heap=24512 time=94005
+42.75 Accel -0.05 0.02 -0.69 checks=181 rejected=4
+42.75 [I2C] reads=8748 wire=127 bad=457 norm=2
+42.75 [IMU] cycles=7810 failed=0 overflow=0 gaps=1
+42.75 [REEF] 3
+42.75 MIC LEVEL -51.0 dBFS, floor -52.7 dBFS
+43.39 [VIEW] current=6 saved=6
+43.39 [GUIDE] enabled=1 entryMs=5000 opening=0
+43.39 [TANK] active=1 ready=1 held=0 up=-0.05,0.02,-0.68
+43.42 Pet=Aquarium act=0 auto=0 cue=0 evo=0 form=2 imu=70 retries=588 heap=24512 time=94673
+43.42 Accel -0.05 0.02 -0.69 checks=181 rejected=4
+43.42 [I2C] reads=8807 wire=127 bad=459 norm=2
+43.42 [IMU] cycles=7867 failed=0 overflow=0 gaps=1
+43.42 [REEF] 3
+43.42 MIC PULSE -36.1 dBFS, floor -52.4 dBFS
+44.08 Pet=Aquarium act=0 auto=0 cue=0 evo=0 form=2 imu=70 retries=596 heap=24512 time=95344
+44.08 Accel -0.05 -0.00 -0.69 checks=181 rejected=4
+44.08 [I2C] reads=8870 wire=130 bad=464 norm=2
+44.08 [IMU] cycles=7922 failed=0 overflow=0 gaps=1
+44.08 [REEF] 3
+44.09 MIC PULSE -52.2 dBFS, floor -52.5 dBFS
+44.73 Pet=Aquarium act=0 auto=0 cue=0 evo=0 form=2 imu=70 retries=601 heap=24512 time=95999
+44.73 Accel -0.06 0.02 -0.68 checks=181 rejected=4
+44.75 [I2C] reads=8931 wire=133 bad=466 norm=2
+44.75 [IMU] cycles=7978 failed=0 overflow=0 gaps=1
+44.75 [REEF] 3
+44.75 MIC LEVEL -52.5 dBFS, floor -51.9 dBFS
+45.42 Pet=Aquarium act=0 auto=0 cue=0 evo=0 form=2 imu=70 retries=603 heap=24512 time=96680
+45.42 Accel -0.06 0.03 -0.68 checks=181 rejected=4
+45.42 [I2C] reads=8991 wire=133 bad=468 norm=2
+45.42 [IMU] cycles=8036 failed=0 overflow=0 gaps=1
+45.42 [REEF] 3
+45.42 MIC LEVEL -55.3 dBFS, floor -52.7 dBFS
+46.08 Pet=Aquarium act=0 auto=0 cue=0 evo=0 form=2 imu=70 retries=607 heap=24512 time=97338
+46.08 Accel -0.06 0.02 -0.68 checks=181 rejected=4
+46.08 [I2C] reads=9051 wire=135 bad=470 norm=2
+46.08 [IMU] cycles=8092 failed=0 overflow=0 gaps=1
+46.08 [REEF] 3
+46.08 MIC PULSE -52.7 dBFS, floor -52.3 dBFS
+46.52 [VIEW] current=6 saved=6
+46.52 [GUIDE] enabled=1 entryMs=5000 opening=0
+46.52 [TANK] active=1 ready=1 held=0 up=-0.05,0.02,-0.68
+46.73 Pet=Aquarium act=0 auto=0 cue=0 evo=0 form=2 imu=70 retries=610 heap=24512 time=97999
+46.73 Accel -0.06 0.01 -0.67 checks=181 rejected=4
+46.73 [I2C] reads=9110 wire=136 bad=472 norm=2
+46.73 [IMU] cycles=8148 failed=0 overflow=0 gaps=1
+46.73 [REEF] 3
+46.73 MIC PULSE -47.4 dBFS, floor -52.1 dBFS
+47.41 Pet=Aquarium act=0 auto=0 cue=0 evo=0 form=2 imu=70 retries=614 heap=24512 time=98658
+47.41 Accel -0.06 0.03 -0.68 checks=181 rejected=4
+47.41 [I2C] reads=9170 wire=136 bad=476 norm=2
+47.41 [IMU] cycles=8204 failed=0 overflow=0 gaps=1
+47.41 [REEF] 3
+47.41 MIC PULSE -52.2 dBFS, floor -52.1 dBFS
+48.06 Pet=Aquarium act=0 auto=0 cue=0 evo=0 form=2 imu=70 retries=618 heap=24512 time=99322
+48.06 Accel -0.06 0.02 -0.66 checks=181 rejected=4
+48.06 [I2C] reads=9231 wire=137 bad=479 norm=2
+48.06 [IMU] cycles=8261 failed=0 overflow=0 gaps=1
+48.06 [REEF] 3
+48.06 MIC PULSE -48.0 dBFS, floor -51.5 dBFS
+48.72 Pet=Aquarium act=0 auto=0 cue=0 evo=0 form=2 imu=70 retries=620 heap=24512 time=99975
+48.72 Accel -0.05 0.01 -0.66 checks=181 rejected=4
+48.72 [I2C] reads=9289 wire=137 bad=481 norm=2
+48.72 [IMU] cycles=8317 failed=0 overflow=0 gaps=1
+48.72 [REEF] 3
+48.72 MIC PULSE -50.7 dBFS, floor -51.4 dBFS
+49.38 Pet=Aquarium act=0 auto=0 cue=0 evo=0 form=2 imu=70 retries=625 heap=24512 time=100636
+49.38 Accel -0.04 0.03 -0.67 checks=181 rejected=4
+49.38 [I2C] reads=9350 wire=137 bad=486 norm=2
+49.38 [IMU] cycles=8373 failed=0 overflow=0 gaps=1
+49.38 [REEF] 3
+49.38 MIC PULSE -40.0 dBFS, floor -51.6 dBFS
+49.59 [VIEW] current=6 saved=6
+49.59 [GUIDE] enabled=1 entryMs=5000 opening=0
+49.59 [TANK] active=1 ready=1 held=0 up=-0.05,0.02,-0.68
+50.03 Pet=Aquarium act=0 auto=0 cue=0 evo=0 form=2 imu=70 retries=627 heap=24512 time=101295
+50.03 Accel -0.06 0.01 -0.69 checks=181 rejected=4
+50.03 [I2C] reads=9408 wire=138 bad=487 norm=2
+50.03 [IMU] cycles=8429 failed=0 overflow=0 gaps=1
+50.03 [REEF] 3
+50.03 MIC LEVEL -46.1 dBFS, floor -51.0 dBFS
+50.69 Pet=Aquarium act=0 auto=0 cue=0 evo=0 form=2 imu=70 retries=635 heap=24512 time=101950
+50.69 Accel -0.04 0.01 -0.68 checks=181 rejected=4
+50.69 [I2C] reads=9472 wire=140 bad=493 norm=2
+50.69 [IMU] cycles=8485 failed=0 overflow=0 gaps=1
+50.69 [REEF] 3
+50.69 MIC PULSE -45.5 dBFS, floor -51.4 dBFS
+51.36 Pet=Aquarium act=0 auto=0 cue=0 evo=0 form=2 imu=70 retries=638 heap=24512 time=102622
+51.36 Accel -0.05 0.03 -0.67 checks=187 rejected=4
+51.36 [I2C] reads=9542 wire=141 bad=495 norm=2
+51.36 [IMU] cycles=8541 failed=0 overflow=0 gaps=1
+51.36 [REEF] 3
+51.38 MIC PULSE -50.5 dBFS, floor -50.4 dBFS
+52.03 Pet=Aquarium act=0 auto=0 cue=0 evo=0 form=2 imu=70 retries=645 heap=24512 time=103291
+52.03 Accel -0.06 0.03 -0.69 checks=187 rejected=4
+52.03 [I2C] reads=9605 wire=141 bad=502 norm=2
+52.03 [IMU] cycles=8597 failed=0 overflow=0 gaps=1
+52.03 [REEF] 3
+52.03 MIC LEVEL -47.8 dBFS, floor -51.5 dBFS
+52.66 [VIEW] current=6 saved=6
+52.66 [GUIDE] enabled=1 entryMs=5000 opening=0
+52.67 [TANK] active=1 ready=1 held=0 up=-0.05,0.02,-0.68
+52.7 Pet=Aquarium act=0 auto=0 cue=0 evo=0 form=2 imu=70 retries=650 heap=24512 time=103951
+52.7 Accel -0.05 0.04 -0.69 checks=187 rejected=4
+52.7 [I2C] reads=9667 wire=142 bad=507 norm=2
+52.7 [IMU] cycles=8653 failed=0 overflow=0 gaps=1
+52.7 [REEF] 3
+52.7 MIC LEVEL -49.3 dBFS, floor -51.2 dBFS
+53.38 Pet=Aquarium act=0 auto=0 cue=0 evo=0 form=2 imu=70 retries=661 heap=24512 time=104625
+53.38 Accel -0.04 0.03 -0.66 checks=189 rejected=4
+53.38 [I2C] reads=9735 wire=142 bad=517 norm=2
+53.38 [IMU] cycles=8707 failed=0 overflow=0 gaps=1
+53.38 [REEF] 3
+53.38 MIC LEVEL -50.7 dBFS, floor -50.1 dBFS
+53.42 [INPUT] gesture=2 pet=Slowpoke
+54.03 Pet=Aquarium act=0 auto=0 cue=2 evo=0 form=2 imu=70 retries=669 heap=24512 time=105281
+54.03 Accel -0.05 0.02 -0.68 checks=197 rejected=4
+54.03 [I2C] reads=9811 wire=144 bad=523 norm=2
+54.03 [IMU] cycles=8759 failed=0 overflow=0 gaps=1
+54.03 [REEF] 4
+54.03 MIC LEVEL -47.2 dBFS, floor -49.7 dBFS
+54.7 Pet=Aquarium act=0 auto=0 cue=2 evo=0 form=2 imu=70 retries=681 heap=24512 time=105957
+54.7 Accel -0.06 0.02 -0.67 checks=197 rejected=4
+54.7 [I2C] reads=9878 wire=146 bad=533 norm=2
+54.7 [IMU] cycles=8814 failed=0 overflow=0 gaps=1
+54.7 [REEF] 4
+54.7 MIC LEVEL -43.9 dBFS, floor -49.9 dBFS
+55.36 Pet=Aquarium act=0 auto=0 cue=0 evo=0 form=2 imu=70 retries=685 heap=24512 time=106621
+55.36 Accel -0.05 0.02 -0.68 checks=202 rejected=4
+55.36 [I2C] reads=9947 wire=146 bad=537 norm=2
+55.36 [IMU] cycles=8869 failed=0 overflow=0 gaps=1
+55.36 [REEF] 4
+55.36 MIC PULSE -46.4 dBFS, floor -50.0 dBFS
+55.47 [INPUT] gesture=2 pet=Slowpoke
+55.53 [INPUT] gesture=3 pet=Slowpoke
+55.75 [VIEW] current=6 saved=6
+55.75 [GUIDE] enabled=1 entryMs=5000 opening=0
+55.75 [TANK] active=1 ready=1 held=0 up=-0.05,0.02,-0.68
+56.02 Pet=Aquarium act=0 auto=0 cue=3 evo=0 form=2 imu=70 retries=692 heap=24512 time=107283
+56.03 Accel -0.06 0.01 -0.68 checks=208 rejected=4
+56.03 [I2C] reads=10019 wire=150 bad=540 norm=2
+56.03 [IMU] cycles=8923 failed=0 overflow=0 gaps=1
+56.03 [REEF] 5
+56.03 MIC LEVEL -48.7 dBFS, floor -50.8 dBFS
+56.69 Pet=Aquarium act=0 auto=0 cue=3 evo=0 form=2 imu=70 retries=694 heap=24512 time=107944
+56.69 Accel -0.06 0.02 -0.68 checks=208 rejected=4
+56.69 [I2C] reads=10078 wire=150 bad=542 norm=2
+56.69 [IMU] cycles=8980 failed=0 overflow=0 gaps=1
+56.69 [REEF] 5
+56.69 MIC PULSE -42.5 dBFS, floor -50.3 dBFS
+57.34 Pet=Aquarium act=0 auto=0 cue=0 evo=0 form=2 imu=70 retries=696 heap=24512 time=108601
+57.34 Accel -0.07 0.02 -0.68 checks=208 rejected=4
+57.34 [I2C] reads=10136 wire=150 bad=544 norm=2
+57.34 [IMU] cycles=9036 failed=0 overflow=0 gaps=1
+57.34 [REEF] 5
+57.34 MIC LEVEL -48.2 dBFS, floor -50.4 dBFS
+58.0 [INPUT] gesture=3 pet=Slowpoke
+58.03 Pet=Aquarium act=0 auto=0 cue=3 evo=0 form=2 imu=70 retries=698 heap=24512 time=109283
+58.03 Accel 0.19 0.01 -0.72 checks=213 rejected=4
+58.03 [I2C] reads=10205 wire=150 bad=546 norm=2
+58.03 [IMU] cycles=9093 failed=0 overflow=0 gaps=1
+58.03 [REEF] 0
+58.03 MIC PULSE -34.7 dBFS, floor -50.0 dBFS
+58.73 Pet=Aquarium act=0 auto=0 cue=3 evo=0 form=2 imu=70 retries=705 heap=24512 time=109972
+58.73 Accel -0.25 -0.03 -0.67 checks=255 rejected=4
+58.73 [I2C] reads=10349 wire=153 bad=551 norm=2
+58.73 [IMU] cycles=9139 failed=0 overflow=0 gaps=1
+58.73 [REEF] 0
+58.73 MIC PULSE -43.9 dBFS, floor -49.5 dBFS
+58.73 [VIEW] current=6 saved=6
+58.73 [GUIDE] enabled=1 entryMs=5000 opening=0
+58.73 [TANK] active=1 ready=1 held=0 up=-0.05,0.02,-0.68
+59.41 Pet=Aquarium act=0 auto=0 cue=0 evo=0 form=2 imu=70 retries=715 heap=24512 time=110645
+59.41 Accel -0.65 -0.05 -0.34 checks=303 rejected=4
+59.41 [I2C] reads=10492 wire=158 bad=556 norm=2
+59.41 [IMU] cycles=9181 failed=0 overflow=0 gaps=1
+59.41 [REEF] 0
+59.41 MIC PULSE -43.6 dBFS, floor -49.3 dBFS
+60.05 Pet=Aquarium act=0 auto=0 cue=0 evo=0 form=2 imu=70 retries=720 heap=24512 time=111311
+60.05 Accel -0.07 0.01 -0.65 checks=317 rejected=4
+60.05 [I2C] reads=10552 wire=159 bad=559 norm=2
+60.05 [IMU] cycles=9215 failed=0 overflow=0 gaps=2
+60.05 [REEF] 0
+60.05 MIC PULSE -44.9 dBFS, floor -49.9 dBFS
+60.7 Pet=Aquarium act=0 auto=0 cue=0 evo=0 form=2 imu=70 retries=721 heap=24512 time=111961
+60.7 Accel -0.03 0.01 -0.68 checks=317 rejected=4
+60.7 [I2C] reads=10609 wire=159 bad=560 norm=2
+60.7 [IMU] cycles=9271 failed=0 overflow=0 gaps=2
+60.7 [REEF] 0
+60.7 MIC LEVEL -51.1 dBFS, floor -50.6 dBFS
+61.38 Pet=Aquarium act=0 auto=0 cue=0 evo=0 form=2 imu=70 retries=722 heap=24512 time=112626
+61.38 Accel -0.04 0.04 -0.68 checks=317 rejected=4
+61.38 [I2C] reads=10666 wire=159 bad=561 norm=2
+61.38 [IMU] cycles=9327 failed=0 overflow=0 gaps=2
+61.38 [REEF] 0
+61.38 MIC LEVEL -47.3 dBFS, floor -50.7 dBFS
+61.69 [INPUT] gesture=3 pet=Slowpoke
+61.91 [VIEW] current=6 saved=6
+61.91 [GUIDE] enabled=1 entryMs=5000 opening=0
+61.91 [TANK] active=1 ready=1 held=0 up=-0.04,0.02,-0.68
+62.03 Pet=Aquarium act=0 auto=0 cue=3 evo=0 form=2 imu=70 retries=728 heap=24512 time=113284
+62.03 Accel -0.53 -0.21 -0.25 checks=344 rejected=4
+62.03 [I2C] reads=10778 wire=162 bad=564 norm=2
+62.03 [IMU] cycles=9375 failed=0 overflow=0 gaps=2
+62.03 [REEF] 1
+62.05 MIC PULSE -39.5 dBFS, floor -50.7 dBFS
+62.7 Pet=Aquarium act=0 auto=0 cue=3 evo=0 form=2 imu=70 retries=739 heap=24512 time=113946
+62.7 Accel -0.96 -0.10 0.08 checks=389 rejected=4
+62.7 [I2C] reads=10921 wire=164 bad=574 norm=2
+62.7 [IMU] cycles=9416 failed=0 overflow=0 gaps=2
+62.7 [REEF] 1
+62.7 MIC PULSE -45.2 dBFS, floor -49.8 dBFS
+63.38 Pet=Aquarium act=0 auto=0 cue=0 evo=0 form=2 imu=70 retries=747 heap=24512 time=114624
+63.38 Accel 0.01 0.04 -0.71 checks=429 rejected=4
+63.58 [I2C] r
+64.03 eads=11044 wire=164 bad=579 norm=4
+64.03 [IMU] cycles=9461 failed=0 overflow=0 gaps=2
+64.03 [REEF] 1
+64.03 MIC LEVEL -51.3 dBFS, floor -49.7 dBFS
+64.03 Pet=Aquarium act=0 auto=0 cue=0 evo=0 form=2 imu=70 retries=755 heap=24512 time=115286
+64.03 Accel -0.08 0.00 -0.60 checks=432 rejected=4
+64.03 [I2C] reads=11112 wire=167 bad=584 norm=4
+64.03 [IMU] cycles=9515 failed=0 overflow=0 gaps=2
+64.03 [REEF] 1
+64.03 MIC PULSE -42.8 dBFS, floor -49.7 dBFS
+64.69 Pet=Aquarium act=0 auto=0 cue=0 evo=0 form=2 imu=70 retries=760 heap=24512 time=115950
+64.69 Accel -0.05 0.01 -0.67 checks=433 rejected=4
+64.69 [I2C] reads=11174 wire=168 bad=588 norm=4
+64.69 [IMU] cycles=9570 failed=0 overflow=0 gaps=2
+64.69 [REEF] 1
+64.69 MIC LEVEL -47.4 dBFS, floor -49.1 dBFS
+64.92 [VIEW] current=6 saved=6
+64.92 [GUIDE] enabled=1 entryMs=5000 opening=0
+64.92 [TANK] active=1 ready=1 held=0 up=-0.04,0.02,-0.68
+65.34 Pet=Aquarium act=0 auto=0 cue=0 evo=0 form=2 imu=70 retries=764 heap=24512 time=116607
+65.36 Accel -0.06 0.02 -0.69 checks=433 rejected=4
+65.36 [I2C] reads=11234 wire=170 bad=590 norm=4
+65.36 [IMU] cycles=9626 failed=0 overflow=0 gaps=2
+65.36 [REEF] 1
+65.36 MIC LEVEL -45.3 dBFS, floor -49.5 dBFS
+66.02 Pet=Aquarium act=0 auto=0 cue=0 evo=0 form=2 imu=70 retries=767 heap=24512 time=117272
+66.02 Accel -0.05 0.02 -0.67 checks=435 rejected=4
+66.02 [I2C] reads=11296 wire=170 bad=593 norm=4
+66.02 [IMU] cycles=9681 failed=0 overflow=0 gaps=2
+66.02 [REEF] 1
+66.02 MIC LEVEL -47.7 dBFS, floor -49.3 dBFS
+66.67 Pet=Aquarium act=0 auto=0 cue=0 evo=0 form=2 imu=70 retries=771 heap=24512 time=117928
+66.67 Accel -0.04 0.02 -0.69 checks=435 rejected=4
+66.67 [I2C] reads=11356 wire=171 bad=596 norm=4
+66.67 [IMU] cycles=9737 failed=0 overflow=0 gaps=2
+66.67 [REEF] 1
+66.67 MIC LEVEL -50.2 dBFS, floor -50.4 dBFS
+67.33 Pet=Aquarium act=0 auto=0 cue=0 evo=0 form=2 imu=70 retries=778 heap=24512 time=118585
+67.33 Accel -0.05 0.02 -0.69 checks=441 rejected=6
+67.33 [I2C] reads=11427 wire=172 bad=602 norm=4
+67.33 [IMU] cycles=9790 failed=0 overflow=0 gaps=2
+67.33 [REEF] 1
+67.33 MIC PULSE -52.6 dBFS, floor -50.5 dBFS
+67.94 [VIEW] current=6 saved=6
+67.94 [GUIDE] enabled=1 entryMs=5000 opening=0
+67.94 [TANK] active=1 ready=1 held=0 up=-0.05,0.02,-0.68
+68.0 Pet=Aquarium act=0 auto=0 cue=0 evo=0 form=2 imu=70 retries=784 heap=24512 time=119263
+68.0 Accel -0.05 0.02 -0.67 checks=441 rejected=6
+68.0 [I2C] reads=11491 wire=173 bad=607 norm=4
+68.0 [IMU] cycles=9848 failed=0 overflow=0 gaps=2
+68.0 [REEF] 1
+68.0 MIC LEVEL -46.6 dBFS, floor -50.6 dBFS
+68.67 Pet=Aquarium act=0 auto=0 cue=0 evo=0 form=2 imu=70 retries=788 heap=24512 time=119927
+68.67 Accel -0.05 0.02 -0.69 checks=441 rejected=6
+68.67 [I2C] reads=11552 wire=174 bad=612 norm=4
+68.67 [IMU] cycles=9903 failed=0 overflow=0 gaps=2
+68.67 [REEF] 1
+68.67 MIC PULSE -47.2 dBFS, floor -51.4 dBFS
+69.33 Pet=Aquarium act=0 auto=0 cue=0 evo=0 form=2 imu=70 retries=794 heap=24512 time=120586
+69.33 Accel -0.06 0.03 -0.69 checks=447 rejected=6
+69.33 [I2C] reads=11622 wire=177 bad=613 norm=4
+69.33 [IMU] cycles=9957 failed=0 overflow=0 gaps=2
+69.33 [REEF] 1
+69.33 MIC PULSE -47.2 dBFS, floor -50.7 dBFS
+69.98 Pet=Aquarium act=0 auto=0 cue=0 evo=0 form=2 imu=70 retries=798 heap=24512 time=121237
+69.98 Accel -0.07 0.02 -0.70 checks=451 rejected=6
+69.98 [I2C] reads=11688 wire=178 bad=616 norm=4
+69.98 [IMU] cycles=10011 failed=0 overflow=0 gaps=2
+69.98 [REEF] 1
+69.98 MIC LEVEL -49.4 dBFS, floor -50.1 dBFS
+70.64 Pet=Aquarium act=0 auto=0 cue=0 evo=0 form=2 imu=70 retries=801 heap=24512 time=121893
+70.64 Accel -0.05 0.03 -0.67 checks=451 rejected=6
+70.64 [I2C] reads=11748 wire=178 bad=620 norm=4
+70.64 [IMU] cycles=10067 failed=0 overflow=0 gaps=2
+70.64 [REEF] 1
+70.64 MIC LEVEL -51.3 dBFS, floor -51.2 dBFS
+71.06 [VIEW] current=6 saved=6
+71.06 [GUIDE] enabled=1 entryMs=5000 opening=0
+71.06 [TANK] active=1 ready=1 held=0 up=-0.05,0.02,-0.68
+71.3 Pet=Aquarium act=0 auto=0 cue=0 evo=0 form=2 imu=70 retries=803 heap=24512 time=122551
+71.3 Accel -0.06 0.03 -0.68 checks=456 rejected=6
+71.3 [I2C] reads=11813 wire=178 bad=621 norm=4
+71.3 [IMU] cycles=10121 failed=0 overflow=0 gaps=2
+71.3 [REEF] 1
+71.3 MIC PULSE -48.7 dBFS, floor -50.7 dBFS
+71.39 [INPUT] gesture=3 pet=Slowpoke
+71.98 Pet=Aquarium act=0 auto=0 cue=3 evo=0 form=2 imu=70 retries=806 heap=24512 time=123232
+71.98 Accel -0.05 0.01 -0.67 checks=462 rejected=6
+71.98 [I2C] reads=11885 wire=179 bad=624 norm=4
+71.98 [IMU] cycles=10178 failed=0 overflow=0 gaps=2
+71.98 [REEF] 2
+71.98 MIC LEVEL -46.9 dBFS, floor -51.0 dBFS
+72.66 Pet=Aquarium act=0 auto=0 cue=3 evo=0 form=2 imu=70 retries=811 heap=24512 time=123909
+72.66 Accel -0.05 0.03 -0.67 checks=462 rejected=6
+72.66 [I2C] reads=11947 wire=179 bad=629 norm=4
+72.66 [IMU] cycles=10235 failed=0 overflow=0 gaps=2
+72.66 [REEF] 2
+72.66 MIC PULSE -50.6 dBFS, floor -51.9 dBFS
+73.31 Pet=Aquarium act=0 auto=0 cue=0 evo=0 form=2 imu=70 retries=813 heap=24512 time=124574
+73.31 Accel -0.23 0.10 -0.89 checks=465 rejected=6
+73.31 [I2C] reads=12011 wire=179 bad=631 norm=4
+73.31 [IMU] cycles=10291 failed=0 overflow=0 gaps=2
+73.31 [REEF] 2
+73.31 MIC PULSE -50.0 dBFS, floor -51.5 dBFS
+73.39 [INPUT] gesture=3 pet=Slowpoke
+74.02 Pet=Aquarium act=0 auto=0 cue=3 evo=0 form=2 imu=70 retries=815 heap=24512 time=125254
+74.02 Accel -0.76 -0.11 -0.32 checks=506 rejected=6
+74.02 [I2C] reads=12147 wire=179 bad=633 norm=4
+74.02 [IMU] cycles=10337 failed=0 overflow=0 gaps=2
+74.02 [REEF] 3
+74.02 MIC PULSE -49.2 dBFS, floor -50.8 dBFS
+74.23 [VIEW] current=6 saved=6
+74.23 [GUIDE] enabled=1 entryMs=5000 opening=0
+74.23 [TANK] active=1 ready=1 held=0 up=-0.06,0.02,-0.68
+74.69 Pet=Aquarium act=0 auto=0 cue=0 evo=0 form=2 imu=70 retries=827 heap=24512 time=125945
+74.69 Accel -0.14 -0.04 -0.66 checks=555 rejected=6
+74.69 [I2C] reads=12291 wire=184 bad=637 norm=6
+74.69 [IMU] cycles=10380 failed=0 overflow=0 gaps=2
+74.69 [REEF] 3
+74.69 MIC PULSE -46.5 dBFS, floor -50.5 dBFS
+75.36 Pet=Aquarium act=0 auto=0 cue=0 evo=0 form=2 imu=70 retries=829 heap=24512 time=126616
+75.36 Accel -0.03 0.01 -0.68 checks=556 rejected=6
+75.36 [I2C] reads=12350 wire=184 bad=639 norm=6
+75.36 [IMU] cycles=10437 failed=0 overflow=0 gaps=2
+75.36 [REEF] 3
+75.36 MIC PULSE -48.9 dBFS, floor -52.2 dBFS
+76.02 Pet=Aquarium act=0 auto=0 cue=0 evo=0 form=2 imu=70 retries=833 heap=24512 time=127275
+76.02 Accel 0.36 0.04 -0.99 checks=558 rejected=6
+76.02 [I2C] reads=12415 wire=185 bad=642 norm=6
+76.02 [IMU] cycles=10492 failed=0 overflow=0 gaps=2
+76.02 [REEF] 3
+76.02 MIC PULSE -45.4 dBFS, floor -52.3 dBFS
+76.08 [INPUT] gesture=3 pet=Slowpoke
+76.7 Pet=Aquarium act=0 auto=0 cue=3 evo=0 form=2 imu=70 retries=839 heap=24512 time=127951
+76.7 Accel 0.11 -0.06 -0.81 checks=602 rejected=6
+76.7 [I2C] reads=12555 wire=186 bad=647 norm=6
+76.7 [IMU] cycles=10536 failed=0 overflow=0 gaps=2
+76.7 [REEF] 4
+76.7 MIC PULSE -47.2 dBFS, floor -51.5 dBFS
+77.34 [VIEW] current=6 saved=6
+77.34 [GUIDE] enabled=1 entryMs=5000 opening=0
+77.34 [TANK] active=1 ready=1 held=0 up=-0.04,0.01,-0.68
+77.38 Pet=Aquarium act=0 auto=0 cue=0 evo=0 form=2 imu=70 retries=843 heap=24512 time=128625
+77.38 Accel 0.41 0.08 -1.15 checks=650 rejected=6
+77.39 [I2C] reads=12699 wire=189 bad=648 norm=7
+77.39 [IMU] cycles=10580 failed=0 overflow=0 gaps=2
+77.39 [REEF] 4
+77.39 MIC PULSE -47.8 dBFS, floor -50.7 dBFS
+78.02 Pet=Aquarium act=0 auto=0 cue=0 evo=0 form=2 imu=00 retries=850 heap=24512 time=129278
+78.02 Accel 0.00 -0.06 -0.65 checks=681 rejected=6
+78.02 [I2C] reads=12784 wire=189 bad=650 norm=12
+78.02 [IMU] cycles=10605 failed=1 overflow=0 gaps=2
+78.02 [REEF] 4
+78.02 MIC LEVEL -49.4 dBFS, floor -50.9 dBFS
+78.69 Pet=Aquarium act=0 auto=0 cue=0 evo=0 form=2 imu=70 retries=854 heap=24512 time=129948
+78.69 Accel -0.00 -0.00 -0.69 checks=682 rejected=6
+78.69 [I2C] reads=12836 wire=189 bad=654 norm=12
+78.69 [IMU] cycles=10651 failed=1 overflow=0 gaps=3
+78.69 [REEF] 4
+78.69 MIC LEVEL -50.3 dBFS, floor -52.0 dBFS
+79.36 Pet=Aquarium act=0 auto=0 cue=0 evo=0 form=2 imu=70 retries=865 heap=24512 time=130612
+79.36 Accel -0.65 -0.06 -0.22 checks=723 rejected=6
+79.36 [I2C] reads=12973 wire=189 bad=665 norm=12
+79.36 [IMU] cycles=10694 failed=1 overflow=0 gaps=3
+79.36 [REEF] 4
+79.36 MIC PULSE -42.3 dBFS, floor -50.6 dBFS
+80.05 Pet=Aquarium act=0 auto=0 cue=0 evo=0 form=2 imu=70 retries=876 heap=24512 time=131301
+80.05 Accel -0.77 -0.04 -0.09 checks=771 rejected=6
+80.05 [I2C] reads=13121 wire=191 bad=675 norm=12
+80.05 [IMU] cycles=10737 failed=1 overflow=0 gaps=3
+80.05 [REEF] 4
+80.05 MIC PULSE -45.7 dBFS, floor -50.4 dBFS
+80.48 [VIEW] current=6 saved=6
+80.5 [GUIDE] enabled=1 entryMs=5000 opening=0
+80.5 [TANK] active=1 ready=1 held=0 up=-0.02,0.01,-0.68
+80.72 Pet=Aquarium act=0 auto=0 cue=0 evo=0 form=2 imu=70 retries=887 heap=24512 time=131960
+80.72 Accel -0.70 -0.12 0.02 checks=818 rejected=6
+80.72 [I2C] reads=13264 wire=193 bad=683 norm=12
+80.72 [IMU] cycles=10778 failed=1 overflow=0 gaps=3
+80.72 [REEF] 4
+80.72 MIC PULSE -46.1 dBFS, floor -49.8 dBFS
+81.36 Pet=Aquarium act=0 auto=0 cue=0 evo=0 form=2 imu=70 retries=894 heap=24512 time=132620
+81.36 Accel -0.06 -0.01 -0.66 checks=834 rejected=6
+81.36 [I2C] reads=13347 wire=194 bad=687 norm=14
+81.36 [IMU] cycles=10829 failed=1 overflow=0 gaps=3
+81.36 [REEF] 4
+81.36 MIC PULSE -45.4 dBFS, floor -51.6 dBFS
+82.03 Pet=Aquarium act=0 auto=0 cue=0 evo=0 form=2 imu=70 retries=899 heap=24512 time=133290
+82.03 Accel -0.05 0.02 -0.69 checks=841 rejected=6
+82.03 [I2C] reads=13420 wire=195 bad=691 norm=14
+82.03 [IMU] cycles=10884 failed=1 overflow=0 gaps=3
+82.03 [REEF] 4
+82.03 MIC LEVEL -50.6 dBFS, floor -49.7 dBFS
+82.69 Pet=Aquarium act=0 auto=0 cue=0 evo=0 form=2 imu=70 retries=903 heap=24512 time=133945
+82.69 Accel -0.06 0.03 -0.68 checks=841 rejected=6
+82.69 [I2C] reads=13480 wire=195 bad=695 norm=14
+82.69 [IMU] cycles=10940 failed=1 overflow=0 gaps=3
+82.69 [REEF] 4
+82.69 MIC PULSE -43.7 dBFS, floor -51.5 dBFS
+83.36 Pet=Aquarium act=0 auto=0 cue=0 evo=0 form=2 imu=70 retries=906 heap=24512 time=134620
+83.36 Accel -0.05 0.02 -0.68 checks=841 rejected=6
+83.36 [I2C] reads=13541 wire=196 bad=697 norm=14
+83.36 [IMU] cycles=10998 failed=1 overflow=0 gaps=3
+83.36 [REEF] 4
+83.36 MIC PULSE -40.0 dBFS, floor -50.1 dBFS
+83.59 [VIEW] current=6 saved=6
+83.59 [GUIDE] enabled=1 entryMs=5000 opening=0
+83.59 [TANK] active=1 ready=1 held=0 up=-0.05,0.02,-0.68
+84.05 Pet=Aquarium act=0 auto=0 cue=0 evo=0 form=2 imu=70 retries=910 heap=24512 time=135299
+84.05 Accel -0.05 0.02 -0.68 checks=841 rejected=6
+84.05 [I2C] reads=13601 wire=198 bad=700 norm=14
+84.05 [IMU] cycles=11053 failed=1 overflow=0 gaps=3
+84.05 [REEF] 4
+84.05 MIC LEVEL -45.5 dBFS, floor -50.0 dBFS
+84.69 Pet=Aquarium act=0 auto=0 cue=0 evo=0 form=2 imu=70 retries=915 heap=24512 time=135950
+84.69 Accel -0.06 0.02 -0.69 checks=841 rejected=6
+84.69 [I2C] reads=13661 wire=199 bad=704 norm=14
+84.69 [IMU] cycles=11108 failed=1 overflow=0 gaps=3
+84.69 [REEF] 4
+84.69 MIC PULSE -50.5 dBFS, floor -50.1 dBFS
+85.36 Pet=Aquarium act=0 auto=0 cue=0 evo=0 form=2 imu=70 retries=922 heap=24512 time=136623
+85.36 Accel -0.07 0.02 -0.68 checks=841 rejected=6
+85.36 [I2C] reads=13724 wire=202 bad=707 norm=14
+85.36 [IMU] cycles=11165 failed=1 overflow=0 gaps=3
+85.36 [REEF] 4
+85.36 MIC LEVEL -45.9 dBFS, floor -50.2 dBFS
+86.02 Pet=Aquarium act=0 auto=0 cue=0 evo=0 form=2 imu=70 retries=925 heap=24512 time=137280
+86.02 Accel -0.06 0.01 -0.68 checks=841 rejected=6
+86.02 [I2C] reads=13783 wire=202 bad=710 norm=14
+86.03 [IMU] cycles=11221 failed=1 overflow=0 gaps=3
+86.03 [REEF] 4
+86.03 MIC LEVEL -49.4 dBFS, floor -49.8 dBFS
+86.66 [VIEW] current=6 saved=6
+86.66 [GUIDE] enabled=1 entryMs=5000 opening=0
+86.66 [TANK] active=1 ready=1 held=0 up=-0.05,0.02,-0.68
+86.69 Pet=Aquarium act=0 auto=0 cue=0 evo=0 form=2 imu=70 retries=934 heap=24512 time=137946
+86.69 Accel -0.06 0.03 -0.68 checks=841 rejected=6
+86.69 [I2C] reads=13847 wire=203 bad=718 norm=14
+86.69 [IMU] cycles=11276 failed=1 overflow=0 gaps=3
+86.69 [REEF] 4
+86.69 MIC LEVEL -45.2 dBFS, floor -50.5 dBFS
+87.34 Pet=Aquarium act=0 auto=0 cue=0 evo=0 form=2 imu=70 retries=935 heap=24512 time=138604
+87.34 Accel -0.06 0.04 -0.69 checks=841 rejected=6
+87.34 [I2C] reads=13904 wire=203 bad=719 norm=14
+87.34 [IMU] cycles=11332 failed=1 overflow=0 gaps=3
+87.34 [REEF] 4
+87.34 MIC PULSE -43.2 dBFS, floor -50.8 dBFS
+88.03 Pet=Aquarium act=0 auto=0 cue=0 evo=0 form=2 imu=70 retries=944 heap=24512 time=139284
+88.03 Accel -0.07 0.02 -0.67 checks=841 rejected=6
+88.03 [I2C] reads=13969 wire=204 bad=727 norm=14
+88.03 [IMU] cycles=11388 failed=1 overflow=0 gaps=3
+88.03 [REEF] 4
+88.03 MIC LEVEL -50.9 dBFS, floor -50.7 dBFS
+88.69 Pet=Aquarium act=0 auto=0 cue=0 evo=0 form=2 imu=70 retries=952 heap=24512 time=139944
+88.69 Accel -0.06 0.03 -0.68 checks=841 rejected=6
+88.69 [I2C] reads=14032 wire=207 bad=732 norm=14
+88.69 [IMU] cycles=11443 failed=1 overflow=0 gaps=3
+88.69 [REEF] 4
+88.69 MIC PULSE -51.7 dBFS, floor -51.3 dBFS
+89.36 Pet=Aquarium act=0 auto=0 cue=0 evo=0 form=2 imu=70 retries=959 heap=24512 time=140612
+89.36 Accel -0.05 0.02 -0.67 checks=841 rejected=6
+89.36 [I2C] reads=14096 wire=208 bad=739 norm=14
+89.36 [IMU] cycles=11499 failed=1 overflow=0 gaps=3
+89.36 [REEF] 4
+89.36 MIC LEVEL -52.4 dBFS, floor -51.4 dBFS
+89.81 [VIEW] current=6 saved=6
+89.81 [GUIDE] enabled=1 entryMs=5000 opening=0
+89.81 [TANK] active=1 ready=1 held=0 up=-0.05,0.02,-0.68
+90.02 Pet=Aquarium act=0 auto=0 cue=0 evo=0 form=2 imu=70 retries=965 heap=24512 time=141268
+90.02 Accel -0.05 0.02 -0.69 checks=841 rejected=6
+90.02 [I2C] reads=14156 wire=212 bad=740 norm=14
+90.02 [IMU] cycles=11554 failed=1 overflow=0 gaps=3
+90.02 [REEF] 4
+90.02 MIC PULSE -45.0 dBFS, floor -50.9 dBFS
+90.67 Pet=Aquarium act=0 auto=0 cue=0 evo=0 form=2 imu=70 retries=968 heap=24512 time=141925
+90.67 Accel -0.06 0.03 -0.70 checks=841 rejected=6
+90.67 [I2C] reads=14215 wire=214 bad=741 norm=14
+90.67 [IMU] cycles=11610 failed=1 overflow=0 gaps=3
+90.67 [REEF] 4
+90.67 MIC LEVEL -47.8 dBFS, floor -50.9 dBFS
+91.33 Pet=Aquarium act=0 auto=0 cue=0 evo=0 form=2 imu=70 retries=971 heap=24512 time=142584
+91.33 Accel -0.06 0.03 -0.68 checks=841 rejected=6
+91.33 [I2C] reads=14275 wire=214 bad=745 norm=14
+91.33 [IMU] cycles=11666 failed=1 overflow=0 gaps=3
+91.33 [REEF] 4
+91.33 MIC PULSE -47.9 dBFS, floor -50.6 dBFS
+92.0 Pet=Aquarium act=0 auto=0 cue=0 evo=0 form=2 imu=70 retries=978 heap=24512 time=143250
+92.0 Accel -0.05 0.02 -0.67 checks=841 rejected=6
+92.0 [I2C] reads=14337 wire=215 bad=750 norm=14
+92.0 [IMU] cycles=11722 failed=1 overflow=0 gaps=3
+92.0 [REEF] 4
+92.0 MIC PULSE -47.1 dBFS, floor -51.2 dBFS
+92.66 Pet=Aquarium act=0 auto=0 cue=0 evo=0 form=2 imu=70 retries=984 heap=24512 time=143917
+92.66 Accel -0.05 0.03 -0.67 checks=841 rejected=6
+92.66 [I2C] reads=14398 wire=216 bad=755 norm=14
+92.66 [IMU] cycles=11777 failed=1 overflow=0 gaps=3
+92.66 [REEF] 4
+92.66 MIC PULSE -47.0 dBFS, floor -51.4 dBFS
+92.89 [VIEW] current=6 saved=6
+92.89 [GUIDE] enabled=1 entryMs=5000 opening=0
+92.89 [TANK] active=1 ready=1 held=0 up=-0.05,0.02,-0.68
+93.33 Pet=Aquarium act=0 auto=0 cue=0 evo=0 form=2 imu=70 retries=990 heap=24512 time=144586
+93.33 Accel -0.05 0.01 -0.68 checks=841 rejected=6
+93.33 [I2C] reads=14461 wire=217 bad=760 norm=14
+93.33 [IMU] cycles=11834 failed=1 overflow=0 gaps=3
+93.33 [REEF] 4
+93.33 MIC PULSE -47.8 dBFS, floor -51.3 dBFS
+94.02 Pet=Aquarium act=0 auto=0 cue=0 evo=0 form=2 imu=70 retries=993 heap=24512 time=145268
+94.02 Accel -0.04 0.02 -0.67 checks=841 rejected=6
+94.02 [I2C] reads=14522 wire=218 bad=762 norm=14
+94.02 [IMU] cycles=11892 failed=1 overflow=0 gaps=3
+94.02 [REEF] 4
+94.02 MIC LEVEL -54.4 dBFS, floor -51.0 dBFS
+94.67 Pet=Aquarium act=0 auto=0 cue=0 evo=0 form=2 imu=70 retries=998 heap=24512 time=145932
+94.67 Accel -0.06 0.03 -0.68 checks=841 rejected=6
+94.67 [I2C] reads=14583 wire=220 bad=765 norm=14
+94.67 [IMU] cycles=11948 failed=1 overflow=0 gaps=3
+94.67 [REEF] 4
+94.67 MIC PULSE -47.7 dBFS, floor -51.2 dBFS
+95.34 Pet=Aquarium act=0 auto=0 cue=0 evo=0 form=2 imu=70 retries=1004 heap=24512 time=146588
+95.34 Accel -0.05 0.03 -0.69 checks=841 rejected=6
+95.34 [I2C] reads=14647 wire=220 bad=772 norm=14
+95.34 [IMU] cycles=12003 failed=1 overflow=0 gaps=3
+95.34 [REEF] 4
+95.34 MIC LEVEL -48.8 dBFS, floor -51.2 dBFS

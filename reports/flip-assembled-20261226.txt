@@ -1,0 +1,574 @@
+0.01 [VIEW] current=6 saved=6
+0.02 [GUIDE] enabled=1 entryMs=5000 opening=0
+0.02 [TANK] active=0 ready=1 held=0 up=-0.05,0.02,-0.67
+0.27 Pet=Pikachu act=4 auto=1 cue=0 evo=0 form=0 imu=70 retries=11 heap=24600 time=3536
+0.27 Accel -0.05 0.02 -0.67 checks=14 rejected=1
+0.28 [I2C] reads=263 wire=4 bad=7 norm=0
+0.28 [IMU] cycles=225 failed=0 overflow=0 gaps=0
+0.96 Pet=Slowpoke act=0 auto=0 cue=5 evo=0 form=0 imu=70 retries=15 heap=24600 time=4219
+0.96 Accel -0.05 0.02 -0.67 checks=14 rejected=1
+0.96 [I2C] reads=325 wire=5 bad=10 norm=0
+0.96 [IMU] cycles=283 failed=0 overflow=0 gaps=0
+1.16 [VIEW] current=6 saved=6
+1.16 [GUIDE] enabled=1 entryMs=5000 opening=0
+1.16 [TANK] active=0 ready=1 held=0 up=-0.05,0.02,-0.67
+1.6 Pet=Slowpoke act=0 auto=0 cue=5 evo=0 form=0 imu=70 retries=16 heap=24600 time=4870
+1.6 Accel -0.05 0.02 -0.69 checks=14 rejected=1
+1.6 [I2C] reads=382 wire=5 bad=11 norm=0
+1.6 [IMU] cycles=339 failed=0 overflow=0 gaps=0
+2.25 [VIEW] current=6 saved=6
+2.25 [GUIDE] enabled=1 entryMs=5000 opening=0
+2.25 [TANK] active=0 ready=1 held=0 up=-0.05,0.02,-0.67
+2.3 Pet=Slowpoke act=0 auto=0 cue=0 evo=0 form=0 imu=70 retries=19 heap=24600 time=5563
+2.3 Accel -0.04 0.01 -0.65 checks=14 rejected=1
+2.3 [I2C] reads=444 wire=6 bad=13 norm=0
+2.3 [IMU] cycles=398 failed=0 overflow=0 gaps=0
+3.0 Pet=Ditto act=0 auto=0 cue=5 evo=0 form=0 imu=70 retries=23 heap=24600 time=6258
+3.0 Accel -0.05 0.02 -0.67 checks=17 rejected=1
+3.0 [I2C] reads=514 wire=9 bad=15 norm=0
+3.0 [IMU] cycles=457 failed=0 overflow=0 gaps=0
+3.34 [VIEW] current=6 saved=6
+3.34 [GUIDE] enabled=1 entryMs=5000 opening=0
+3.34 [TANK] active=0 ready=1 held=0 up=-0.05,0.02,-0.67
+3.67 Pet=Ditto act=0 auto=0 cue=5 evo=0 form=0 imu=70 retries=33 heap=24600 time=6936
+3.67 Accel -0.05 0.01 -0.67 checks=17 rejected=1
+3.68 [I2C] reads=579 wire=11 bad=22 norm=0
+3.68 [IMU] cycles=513 failed=0 overflow=0 gaps=0
+4.34 Pet=Ditto act=0 auto=0 cue=0 evo=0 form=0 imu=70 retries=36 heap=24600 time=7604
+4.34 Accel -0.04 0.03 -0.67 checks=19 rejected=2
+4.34 [I2C] reads=642 wire=12 bad=24 norm=0
+4.34 [IMU] cycles=569 failed=0 overflow=0 gaps=0
+4.35 [VIEW] current=6 saved=6
+4.35 [GUIDE] enabled=1 entryMs=5000 opening=0
+4.35 [TANK] active=0 ready=1 held=0 up=-0.05,0.02,-0.67
+5.03 Pet=Ditto act=0 auto=0 cue=0 evo=0 form=0 imu=70 retries=41 heap=24600 time=8279
+5.03 Accel -0.01 -0.06 -0.68 checks=24 rejected=2
+5.03 [I2C] reads=717 wire=13 bad=28 norm=0
+5.03 [IMU] cycles=626 failed=0 overflow=0 gaps=0
+5.36 [VIEW] current=6 saved=6
+5.36 [GUIDE] enabled=1 entryMs=5000 opening=0
+5.36 [TANK] active=0 ready=1 held=0 up=-0.05,0.02,-0.67
+5.69 Pet=Ditto act=0 auto=0 cue=0 evo=0 form=0 imu=70 retries=47 heap=24600 time=8946
+5.69 Accel -0.05 0.01 -0.68 checks=26 rejected=2
+5.69 [I2C] reads=779 wire=14 bad=34 norm=0
+5.69 [IMU] cycles=681 failed=0 overflow=0 gaps=0
+6.34 Pet=Ditto act=0 auto=0 cue=0 evo=0 form=0 imu=70 retries=51 heap=24600 time=9602
+6.34 Accel -0.05 0.02 -0.66 checks=27 rejected=2
+6.34 [I2C] reads=840 wire=14 bad=37 norm=0
+6.34 [IMU] cycles=737 failed=0 overflow=0 gaps=0
+6.52 [VIEW] current=6 saved=6
+6.52 [GUIDE] enabled=1 entryMs=5000 opening=0
+6.52 [TANK] active=0 ready=1 held=0 up=-0.05,0.02,-0.67
+7.07 Pet=Ditto act=13 auto=1 cue=0 evo=0 form=0 imu=70 retries=55 heap=24600 time=10316
+7.07 Accel 0.02 -0.13 -0.70 checks=34 rejected=3
+7.07 [I2C] reads=920 wire=14 bad=42 norm=0
+7.07 [IMU] cycles=796 failed=0 overflow=0 gaps=0
+7.58 [VIEW] current=6 saved=6
+7.59 [GUIDE] enabled=1 entryMs=5000 opening=0
+7.59 [TANK] active=0 ready=1 held=0 up=-0.05,0.02,-0.67
+7.76 Pet=Ditto act=13 auto=1 cue=0 evo=0 form=0 imu=70 retries=63 heap=24600 time=11015
+7.76 Accel -0.05 0.03 -0.67 checks=49 rejected=3
+7.76 [I2C] reads=1008 wire=17 bad=46 norm=0
+7.76 [IMU] cycles=851 failed=0 overflow=0 gaps=0
+8.45 Pet=Ditto act=13 auto=1 cue=0 evo=0 form=0 imu=70 retries=68 heap=24600 time=11712
+8.45 Accel -0.04 0.01 -0.66 checks=49 rejected=3
+8.45 [I2C] reads=1071 wire=17 bad=51 norm=0
+8.45 [IMU] cycles=909 failed=0 overflow=0 gaps=0
+8.63 [VIEW] current=6 saved=6
+8.63 [GUIDE] enabled=1 entryMs=5000 opening=0
+8.64 [TANK] active=0 ready=1 held=0 up=-0.05,0.02,-0.66
+9.15 Pet=Ditto act=10 auto=0 cue=1 evo=0 form=0 imu=70 retries=73 heap=24600 time=12413
+9.15 Accel -0.05 0.01 -0.67 checks=51 rejected=4
+9.15 [I2C] reads=1139 wire=17 bad=56 norm=0
+9.16 [IMU] cycles=968 failed=0 overflow=0 gaps=0
+9.76 [VIEW] current=6 saved=6
+9.76 [GUIDE] enabled=1 entryMs=5000 opening=0
+9.76 [TANK] active=0 ready=1 held=0 up=-0.05,0.02,-0.67
+9.82 Pet=Lapras act=0 auto=0 cue=5 evo=0 form=0 imu=70 retries=75 heap=24600 time=13070
+9.82 Accel -0.05 0.03 -0.67 checks=52 rejected=4
+9.82 [I2C] reads=1199 wire=17 bad=58 norm=0
+9.82 [IMU] cycles=1025 failed=0 overflow=0 gaps=0
+10.49 Pet=Lapras act=0 auto=0 cue=5 evo=0 form=0 imu=70 retries=81 heap=24600 time=13747
+10.5 Accel -0.04 0.01 -0.66 checks=54 rejected=5
+10.5 [I2C] reads=1266 wire=18 bad=63 norm=0
+10.5 [IMU] cycles=1082 failed=0 overflow=0 gaps=0
+10.85 [VIEW] current=6 saved=6
+10.85 [GUIDE] enabled=1 entryMs=5000 opening=0
+10.86 [TANK] active=0 ready=1 held=0 up=-0.05,0.02,-0.67
+11.15 Pet=Lapras act=0 auto=0 cue=0 evo=0 form=0 imu=70 retries=84 heap=24600 time=14409
+11.15 Accel -0.05 0.01 -0.66 checks=55 rejected=5
+11.15 [I2C] reads=1327 wire=19 bad=65 norm=0
+11.15 [IMU] cycles=1138 failed=0 overflow=0 gaps=0
+11.81 Pet=Lapras act=0 auto=0 cue=0 evo=0 form=0 imu=70 retries=87 heap=24600 time=15061
+11.81 Accel -0.06 0.04 -0.66 checks=55 rejected=5
+11.81 [I2C] reads=1386 wire=22 bad=65 norm=0
+11.81 [IMU] cycles=1194 failed=0 overflow=0 gaps=0
+11.99 [VIEW] current=6 saved=6
+11.99 [GUIDE] enabled=1 entryMs=5000 opening=0
+11.99 [TANK] active=0 ready=1 held=0 up=-0.05,0.02,-0.67
+12.46 Pet=Lapras act=0 auto=0 cue=0 evo=0 form=0 imu=70 retries=90 heap=24600 time=15715
+12.46 Accel -0.05 0.02 -0.67 checks=55 rejected=5
+12.46 [I2C] reads=1445 wire=24 bad=66 norm=0
+12.46 [IMU] cycles=1250 failed=0 overflow=0 gaps=0
+13.12 Pet=Lapras act=16 auto=1 cue=0 evo=0 form=0 imu=70 retries=90 heap=24600 time=16380
+13.12 Accel -0.05 0.02 -0.66 checks=56 rejected=5
+13.12 [I2C] reads=1504 wire=24 bad=66 norm=0
+13.12 [IMU] cycles=1307 failed=0 overflow=0 gaps=0
+13.12 [VIEW] current=6 saved=6
+13.12 [GUIDE] enabled=1 entryMs=5000 opening=0
+13.12 [TANK] active=0 ready=1 held=0 up=-0.05,0.02,-0.67
+13.76 Pet=Psyduck act=0 auto=0 cue=5 evo=0 form=0 imu=70 retries=96 heap=24600 time=17032
+13.76 Accel -0.05 0.02 -0.67 checks=59 rejected=6
+13.76 [I2C] reads=1570 wire=24 bad=73 norm=0
+13.76 [IMU] cycles=1360 failed=0 overflow=0 gaps=0
+14.24 [VIEW] current=6 saved=6
+14.24 [GUIDE] enabled=1 entryMs=5000 opening=0
+14.24 [TANK] active=0 ready=1 held=0 up=-0.05,0.02,-0.67
+14.43 Pet=Psyduck act=0 auto=0 cue=5 evo=0 form=0 imu=70 retries=100 heap=24600 time=17696
+14.43 Accel -0.05 0.02 -0.68 checks=59 rejected=6
+14.43 [I2C] reads=1629 wire=24 bad=76 norm=0
+14.43 [IMU] cycles=1416 failed=0 overflow=0 gaps=0
+15.08 Pet=Psyduck act=0 auto=0 cue=0 evo=0 form=0 imu=70 retries=106 heap=24600 time=18351
+15.08 Accel -0.05 0.02 -0.67 checks=59 rejected=6
+15.08 [I2C] reads=1689 wire=25 bad=81 norm=0
+15.08 [IMU] cycles=1470 failed=0 overflow=0 gaps=0
+15.27 [VIEW] current=6 saved=6
+15.27 [GUIDE] enabled=1 entryMs=5000 opening=0
+15.27 [TANK] active=0 ready=1 held=0 up=-0.05,0.02,-0.67
+15.77 Pet=Psyduck act=0 auto=0 cue=0 evo=0 form=0 imu=70 retries=109 heap=24600 time=19044
+15.77 Accel -0.05 0.03 -0.66 checks=61 rejected=6
+15.77 [I2C] reads=1754 wire=25 bad=84 norm=0
+15.77 [IMU] cycles=1528 failed=0 overflow=0 gaps=0
+16.41 [VIEW] current=6 saved=6
+16.41 [GUIDE] enabled=1 entryMs=5000 opening=0
+16.41 [TANK] active=0 ready=1 held=0 up=-0.05,0.02,-0.67
+16.46 Pet=Gengar act=0 auto=0 cue=5 evo=0 form=0 imu=70 retries=109 heap=24600 time=19723
+16.46 Accel -0.04 -0.01 -0.67 checks=62 rejected=6
+16.46 [I2C] reads=1815 wire=25 bad=84 norm=0
+16.46 [IMU] cycles=1587 failed=0 overflow=0 gaps=0
+17.16 Pet=Gengar act=0 auto=0 cue=5 evo=0 form=0 imu=70 retries=116 heap=24600 time=20420
+17.16 Accel -0.05 0.02 -0.66 checks=62 rejected=6
+17.16 [I2C] reads=1879 wire=28 bad=89 norm=0
+17.16 [IMU] cycles=1643 failed=0 overflow=0 gaps=0
+17.52 [VIEW] current=6 saved=6
+17.52 [GUIDE] enabled=1 entryMs=5000 opening=0
+17.52 [TANK] active=0 ready=1 held=0 up=-0.05,0.02,-0.67
+17.82 Pet=Gengar act=0 auto=0 cue=0 evo=0 form=0 imu=70 retries=121 heap=24600 time=21089
+17.83 Accel -0.06 0.03 -0.65 checks=65 rejected=6
+17.83 [I2C] reads=1945 wire=29 bad=92 norm=0
+17.83 [IMU] cycles=1699 failed=0 overflow=0 gaps=0
+18.52 Pet=Gengar act=0 auto=0 cue=0 evo=0 form=0 imu=70 retries=124 heap=24600 time=21785
+18.52 Accel -0.06 0.03 -0.68 checks=65 rejected=6
+18.52 [I2C] reads=2007 wire=30 bad=94 norm=0
+18.52 [IMU] cycles=1758 failed=0 overflow=0 gaps=0
+18.52 [VIEW] current=6 saved=6
+18.52 [GUIDE] enabled=1 entryMs=5000 opening=0
+18.52 [TANK] active=0 ready=1 held=0 up=-0.05,0.02,-0.67
+19.2 Pet=Gengar act=23 auto=1 cue=0 evo=0 form=0 imu=70 retries=127 heap=24600 time=22467
+19.2 Accel -0.03 -0.04 -0.67 checks=69 rejected=6
+19.2 [I2C] reads=2075 wire=30 bad=98 norm=0
+19.2 [IMU] cycles=1814 failed=0 overflow=0 gaps=0
+19.68 [VIEW] current=6 saved=6
+19.68 [GUIDE] enabled=1 entryMs=5000 opening=0
+19.68 [TANK] active=0 ready=1 held=0 up=-0.05,0.02,-0.67
+19.87 Pet=Gengar act=23 auto=1 cue=0 evo=0 form=0 imu=70 retries=133 heap=24600 time=23136
+19.87 Accel -0.04 0.03 -0.67 checks=74 rejected=6
+19.87 [I2C] reads=2145 wire=33 bad=100 norm=0
+19.87 [IMU] cycles=1869 failed=0 overflow=0 gaps=0
+20.56 Pet=Gengar act=23 auto=1 cue=0 evo=0 form=0 imu=70 retries=136 heap=24600 time=23830
+20.56 Accel -0.19 0.04 -0.64 checks=85 rejected=6
+20.56 [I2C] reads=2225 wire=33 bad=103 norm=0
+20.56 [IMU] cycles=1924 failed=0 overflow=0 gaps=0
+20.76 [VIEW] current=6 saved=6
+20.76 [GUIDE] enabled=1 entryMs=5000 opening=0
+20.76 [TANK] active=0 ready=1 held=0 up=-0.05,0.02,-0.67
+21.24 Pet=Gengar act=23 auto=1 cue=0 evo=0 form=0 imu=70 retries=139 heap=24600 time=24505
+21.24 Accel -0.01 -0.01 -0.66 checks=90 rejected=6
+21.24 [I2C] reads=2294 wire=34 bad=105 norm=0
+21.24 [IMU] cycles=1980 failed=0 overflow=0 gaps=0
+21.85 [VIEW] current=6 saved=6
+21.85 [GUIDE] enabled=1 entryMs=5000 opening=0
+21.85 [TANK] active=0 ready=1 held=0 up=-0.06,0.01,-0.67
+21.89 Pet=Gengar act=23 auto=1 cue=0 evo=0 form=0 imu=70 retries=144 heap=24512 time=25163
+21.89 Accel -0.04 0.02 -0.66 checks=90 rejected=6
+21.89 [I2C] reads=2355 wire=37 bad=107 norm=0
+21.89 [IMU] cycles=2036 failed=0 overflow=0 gaps=0
+22.55 Pet=Gengar act=23 auto=1 cue=0 evo=0 form=0 imu=70 retries=144 heap=24512 time=25817
+22.55 Accel -0.07 0.01 -0.67 checks=90 rejected=6
+22.55 [I2C] reads=2411 wire=37 bad=107 norm=0
+22.55 [IMU] cycles=2092 failed=0 overflow=0 gaps=0
+22.86 [VIEW] current=6 saved=6
+22.87 [GUIDE] enabled=1 entryMs=5000 opening=0
+22.87 [TANK] active=0 ready=1 held=0 up=-0.06,0.01,-0.67
+23.23 Pet=Gengar act=23 auto=1 cue=0 evo=0 form=0 imu=70 retries=148 heap=24512 time=26504
+23.23 Accel -0.07 -0.01 -0.66 checks=90 rejected=6
+23.24 [I2C] reads=2473 wire=37 bad=111 norm=0
+23.24 [IMU] cycles=2150 failed=0 overflow=0 gaps=0
+23.86 [VIEW] current=6 saved=6
+23.86 [GUIDE] enabled=1 entryMs=5000 opening=0
+23.86 [TANK] active=0 ready=1 held=0 up=-0.06,0.01,-0.67
+23.92 Pet=Gengar act=23 auto=1 cue=0 evo=0 form=0 imu=70 retries=150 heap=24512 time=27176
+23.92 Accel -0.07 -0.04 -0.67 checks=90 rejected=6
+23.92 [I2C] reads=2534 wire=37 bad=114 norm=0
+23.92 [IMU] cycles=2208 failed=0 overflow=0 gaps=0
+24.58 Pet=Gengar act=0 auto=1 cue=0 evo=0 form=0 imu=70 retries=157 heap=24512 time=27844
+24.58 Accel -0.06 0.01 -0.66 checks=93 rejected=6
+24.58 [I2C] reads=2600 wire=38 bad=119 norm=0
+24.58 [IMU] cycles=2262 failed=0 overflow=0 gaps=0
+24.93 [VIEW] current=6 saved=6
+24.93 [GUIDE] enabled=1 entryMs=5000 opening=0
+24.93 [TANK] active=0 ready=1 held=0 up=-0.06,0.01,-0.67
+25.23 Pet=Gengar act=0 auto=1 cue=0 evo=0 form=0 imu=70 retries=160 heap=24512 time=28494
+25.23 Accel -0.08 0.01 -0.67 checks=93 rejected=6
+25.23 [I2C] reads=2658 wire=38 bad=122 norm=0
+25.23 [IMU] cycles=2317 failed=0 overflow=0 gaps=0
+25.89 Pet=Gengar act=0 auto=1 cue=0 evo=0 form=0 imu=70 retries=169 heap=24512 time=29147
+25.89 Accel -0.06 0.00 -0.66 checks=93 rejected=6
+25.89 [I2C] reads=2722 wire=41 bad=129 norm=0
+25.89 [IMU] cycles=2371 failed=0 overflow=0 gaps=0
+26.09 [VIEW] current=6 saved=6
+26.09 [GUIDE] enabled=1 entryMs=5000 opening=0
+26.09 [TANK] active=0 ready=1 held=0 up=-0.06,0.01,-0.67
+26.53 Pet=Gengar act=0 auto=1 cue=0 evo=0 form=0 imu=70 retries=172 heap=24512 time=29799
+26.53 Accel -0.06 0.01 -0.67 checks=93 rejected=6
+26.53 [I2C] reads=2780 wire=41 bad=131 norm=0
+26.53 [IMU] cycles=2427 failed=0 overflow=0 gaps=0
+27.18 Pet=Gengar act=0 auto=1 cue=0 evo=0 form=0 imu=70 retries=175 heap=24512 time=30449
+27.18 Accel -0.03 -0.01 -0.67 checks=93 rejected=6
+27.18 [I2C] reads=2838 wire=41 bad=134 norm=0
+27.18 [IMU] cycles=2482 failed=0 overflow=0 gaps=0
+27.18 [VIEW] current=6 saved=6
+27.18 [GUIDE] enabled=1 entryMs=5000 opening=0
+27.18 [TANK] active=0 ready=1 held=0 up=-0.06,0.01,-0.67
+27.84 Pet=Gengar act=24 auto=1 cue=0 evo=0 form=0 imu=70 retries=183 heap=24512 time=31105
+27.84 Accel -0.06 0.02 -0.65 checks=94 rejected=6
+27.84 [I2C] reads=2902 wire=42 bad=141 norm=0
+27.84 [IMU] cycles=2536 failed=0 overflow=0 gaps=0
+28.17 [VIEW] current=6 saved=6
+28.17 [GUIDE] enabled=1 entryMs=5000 opening=0
+28.17 [TANK] active=0 ready=1 held=0 up=-0.06,0.01,-0.67
+28.54 Pet=Gengar act=24 auto=1 cue=0 evo=0 form=0 imu=70 retries=188 heap=24512 time=31808
+28.55 Accel -0.06 0.00 -0.67 checks=94 rejected=6
+28.55 [I2C] reads=2966 wire=42 bad=146 norm=0
+28.55 [IMU] cycles=2595 failed=0 overflow=0 gaps=0
+29.21 Pet=Gengar act=24 auto=1 cue=0 evo=0 form=0 imu=70 retries=196 heap=24512 time=32475
+29.22 Accel -0.06 0.00 -0.67 checks=96 rejected=6
+29.22 [I2C] reads=3032 wire=45 bad=151 norm=0
+29.22 [IMU] cycles=2650 failed=0 overflow=0 gaps=0
+29.22 [VIEW] current=6 saved=6
+29.22 [GUIDE] enabled=1 entryMs=5000 opening=0
+29.22 [TANK] active=0 ready=1 held=0 up=-0.06,0.01,-0.67
+29.87 Pet=Gengar act=24 auto=1 cue=0 evo=0 form=0 imu=70 retries=198 heap=24512 time=33134
+29.87 Accel -0.06 0.00 -0.67 checks=96 rejected=6
+29.87 [I2C] reads=3091 wire=46 bad=152 norm=0
+29.87 [IMU] cycles=2707 failed=0 overflow=0 gaps=0
+30.18 [VIEW] current=6 saved=6
+30.18 [GUIDE] enabled=1 entryMs=5000 opening=0
+30.18 [TANK] active=0 ready=1 held=0 up=-0.06,0.01,-0.67
+30.54 Pet=Gengar act=0 auto=1 cue=0 evo=0 form=0 imu=70 retries=203 heap=24468 time=33803
+30.54 Accel -0.06 -0.01 -0.67 checks=96 rejected=6
+30.54 [I2C] reads=3151 wire=47 bad=156 norm=0
+30.54 [IMU] cycles=2762 failed=0 overflow=0 gaps=0
+31.24 Pet=Gengar act=0 auto=1 cue=0 evo=0 form=0 imu=70 retries=207 heap=24468 time=34501
+31.24 Accel -0.06 0.00 -0.66 checks=96 rejected=6
+31.24 [I2C] reads=3215 wire=48 bad=159 norm=0
+31.24 [IMU] cycles=2822 failed=0 overflow=0 gaps=0
+31.24 [VIEW] current=6 saved=6
+31.24 [GUIDE] enabled=1 entryMs=5000 opening=0
+31.24 [TANK] active=0 ready=1 held=0 up=-0.06,0.01,-0.67
+31.9 Pet=Gengar act=0 auto=1 cue=0 evo=0 form=0 imu=70 retries=216 heap=24468 time=35162
+31.9 Accel -0.05 0.00 -0.66 checks=96 rejected=6
+31.9 [I2C] reads=3280 wire=51 bad=166 norm=0
+31.9 [IMU] cycles=2877 failed=0 overflow=0 gaps=0
+32.4 [VIEW] current=6 saved=6
+32.4 [GUIDE] enabled=1 entryMs=5000 opening=0
+32.4 [TANK] active=0 ready=1 held=0 up=-0.06,0.01,-0.67
+32.54 Pet=Gengar act=0 auto=1 cue=0 evo=0 form=0 imu=70 retries=222 heap=24468 time=35812
+32.55 Accel -0.07 0.01 -0.66 checks=96 rejected=6
+32.55 [I2C] reads=3341 wire=53 bad=169 norm=0
+32.55 [IMU] cycles=2931 failed=0 overflow=0 gaps=0
+33.24 Pet=Gengar act=23 auto=1 cue=0 evo=0 form=0 imu=70 retries=226 heap=24468 time=36503
+33.24 Accel -0.07 0.01 -0.67 checks=98 rejected=6
+33.24 [I2C] reads=3406 wire=53 bad=174 norm=0
+33.24 [IMU] cycles=2989 failed=0 overflow=0 gaps=0
+33.43 [VIEW] current=6 saved=6
+33.43 [GUIDE] enabled=1 entryMs=5000 opening=0
+33.44 [TANK] active=0 ready=1 held=0 up=-0.06,0.01,-0.67
+33.91 Pet=Gengar act=23 auto=1 cue=0 evo=0 form=0 imu=70 retries=234 heap=24468 time=37173
+33.91 Accel -0.06 0.01 -0.67 checks=98 rejected=6
+33.91 [I2C] reads=3468 wire=54 bad=180 norm=0
+33.91 [IMU] cycles=3044 failed=0 overflow=0 gaps=0
+34.57 Pet=Gengar act=23 auto=1 cue=0 evo=0 form=0 imu=70 retries=242 heap=24468 time=37833
+34.57 Accel -0.06 0.00 -0.66 checks=98 rejected=6
+34.57 [I2C] reads=3532 wire=56 bad=186 norm=0
+34.57 [IMU] cycles=3100 failed=0 overflow=0 gaps=0
+34.57 [VIEW] current=6 saved=6
+34.57 [GUIDE] enabled=1 entryMs=5000 opening=0
+34.57 [TANK] active=0 ready=1 held=0 up=-0.06,0.01,-0.67
+35.23 Pet=Gengar act=23 auto=1 cue=0 evo=0 form=0 imu=70 retries=247 heap=24468 time=38494
+35.23 Accel -0.06 0.01 -0.66 checks=98 rejected=6
+35.23 [I2C] reads=3593 wire=56 bad=191 norm=0
+35.23 [IMU] cycles=3156 failed=0 overflow=0 gaps=0
+35.56 [VIEW] current=6 saved=6
+35.56 [GUIDE] enabled=1 entryMs=5000 opening=0
+35.56 [TANK] active=0 ready=1 held=0 up=-0.06,0.01,-0.67
+35.88 Pet=Gengar act=23 auto=1 cue=0 evo=0 form=0 imu=70 retries=249 heap=24468 time=39153
+35.88 Accel -0.06 0.01 -0.66 checks=98 rejected=6
+35.88 [I2C] reads=3651 wire=57 bad=192 norm=0
+35.88 [IMU] cycles=3212 failed=0 overflow=0 gaps=0
+36.54 Pet=Gengar act=23 auto=1 cue=0 evo=0 form=0 imu=70 retries=252 heap=24468 time=39808
+36.54 Accel -0.06 0.01 -0.67 checks=98 rejected=6
+36.54 [I2C] reads=3709 wire=59 bad=193 norm=0
+36.54 [IMU] cycles=3267 failed=0 overflow=0 gaps=0
+36.54 [VIEW] current=6 saved=6
+36.54 [GUIDE] enabled=1 entryMs=5000 opening=0
+36.54 [TANK] active=0 ready=1 held=0 up=-0.06,0.01,-0.67
+37.25 Pet=Gengar act=23 auto=1 cue=0 evo=0 form=0 imu=70 retries=255 heap=24468 time=40511
+37.25 Accel -0.06 0.01 -0.67 checks=99 rejected=6
+37.25 [I2C] reads=3773 wire=59 bad=196 norm=0
+37.25 [IMU] cycles=3326 failed=0 overflow=0 gaps=0
+37.59 [VIEW] current=6 saved=6
+37.59 [GUIDE] enabled=1 entryMs=5000 opening=0
+37.59 [TANK] active=0 ready=1 held=0 up=-0.06,0.01,-0.67
+37.91 Pet=Gengar act=23 auto=1 cue=0 evo=0 form=0 imu=70 retries=259 heap=24468 time=41170
+37.91 Accel -0.06 -0.00 -0.66 checks=103 rejected=6
+37.91 [I2C] reads=3840 wire=59 bad=200 norm=0
+37.91 [IMU] cycles=3381 failed=0 overflow=0 gaps=0
+38.61 Pet=Gengar act=24 auto=0 cue=1 evo=0 form=0 imu=70 retries=264 heap=24468 time=41872
+38.61 Accel -0.06 0.01 -0.66 checks=103 rejected=6
+38.61 [I2C] reads=3904 wire=60 bad=204 norm=0
+38.61 [IMU] cycles=3440 failed=0 overflow=0 gaps=0
+38.62 [VIEW] current=6 saved=6
+38.62 [GUIDE] enabled=1 entryMs=5000 opening=0
+38.62 [TANK] active=0 ready=1 held=0 up=-0.06,0.01,-0.67
+39.28 Pet=Gengar act=24 auto=0 cue=0 evo=0 form=0 imu=70 retries=265 heap=24468 time=42541
+39.29 Accel -0.06 0.00 -0.66 checks=103 rejected=6
+39.29 [I2C] reads=3964 wire=60 bad=206 norm=0
+39.29 [IMU] cycles=3498 failed=0 overflow=0 gaps=0
+39.79 [VIEW] current=6 saved=6
+39.79 [GUIDE] enabled=1 entryMs=5000 opening=0
+39.79 [TANK] active=0 ready=1 held=0 up=-0.06,0.01,-0.67
+39.95 Pet=Gengar act=24 auto=0 cue=0 evo=0 form=0 imu=70 retries=271 heap=24468 time=43206
+39.95 Accel -0.07 0.00 -0.66 checks=103 rejected=6
+39.95 [I2C] reads=4025 wire=61 bad=210 norm=0
+39.95 [IMU] cycles=3554 failed=0 overflow=0 gaps=0
+40.62 Pet=Gengar act=0 auto=0 cue=0 evo=0 form=0 imu=70 retries=276 heap=24468 time=43884
+40.62 Accel -0.05 0.01 -0.66 checks=103 rejected=6
+40.62 [I2C] reads=4087 wire=62 bad=214 norm=0
+40.62 [IMU] cycles=3611 failed=0 overflow=0 gaps=0
+40.82 [VIEW] current=6 saved=6
+40.82 [GUIDE] enabled=1 entryMs=5000 opening=0
+40.82 [TANK] active=0 ready=1 held=0 up=-0.06,0.01,-0.67
+41.27 Pet=Gengar act=0 auto=0 cue=0 evo=0 form=0 imu=70 retries=282 heap=24468 time=44534
+41.27 Accel -0.06 0.01 -0.67 checks=103 rejected=6
+41.27 [I2C] reads=4147 wire=64 bad=218 norm=0
+41.27 [IMU] cycles=3665 failed=0 overflow=0 gaps=0
+41.92 Pet=Gengar act=0 auto=0 cue=0 evo=0 form=0 imu=70 retries=283 heap=24468 time=45187
+41.92 Accel -0.06 0.01 -0.67 checks=103 rejected=6
+41.92 [I2C] reads=4204 wire=64 bad=219 norm=0
+41.92 [IMU] cycles=3721 failed=0 overflow=0 gaps=0
+41.92 [VIEW] current=6 saved=6
+41.92 [GUIDE] enabled=1 entryMs=5000 opening=0
+41.92 [TANK] active=0 ready=1 held=0 up=-0.06,0.01,-0.67
+42.58 Pet=Gengar act=0 auto=0 cue=0 evo=0 form=0 imu=70 retries=291 heap=24468 time=45849
+42.58 Accel -0.07 0.01 -0.67 checks=105 rejected=6
+42.59 [I2C] reads=4270 wire=64 bad=227 norm=0
+42.59 [IMU] cycles=3775 failed=0 overflow=0 gaps=0
+43.08 [VIEW] current=6 saved=6
+43.08 [GUIDE] enabled=1 entryMs=5000 opening=0
+43.09 [TANK] active=0 ready=1 held=0 up=-0.06,0.01,-0.67
+43.24 Pet=Gengar act=0 auto=0 cue=0 evo=0 form=0 imu=70 retries=294 heap=24468 time=46499
+43.24 Accel -0.06 0.01 -0.66 checks=106 rejected=6
+43.24 [I2C] reads=4330 wire=66 bad=228 norm=0
+43.24 [IMU] cycles=3830 failed=0 overflow=0 gaps=0
+43.91 Pet=Gengar act=24 auto=1 cue=0 evo=0 form=0 imu=70 retries=295 heap=24468 time=47182
+43.91 Accel -0.06 0.01 -0.67 checks=106 rejected=6
+43.91 [I2C] reads=4390 wire=66 bad=229 norm=0
+43.92 [IMU] cycles=3889 failed=0 overflow=0 gaps=0
+44.12 [VIEW] current=6 saved=6
+44.12 [GUIDE] enabled=1 entryMs=5000 opening=0
+44.12 [TANK] active=0 ready=1 held=0 up=-0.06,0.01,-0.67
+44.61 Pet=Gengar act=24 auto=1 cue=0 evo=0 form=0 imu=70 retries=298 heap=24468 time=47866
+44.61 Accel -0.06 0.01 -0.65 checks=106 rejected=6
+44.61 [I2C] reads=4452 wire=67 bad=231 norm=0
+44.61 [IMU] cycles=3948 failed=0 overflow=0 gaps=0
+45.1 [VIEW] current=6 saved=6
+45.1 [GUIDE] enabled=1 entryMs=5000 opening=0
+45.1 [TANK] active=0 ready=1 held=0 up=-0.06,0.01,-0.67
+45.27 Pet=Gengar act=24 auto=1 cue=0 evo=0 form=0 imu=70 retries=302 heap=24468 time=48534
+45.27 Accel -0.07 0.01 -0.66 checks=106 rejected=6
+45.27 [I2C] reads=4512 wire=68 bad=234 norm=0
+45.27 [IMU] cycles=4004 failed=0 overflow=0 gaps=0
+45.97 Pet=Gengar act=24 auto=1 cue=0 evo=0 form=0 imu=70 retries=305 heap=24468 time=49232
+45.97 Accel -0.07 0.01 -0.68 checks=106 rejected=6
+45.97 [I2C] reads=4576 wire=69 bad=237 norm=0
+45.97 [IMU] cycles=4064 failed=0 overflow=0 gaps=0
+46.18 [VIEW] current=6 saved=6
+46.18 [GUIDE] enabled=1 entryMs=5000 opening=0
+46.18 [TANK] active=0 ready=1 held=0 up=-0.06,0.01,-0.67
+46.62 Pet=Gengar act=0 auto=1 cue=0 evo=0 form=0 imu=70 retries=308 heap=24468 time=49888
+46.62 Accel -0.06 -0.00 -0.67 checks=106 rejected=6
+46.62 [I2C] reads=4633 wire=70 bad=238 norm=0
+46.62 [IMU] cycles=4119 failed=0 overflow=0 gaps=0
+47.3 Pet=Eevee act=0 auto=0 cue=0 evo=0 form=0 imu=70 retries=315 heap=24468 time=50553
+47.3 Accel -0.05 0.00 -0.67 checks=106 rejected=6
+47.3 [I2C] reads=4698 wire=71 bad=245 norm=0
+47.3 [IMU] cycles=4176 failed=0 overflow=0 gaps=0
+47.3 [VIEW] current=6 saved=6
+47.3 [GUIDE] enabled=1 entryMs=5000 opening=0
+47.3 [TANK] active=0 ready=1 held=0 up=-0.06,0.01,-0.67
+47.98 Pet=Eevee act=0 auto=0 cue=0 evo=0 form=0 imu=70 retries=318 heap=24468 time=51246
+47.98 Accel -0.07 0.01 -0.67 checks=106 rejected=6
+47.98 [I2C] reads=4759 wire=71 bad=247 norm=0
+47.98 [IMU] cycles=4235 failed=0 overflow=0 gaps=0
+48.3 [VIEW] current=6 saved=6
+48.3 [GUIDE] enabled=1 entryMs=5000 opening=0
+48.3 [TANK] active=0 ready=1 held=0 up=-0.06,0.00,-0.67
+48.67 Pet=Eevee act=0 auto=0 cue=0 evo=0 form=0 imu=70 retries=320 heap=24468 time=51928
+48.67 Accel -0.07 -0.00 -0.67 checks=107 rejected=6
+48.67 [I2C] reads=4822 wire=72 bad=248 norm=0
+48.67 [IMU] cycles=4294 failed=0 overflow=0 gaps=0
+49.35 Pet=Eevee act=0 auto=0 cue=0 evo=0 form=0 imu=70 retries=321 heap=24468 time=52612
+49.35 Accel -0.09 0.05 -0.65 checks=109 rejected=6
+49.35 [I2C] reads=4885 wire=73 bad=248 norm=0
+49.35 [IMU] cycles=4352 failed=0 overflow=0 gaps=0
+49.4 [VIEW] current=6 saved=6
+49.4 [GUIDE] enabled=1 entryMs=5000 opening=0
+49.4 [TANK] active=0 ready=1 held=0 up=-0.06,0.00,-0.67
+50.02 Pet=Eevee act=29 auto=0 cue=3 evo=0 form=0 imu=70 retries=323 heap=24468 time=53282
+50.02 Accel -0.06 0.08 -0.64 checks=117 rejected=6
+50.02 [I2C] reads=4959 wire=74 bad=250 norm=0
+50.02 [IMU] cycles=4407 failed=0 overflow=0 gaps=0
+50.51 [VIEW] current=6 saved=6
+50.51 [GUIDE] enabled=1 entryMs=5000 opening=0
+50.51 [TANK] active=0 ready=1 held=0 up=-0.06,0.01,-0.67
+50.68 Pet=Eevee act=29 auto=0 cue=3 evo=0 form=0 imu=70 retries=327 heap=24468 time=53934
+50.68 Accel -0.06 0.04 -0.67 checks=123 rejected=6
+50.68 [I2C] reads=5029 wire=75 bad=253 norm=0
+50.68 [IMU] cycles=4461 failed=0 overflow=0 gaps=0
+51.36 Pet=Eevee act=29 auto=0 cue=3 evo=0 form=0 imu=70 retries=335 heap=24468 time=54619
+51.36 Accel -0.05 0.02 -0.67 checks=136 rejected=6
+51.36 [I2C] reads=5114 wire=77 bad=258 norm=0
+51.36 [IMU] cycles=4513 failed=0 overflow=0 gaps=0
+51.53 [VIEW] current=6 saved=6
+51.53 [GUIDE] enabled=1 entryMs=5000 opening=0
+51.53 [TANK] active=0 ready=1 held=0 up=-0.05,0.01,-0.67
+52.01 Pet=Eevee act=29 auto=0 cue=3 evo=0 form=0 imu=70 retries=342 heap=24468 time=55273
+52.01 Accel -0.06 0.03 -0.66 checks=141 rejected=6
+52.01 [I2C] reads=5183 wire=79 bad=263 norm=0
+52.01 [IMU] cycles=4566 failed=0 overflow=0 gaps=0
+52.64 [VIEW] current=6 saved=6
+52.64 [GUIDE] enabled=1 entryMs=5000 opening=0
+52.64 [TANK] active=0 ready=1 held=0 up=-0.05,0.01,-0.67
+52.69 Pet=Eevee act=29 auto=0 cue=0 evo=0 form=0 imu=70 retries=349 heap=24468 time=55952
+52.69 Accel -0.05 0.02 -0.67 checks=141 rejected=6
+52.69 [I2C] reads=5248 wire=81 bad=268 norm=0
+52.69 [IMU] cycles=4624 failed=0 overflow=0 gaps=0
+53.38 Pet=Eevee act=29 auto=0 cue=0 evo=0 form=0 imu=70 retries=353 heap=24468 time=56643
+53.38 Accel -0.03 0.02 -0.67 checks=142 rejected=6
+53.38 [I2C] reads=5312 wire=81 bad=272 norm=0
+53.38 [IMU] cycles=4682 failed=0 overflow=0 gaps=0
+53.69 [VIEW] current=6 saved=6
+53.69 [GUIDE] enabled=1 entryMs=5000 opening=0
+53.69 [TANK] active=0 ready=1 held=0 up=-0.05,0.02,-0.67
+54.07 Pet=Eevee act=29 auto=0 cue=0 evo=0 form=0 imu=70 retries=355 heap=24468 time=57333
+54.07 Accel -0.07 -0.01 -0.66 checks=144 rejected=6
+54.07 [I2C] reads=5376 wire=82 bad=273 norm=0
+54.07 [IMU] cycles=4740 failed=0 overflow=0 gaps=0
+54.69 [VIEW] current=6 saved=6
+54.69 [GUIDE] enabled=1 entryMs=5000 opening=0
+54.69 [TANK] active=0 ready=1 held=0 up=-0.05,0.02,-0.67
+54.74 Pet=Eevee act=29 auto=0 cue=0 evo=0 form=0 imu=70 retries=357 heap=24468 time=58007
+54.74 Accel -0.12 0.03 -0.65 checks=147 rejected=6
+54.74 [I2C] reads=5444 wire=82 bad=275 norm=0
+54.74 [IMU] cycles=4797 failed=0 overflow=0 gaps=0
+55.44 Pet=Eevee act=29 auto=0 cue=0 evo=0 form=0 imu=70 retries=364 heap=24468 time=58697
+55.44 Accel -0.06 0.04 -0.68 checks=154 rejected=6
+55.44 [I2C] reads=5523 wire=84 bad=282 norm=0
+55.44 [IMU] cycles=4852 failed=0 overflow=0 gaps=0
+55.82 [VIEW] current=6 saved=6
+55.82 [GUIDE] enabled=1 entryMs=5000 opening=0
+55.82 [TANK] active=0 ready=1 held=0 up=-0.05,0.02,-0.66
+56.13 Pet=Eevee act=29 auto=0 cue=3 evo=0 form=0 imu=70 retries=372 heap=24468 time=59387
+56.13 Accel 0.10 -0.98 0.54 checks=188 rejected=6
+56.13 [I2C] reads=5641 wire=85 bad=287 norm=0
+56.13 [IMU] cycles=4901 failed=0 overflow=0 gaps=0
+56.68 [TANK] active=1 pet=Eevee
+56.76 Pet=Aquarium act=0 auto=0 cue=0 evo=0 form=0 imu=70 retries=377 heap=24468 time=60049
+56.76 Accel 0.32 -0.14 1.27 checks=199 rejected=6
+56.76 [I2C] reads=5715 wire=87 bad=290 norm=0
+56.76 [IMU] cycles=4952 failed=0 overflow=0 gaps=0
+56.93 [VIEW] current=6 saved=6
+56.93 [GUIDE] enabled=1 entryMs=5000 opening=0
+56.94 [TANK] active=1 ready=1 held=1 up=-0.05,0.02,-0.66
+57.44 Pet=Aquarium act=0 auto=0 cue=0 evo=0 form=0 imu=70 retries=382 heap=24468 time=60725
+57.44 Accel 0.14 -0.55 0.91 checks=200 rejected=6
+57.44 [I2C] reads=5783 wire=89 bad=293 norm=0
+57.44 [IMU] cycles=5009 failed=0 overflow=0 gaps=0
+58.06 [VIEW] current=6 saved=6
+58.06 [GUIDE] enabled=1 entryMs=5000 opening=0
+58.06 [TANK] active=1 ready=1 held=1 up=-0.05,0.02,-0.66
+58.12 Pet=Aquarium act=0 auto=0 cue=0 evo=0 form=0 imu=70 retries=389 heap=24468 time=61403
+58.12 Accel 0.05 0.23 -0.69 checks=213 rejected=6
+58.12 [I2C] reads=5865 wire=90 bad=299 norm=0
+58.12 [IMU] cycles=5062 failed=0 overflow=0 gaps=0
+58.96 Pet=Aquarium act=0 auto=0 cue=0 evo=0 form=0 imu=70 retries=392 heap=244
+59.14 Accel -0.11 -0.98 0.53 checks=226 rejected=6
+59.14 [I2C] reads=5949 wire=91 bad=301 norm=0
+59.14 [IMU] cycles=5116 failed=0 overflow=0 gaps=0
+59.14 [VIEW] current=6 saved=6
+59.14 [GUIDE] enabled=1 entryMs=5000 opening=0
+59.14 [TANK] active=1 ready=1 held=0 up=-0.05,0.02,-0.66
+59.36 [TANK] active=0 pet=Eevee
+59.48 Pet=Eevee act=0 auto=0 cue=0 evo=0 form=0 imu=70 retries=394 heap=24468 time=62737
+59.48 Accel 0.28 -0.24 1.22 checks=237 rejected=6
+59.48 [I2C] reads=6026 wire=91 bad=303 norm=0
+59.48 [IMU] cycles=5171 failed=0 overflow=0 gaps=0
+60.15 Pet=Eevee act=0 auto=0 cue=0 evo=0 form=0 imu=70 retries=397 heap=24468 time=63408
+60.15 Accel -0.13 -0.65 -0.43 checks=250 rejected=6
+60.15 [I2C] reads=6109 wire=91 bad=306 norm=0
+60.15 [IMU] cycles=5224 failed=0 overflow=0 gaps=0
+60.15 [VIEW] current=6 saved=6
+60.15 [GUIDE] enabled=1 entryMs=5000 opening=0
+60.15 [TANK] active=0 ready=1 held=1 up=-0.05,0.02,-0.66
+60.84 Pet=Eevee act=0 auto=0 cue=0 evo=0 form=0 imu=70 retries=398 heap=24468 time=64101
+60.84 Accel 0.04 0.17 -0.63 checks=255 rejected=6
+60.84 [I2C] reads=6176 wire=92 bad=306 norm=0
+60.84 [IMU] cycles=5282 failed=0 overflow=0 gaps=0
+61.31 [VIEW] current=6 saved=6
+61.31 [GUIDE] enabled=1 entryMs=5000 opening=0
+61.31 [TANK] active=0 ready=1 held=0 up=-0.02,0.07,-0.66
+61.53 Pet=Eevee act=0 auto=0 cue=0 evo=0 form=0 imu=70 retries=402 heap=24468 time=64781
+61.53 Accel 0.06 0.14 -0.63 checks=255 rejected=6
+61.53 [I2C] reads=6241 wire=94 bad=309 norm=0
+61.53 [IMU] cycles=5340 failed=0 overflow=0 gaps=0
+62.21 Pet=Eevee act=28 auto=1 cue=0 evo=0 form=0 imu=70 retries=407 heap=24468 time=65476
+62.21 Accel 0.04 0.13 -0.65 checks=256 rejected=6
+62.21 [I2C] reads=6303 wire=95 bad=312 norm=0
+62.21 [IMU] cycles=5398 failed=0 overflow=0 gaps=0
+62.39 [VIEW] current=6 saved=6
+62.39 [GUIDE] enabled=1 entryMs=5000 opening=0
+62.39 [TANK] active=0 ready=1 held=0 up=0.01,0.10,-0.66
+62.87 Pet=Eevee act=28 auto=1 cue=0 evo=0 form=0 imu=70 retries=412 heap=24468 time=66127
+62.87 Accel 0.02 0.08 -0.67 checks=256 rejected=6
+62.87 [I2C] reads=6362 wire=96 bad=316 norm=0
+62.87 [IMU] cycles=5453 failed=0 overflow=0 gaps=0
+63.53 [VIEW] current=6 saved=6
+63.53 [GUIDE] enabled=1 entryMs=5000 opening=0
+63.53 [TANK] active=0 ready=1 held=0 up=0.02,0.11,-0.66
+63.59 Pet=Eevee act=28 auto=1 cue=0 evo=0 form=0 imu=70 retries=418 heap=24468 time=66838
+63.59 Accel -0.08 -0.91 1.03 checks=267 rejected=6
+63.59 [I2C] reads=6452 wire=98 bad=321 norm=0
+63.59 [IMU] cycles=5509 failed=0 overflow=0 gaps=0
+64.09 [TANK] active=1 pet=Eevee
+64.23 Pet=Aquarium act=0 auto=0 cue=0 evo=0 form=0 imu=70 retries=428 heap=24468 time=67512
+64.23 Accel 0.21 -0.07 1.33 checks=274 rejected=6
+64.23 [I2C] reads=6520 wire=99 bad=329 norm=0
+64.23 [IMU] cycles=5561 failed=0 overflow=0 gaps=0
+64.56 [VIEW] current=6 saved=6
+64.57 [GUIDE] enabled=1 entryMs=5000 opening=0
+64.57 [TANK] active=1 ready=1 held=1 up=0.02,0.11,-0.66
+64.9 Pet=Aquarium act=0 auto=0 cue=0 evo=0 form=0 imu=70 retries=433 heap=24468 time=68186
+64.9 Accel 0.21 -0.09 1.32 checks=274 rejected=6
+64.9 [I2C] reads=6583 wire=102 bad=331 norm=0
+64.9 [IMU] cycles=5619 failed=0 overflow=0 gaps=0

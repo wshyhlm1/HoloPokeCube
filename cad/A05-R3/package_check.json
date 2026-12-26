@@ -1,0 +1,152 @@
+{
+  "summary": {
+    "Merchant": {
+      "stl_files": 4,
+      "pieces": 5,
+      "cm3": 79.354473,
+      "pdf": "00_A05-R3_SLA_Merchant.pdf",
+      "sha256": "be9bdb422c882b586a6e7c8b1674e03872605b3eafda13ac8560d2bddff1600c",
+      "probes": {
+        "01_corner_blind_mm": 7.5,
+        "01_screen_blind_mm": 4.95
+      }
+    },
+    "Trial": {
+      "stl_files": 8,
+      "pieces": 9,
+      "cm3": 22.235973,
+      "pdf": "00_A05-R3_SLA_Trial.pdf",
+      "sha256": "f3e2b00fd4c97e12abf7ea406202c564f6bb2b259ab14aaa84518362b4244b2a",
+      "probes": {
+        "T2_screen_blind_mm": 4.95,
+        "T4_corner_blind_mm": 7.5,
+        "T4_T5_overlap_mm3": 0.0,
+        "T7_T8_overlap_mm3": 0.0
+      }
+    }
+  },
+  "Merchant": {
+    "01_Top_29mm_x1.stl": {
+      "count": 1,
+      "mm": [
+        71.2,
+        73.06,
+        50.3
+      ],
+      "cm3_each": 39.71369,
+      "sha256": "f846098bb879e38a268b163e4c223372d68641aa962de6b5c07d30186e653073"
+    },
+    "02_Bottom_x1.stl": {
+      "count": 1,
+      "mm": [
+        71.2,
+        74.96,
+        29.5
+      ],
+      "cm3_each": 37.405855,
+      "sha256": "e567ebd09d2230e0d430f32e1c9ec1ae9290f48bf7d168f51f93d4bb5e8b39ec"
+    },
+    "03_LCD_Clip_x2.stl": {
+      "count": 2,
+      "mm": [
+        8.2,
+        24.0,
+        1.9
+      ],
+      "cm3_each": 0.354203,
+      "sha256": "9ab12533625d73d4a07b0fbae0091a486f89481881c34fac3360cb8aa8f64294"
+    },
+    "04_Duct_x1.stl": {
+      "count": 1,
+      "mm": [
+        6.2,
+        26.5,
+        18.3
+      ],
+      "cm3_each": 1.526522,
+      "sha256": "9b5bd5a33d796de36de5311f7d5d439466c43c503678a2de203f879de44307e1"
+    }
+  },
+  "Trial": {
+    "T1_Board_USB_x1.stl": {
+      "count": 1,
+      "mm": [
+        44.0,
+        53.15,
+        27.0
+      ],
+      "cm3_each": 7.87499,
+      "sha256": "b12992ebe4ec372abffbfabaf78d9b5ab26136132497cf08f60061de8eb3286d"
+    },
+    "T2_Screen_29mm_x1.stl": {
+      "count": 1,
+      "mm": [
+        51.0,
+        51.0,
+        11.95
+      ],
+      "cm3_each": 7.987118,
+      "sha256": "6ba4fe46ee95375f128b32936974ef004635c318901a3a4d91f14accde7e051f"
+    },
+    "T3_LCD_Clip_x2.stl": {
+      "count": 2,
+      "mm": [
+        8.2,
+        24.0,
+        1.9
+      ],
+      "cm3_each": 0.354203,
+      "sha256": "9ab12533625d73d4a07b0fbae0091a486f89481881c34fac3360cb8aa8f64294"
+    },
+    "T4_Corner_Top_x1.stl": {
+      "count": 1,
+      "mm": [
+        14.1,
+        14.1,
+        11.0
+      ],
+      "cm3_each": 0.777975,
+      "sha256": "bfcdb6c15cd894a84671525b83094f6acf08acf68e4ce3338be0cbfe7bdb24e1"
+    },
+    "T5_Corner_Bottom_x1.stl": {
+      "count": 1,
+      "mm": [
+        14.1,
+        14.1,
+        27.0
+      ],
+      "cm3_each": 2.318721,
+      "sha256": "805fefebb6bf2385be0908a4c94c71092054efb111b588d2980bf31700b55cc5"
+    },
+    "T6_Duct_x1.stl": {
+      "count": 1,
+      "mm": [
+        6.2,
+        26.5,
+        18.3
+      ],
+      "cm3_each": 1.526522,
+      "sha256": "9b5bd5a33d796de36de5311f7d5d439466c43c503678a2de203f879de44307e1"
+    },
+    "T7_Lip_Top_x1.stl": {
+      "count": 1,
+      "mm": [
+        6.2,
+        22,
+        6
+      ],
+      "cm3_each": 0.474947,
+      "sha256": "d50a1b1218d3642873bf5cf2985cebd52669d436e833c2e2cc42dbf89ea9b698"
+    },
+    "T8_Lip_Bottom_x1.stl": {
+      "count": 1,
+      "mm": [
+        6.2,
+        22,
+        8.5
+      ],
+      "cm3_each": 0.567293,
+      "sha256": "d091cb8264bc50af0ec5c1be27549c3fb483c47a4bb90483823708bc324deabd"
+    }
+  }
+}
