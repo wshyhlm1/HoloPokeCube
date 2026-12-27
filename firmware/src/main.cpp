@@ -647,10 +647,9 @@ void setup() {
     lcd.setRotation(orientation);
     buffered = hd.begin(&lcd);
     if(buffered){
-        if(!savedTank){
-            hd.world.drawOpening(showBg);
-            canvas->pushSprite(&lcd,0,0);
-        }
+        // 每次开机均先显示皮卡丘开机画面，停留 5 秒后再进入日常或恢复鱼缸
+        hd.world.drawOpening(showBg);
+        canvas->pushSprite(&lcd,0,0);
         display.begin(lcd);
     }
     mic.begin();
@@ -664,8 +663,8 @@ void setup() {
         toggleAquarium(lastPhysMs);
     }else{
         switchScene(0,lastPhysMs,false);
-        opening=buffered;
     }
+    opening=buffered;
     // The loop must finish presenting each frame, even if the DMA worker
     // stalls. The platform watchdog also covers a blocked display sync.
     enableLoopWDT();
@@ -684,14 +683,14 @@ void loop(){
             else{Serial.println("[MODE] save failed");saveSettings=false;}
         }
     }
-    // Leave the first frame on the panel while the IMU learns gravity.
-    // A deliberate interaction can start the normal scene immediately.
+    // 每次开机停留皮卡丘开机画面 5 秒（同时供 IMU 学习重力基准），有主动交互可提前进入
     if(opening){
-        if(now-sceneStart<2000 && input==Quiet && !impacts.pending && !holdMs &&
+        if(now-sceneStart<5000 && input==Quiet && !impacts.pending && !holdMs &&
            !guideMotion.moving && !sleeping && !inGuide && !traceFrames){
             delay(5);return;
         }
         opening=false;
+        sceneStart=lastSwitch=lastHand=lastPhysMs=now;
     }
     if(inGuide){
         static bool canShake=false;

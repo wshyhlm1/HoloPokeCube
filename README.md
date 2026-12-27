@@ -1,10 +1,17 @@
 # HoloPokeCube · 精灵的奇遇日常
 
-[小锯鳄与蓝鳄的 24 秒演示](creek_preview.mp4) · [全员 124 秒模拟演示](habitat_preview.mp4)
+基于 **ESP32-C3 + 1.54" ST7789 (240×240) + MPU-6050/6500 六轴 + INMP441 I²S 麦克风 + 30 mm 分光棱镜 + 3D 打印外壳** 打造的开源桌面全息宝可梦互动立方体。
+
+- **11 个宝可梦日常栖息地**（皮卡丘、呆呆兽、百变怪、拉普拉斯、可达鸭、耿鬼、伊布、杰尼龟、胖丁、卡比兽、小锯鳄）+ **百变怪伪装与揭穿** + **全员吹气限时形态/进化**
+- **上下翻转 180° 进入水系鱼缸模式**：8 只水系同伴轮换同游、6 组动态海景、投喂菜单与双套反馈动画
+- **五种无屏体感/声控交互**：轻敲、双敲、轻摇、吹气、双拍手，以及长摇 5 秒呼出手机玩法指南二维码
+- **全息色彩与流畅度优化**：离线素材与实时绘制双链路色相保护自然饱和度增强（保留全息纯黑底）、双缓冲 DMA 推屏、开机自定义卡通艺术字
+
+[45 秒项目实拍演示](HoloPokeCube_45s.mp4) · [60 秒项目介绍视频](HoloPokeCube_微信介绍_60s.mp4) · [小锯鳄与蓝鳄 24 秒模拟](creek_preview.mp4) · [全员 124 秒模拟演示](habitat_preview.mp4)
 
 ## 开机和玩法二维码
 
-上次停在鱼缸时，重启自动进入鱼缸，保留退出时返回的角色，鱼缸动画从头开始。退出鱼缸后重启，显示[皮卡丘手持风车](output/opening.png)，静置约 2 秒后进入日常。开机保留屏幕方向、镜像和背景设置。要查看传感器数据和三色块，按住 BOOT 约 3 秒松开，或发串口命令 `d`。
+每次开机（无论上次是否停在鱼缸）都会先显示[皮卡丘手持风车](output/opening.png)与底部卡通艺术字开机画面，静置约 **5 秒**（同时供六轴学习重力基准，期间有主动交互可提前进入）后再进入日常或自动恢复鱼缸。上次停在鱼缸时，重启等待开机画面结束后自动进入鱼缸，保留退出时返回的角色，鱼缸动画从头开始。开机保留屏幕方向、镜像和背景设置。要查看传感器数据和三色块，按住 BOOT 约 3 秒松开，或发串口命令 `d`。
 
 固定好棱镜和电路板后，在日常或鱼缸里连续来回摇晃 **5 秒**。下方进度条走满后显示二维码。短摇仍会触发角色反应或鱼缸换景。停顿过久会重新计时。
 
@@ -140,9 +147,9 @@ USB 串口速率 115200。数字键选前十只，`t` 选小锯鳄，`a` 开关�
 
 ## 素材与复现
 
-名牌由 [nametag.inl](firmware/include/nametag.inl) 绘制，字形已随项目保存。需要改字时在安装了幼圆的 Windows 上编辑并运行 [name_labels.ps1](tools/name_labels.ps1)。生成的字模由普通模式复用，无需向设备安装字体。
+名牌由 [nametag.inl](firmware/include/nametag.inl) 绘制，字形已随项目保存。需要改字时在安装了幼圆的 Windows 上编辑并运行 [name_labels.ps1](tools/name_labels.ps1)。生成的字模由普通模式复用，无需向设备安装字体。开机画面底部的卡通立体艺术字保存在 [opening_title.h](firmware/include/opening_title.h)（64 色预乘 RGBA 调色板），可编辑并运行 [opening_title.ps1](tools/opening_title.ps1) 自定义开机标题文字。
 
-原始 47 帧与 10 张背景保存在 firmware/include/hd_sprites.h。两张原始小锯鳄和蓝鳄 PNG 保存在 firmware/art，溪谷与水车由 firmware/include/creek.inl 实时绘制。[打包器](tools/pack_habitat.cjs) 调用 [pack_water.cjs](tools/pack_water.cjs)，读取「水系素材」里的三张透明图集和浅海 JPEG。普通背景只存 RGB 三通道，鱼缸角色和特效共用 256 色含透明度的调色板，浅海背景直接按 240×240 RGB565 保存。输出的 firmware/habitat.bin 和 firmware/include/habitat_index.h 必须配套使用，正常编译无需重新打包。需要更新素材时执行下列命令。
+原始 47 帧与 10 张背景保存在 firmware/include/hd_sprites.h。两张原始小锯鳄和蓝鳄 PNG 保存在 firmware/art，溪谷与水车由 firmware/include/creek.inl 实时绘制。[打包器](tools/pack_habitat.cjs) 调用 [pack_water.cjs](tools/pack_water.cjs)，读取「水系素材」里的三张透明图集和浅海 JPEG。打包阶段会对普通背景、预乘 RGBA 精灵及水系图集执行**色相保护型自然饱和度增强**（提升中低饱和度通透感，同时保护高饱和不溢色、暗部纯黑不泛灰），[habitat.h](firmware/include/habitat.h) 中的 `vivid()` 对程序化绘制色块与水面做同步增强，确保分光棱镜下的整体色彩观感一致。普通背景只存 RGB 三通道，鱼缸角色和特效共用 256 色含透明度的调色板，浅海背景直接按 240×240 RGB565 保存。输出的 firmware/habitat.bin 和 firmware/include/habitat_index.h 必须配套使用，正常编译无需重新打包。需要更新素材时执行下列命令。
 
 ```powershell
 npm.cmd install --prefix .venv/pack jpeg-js@0.4.4 pngjs@7

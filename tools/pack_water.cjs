@@ -107,6 +107,32 @@ module.exports=function water(offset){
             }
         }
     }
+    // 色相保护型自然饱和度增强：在量化 256 色调色板之前提升水系角色与特效的色彩饱满度
+    for(const {data} of frames){
+        for(let p=0;p<data.length;p+=4){
+            const a=data[p+3];
+            if(a<=4)continue;
+            const r=Math.min(255,data[p]*255/a);
+            const g=Math.min(255,data[p+1]*255/a);
+            const b=Math.min(255,data[p+2]*255/a);
+            const maxC=Math.max(r,g,b), minC=Math.min(r,g,b);
+            if(maxC<=12 || maxC===minC)continue;
+            const darkFade=Math.min(1,(maxC-12)/28);
+            const luma=0.2126*r+0.7152*g+0.0722*b;
+            const curSat=(maxC-minC)/maxC;
+            const gain=1+(0.15+0.34*(1-curSat))*darkFade;
+            const dr=r-luma, dg=g-luma, db=b-luma;
+            let maxGain=gain;
+            for(const d of [dr,dg,db]){
+                if(d>0.001)maxGain=Math.min(maxGain,(255-luma)/d);
+                else if(d<-0.001)maxGain=Math.min(maxGain,-luma/d);
+            }
+            const effGain=Math.max(1,Math.min(gain,maxGain));
+            data[p]=Math.min(a,Math.round(Math.max(0,Math.min(255,luma+dr*effGain))*a/255));
+            data[p+1]=Math.min(a,Math.round(Math.max(0,Math.min(255,luma+dg*effGain))*a/255));
+            data[p+2]=Math.min(a,Math.round(Math.max(0,Math.min(255,luma+db*effGain))*a/255));
+        }
+    }
     const {palette,indices}=paletteFor(Buffer.concat(frames.map(f=>f.data)));
     let pos=0;
     const rows=frames.map(({w,h})=>{

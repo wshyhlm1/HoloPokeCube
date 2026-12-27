@@ -7,3 +7,4 @@ __pycache__/
 output/*.bin
 reports/*.bin
 output/pdf/1.pdf
+*_raw.mp4

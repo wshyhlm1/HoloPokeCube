@@ -10,6 +10,7 @@ extern "C" float sinf(float), cosf(float), sqrtf(float), fmodf(float,float), fab
 #include "life.h"
 #include "gesture_labels.h"
 #include "name_labels.h"
+#include "opening_title.h"
 struct HdInput {
     Gesture input=Quiet;
     Life::Hit first;
@@ -71,6 +72,25 @@ struct Habitat : Life {
         uint16_t u=((c>>8)&0xf800)|((c>>5)&0x7e0)|((c>>3)&31);
         return (u<<8)|(u>>8);
     }
+    // 轻量级色相保护自然饱和度增强，用于程序化绘制色值，与离线素材观感一致
+    static Color vivid(Color c){
+        int r=(c>>16)&255, g=(c>>8)&255, b=c&255;
+        int mx=max2(r,max2(g,b)), mn=min2(r,min2(g,b));
+        if(mx<=16 || mx==mn)return c;
+        int luma=(r*54+g*183+b*19)>>8;
+        int curSat=((mx-mn)<<8)/mx;
+        int gain=292+((68*(256-curSat))>>8); // 256 = 1.0x
+        int dr=r-luma, dg=g-luma, db=b-luma;
+        auto cap=[&](int d){
+            if(d>0){int gm=((255-luma)<<8)/d; if(gm<gain)gain=gm;}
+            else if(d<0){int gm=(luma<<8)/(-d); if(gm<gain)gain=gm;}
+        };
+        cap(dr); cap(dg); cap(db);
+        if(gain<256)gain=256;
+        int nr=luma+((dr*gain)>>8), ng=luma+((dg*gain)>>8), nb=luma+((db*gain)>>8);
+        nr=nr<0?0:nr>255?255:nr; ng=ng<0?0:ng>255?255:ng; nb=nb<0?0:nb>255?255:nb;
+        return (Color(nr)<<16)|(Color(ng)<<8)|Color(nb);
+    }
     static Color read(uint16_t c){
         uint32_t v=((c&255)<<8)|(c>>8);
         return ((v&0xf800)<<8)|((v&0x7e0)<<5)|((v&31)<<3);
@@ -85,6 +105,7 @@ struct Habitat : Life {
     void box(int x,int y,int w,int h,Color c,int opacity=256) {
         int l=max2(x,0),r=min2(x+w,240),b=min2(y+h,240);
         if(l>=r || opacity<=0)return;
+        c=vivid(c);
         uint16_t solid=rgb(c);
         for(int j=max2(y,0);j<b;j++){
             uint16_t* dst=pixels+j*240+l;
@@ -643,7 +664,23 @@ struct Habitat : Life {
         oval(168,60,7,7,ink);
         oval(168,60,5,5,honey);
         oval(166,58,1,1,white);
-        drawName(0,1,false,120,194,0);
+        // 绘制底部 "Aimee'sPokeCube" 卡通艺术字（带透明抗锯齿与立体描边）
+        const int tx=(240-OPENING_TITLE_W)/2, ty=194;
+        for(int j=0;j<OPENING_TITLE_H;j++){
+            for(int i=0;i<OPENING_TITLE_W;i++){
+                uint8_t id=openingTitleIdx[j*OPENING_TITLE_W+i];
+                if(!id)continue;
+                uint32_t col=openingTitlePal[id];
+                unsigned a=col>>24;
+                if(!a)continue;
+                uint16_t& dest=pixels[(ty+j)*240+(tx+i)];
+                if(a<255){
+                    Color b=read(dest); unsigned k=256-a;
+                    col+=(((b&255)*k>>8)<<16)|(((b>>8&255)*k>>8)<<8)|((b>>16)*k>>8);
+                }
+                dest=rgba565(col);
+            }
+        }
     }
 
     void render(int pet,HdInput in){
@@ -894,7 +931,7 @@ struct Habitat : Life {
         Color c=tint(pet);
         if(pet==3){
             bool ice=in.skill>.05f;
-            const Color water=ice?0x66c6e8:0x13508a;
+            const Color water=vivid(ice?0x66c6e8:0x13508a);
             const unsigned opacity=ice?192:156;
             for(int j=0;j<240;j++){
                 int v=180+int((j-120)*in.waterTilt*.26f);

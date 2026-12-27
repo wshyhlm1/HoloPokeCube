@@ -18,6 +18,28 @@ for(const name of creek){
 }
 const data=[],index=[];
 let pixels=0;
+// 色相保护型自然饱和度增强：提升中低饱和度色彩通透感，保护高饱和不溢色、暗部纯黑不泛灰、高光纯净
+function enhanceColor(r, g, b, sat = 1.16, vib = 0.36, shadowCut = 12) {
+    const maxC = Math.max(r, g, b);
+    const minC = Math.min(r, g, b);
+    if (maxC <= shadowCut || maxC === minC) return [r, g, b];
+    const darkFade = Math.min(1, (maxC - shadowCut) / 28);
+    const luma = 0.2126 * r + 0.7152 * g + 0.0722 * b;
+    const curSat = (maxC - minC) / maxC;
+    const gain = 1 + ((sat - 1) + vib * (1 - curSat)) * darkFade;
+    const dr = r - luma, dg = g - luma, db = b - luma;
+    let maxGain = gain;
+    for (const d of [dr, dg, db]) {
+        if (d > 0.001) maxGain = Math.min(maxGain, (255 - luma) / d);
+        else if (d < -0.001) maxGain = Math.min(maxGain, -luma / d);
+    }
+    const effGain = Math.max(1, Math.min(gain, maxGain));
+    return [
+        Math.round(Math.max(0, Math.min(255, luma + dr * effGain))),
+        Math.round(Math.max(0, Math.min(255, luma + dg * effGain))),
+        Math.round(Math.max(0, Math.min(255, luma + db * effGain)))
+    ];
+}
 function add(key,buf,w,h){
     index.push('    {'+pixels+', '+w+', '+h+'}, // '+key);
     data.push(buf); pixels+=buf.length/4;
@@ -64,6 +86,7 @@ function bake(key) {
                 let nr = Math.round(r * gain), ng = Math.round(g * gain), nb = Math.round(b * gain);
                 // 消除极暗 JPEG 压缩噪点，确保棱镜下彻底纯黑不泛灰
                 if (skyMask > 0.3 && Math.max(nr, ng, nb) < 14) { nr = ng = nb = 0; }
+                else { [nr, ng, nb] = enhanceColor(nr, ng, nb, 1.13, 0.30, 14); }
                 rgb[i * 3] = nr; rgb[i * 3 + 1] = ng; rgb[i * 3 + 2] = nb;
             }
         }
@@ -134,6 +157,18 @@ function bake(key) {
             for(let c=0;c<4;c++)sum[c]+=a*im[(y*w+x)*4+c];
         }
         for(let c=0;c<4;c++)packed[(j*W+i)*4+c]=Math.round(Math.min(sum[c],sum[3])/((U-u)*(V-v)));
+    }
+    // 对预乘 RGBA 精灵做去预乘 -> 自然饱和度增强 -> 重新预乘，保持边缘抗锯齿无瑕疵
+    for(let p=0;p<packed.length;p+=4){
+        const a=packed[p+3];
+        if(a<=4)continue;
+        const r=Math.min(255,packed[p]*255/a);
+        const g=Math.min(255,packed[p+1]*255/a);
+        const b=Math.min(255,packed[p+2]*255/a);
+        const [nr,ng,nb]=enhanceColor(r,g,b,1.16,0.36,12);
+        packed[p]=Math.min(a,Math.round(nr*a/255));
+        packed[p+1]=Math.min(a,Math.round(ng*a/255));
+        packed[p+2]=Math.min(a,Math.round(nb*a/255));
     }
     add(key,packed,W,H);
 }
